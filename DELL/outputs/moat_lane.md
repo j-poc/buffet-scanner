@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DELL
-*Generated: 2026-11-28 12:50 | Price: $316.96 | Mkt Cap: $202B*
+*Generated: 2026-11-29 13:08 | Price: $316.96 | Mkt Cap: $202B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (8.3% inst.) as insider
 

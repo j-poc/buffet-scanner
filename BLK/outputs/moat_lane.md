@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BLK
-*Generated: 2026-11-28 12:50 | Price: $1166.96 | Mkt Cap: $180B*
+*Generated: 2026-11-29 13:07 | Price: $1166.96 | Mkt Cap: $180B*
 
 ## Sector Context
 Financial Services / Asset Management

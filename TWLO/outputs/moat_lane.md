@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TWLO
-*Generated: 2026-11-28 12:55 | Price: $185.61 | Mkt Cap: $29B*
+*Generated: 2026-11-29 13:13 | Price: $185.61 | Mkt Cap: $29B*
 
 ## Sector Context
 Technology / Software - Infrastructure
@@ -36,7 +36,7 @@ Technology / Software - Infrastructure
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Software - Infrastructure
-- **Margin of Safety**: 7% — thin (IV $199 at 25x)
+- **Margin of Safety**: 10% — thin (IV $204 at 25x)
 - **Lollapalooza Effect**: No (0 forces only: none)
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Neutral

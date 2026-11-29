@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KLAC
-*Generated: 2026-11-28 12:51 | Price: $140.86 | Mkt Cap: $184B*
+*Generated: 2026-11-29 13:09 | Price: $140.86 | Mkt Cap: $184B*
 
 ## Sector Context
 Technology / Semiconductor Equipment & Materials

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CARR
-*Generated: 2026-11-28 12:50 | Price: $54.55 | Mkt Cap: $45B*
+*Generated: 2026-11-29 13:07 | Price: $54.55 | Mkt Cap: $45B*
 
 ## Sector Context
 Industrials / Building Products & Equipment

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ARE
-*Generated: 2026-11-28 12:49 | Price: $43.37 | Mkt Cap: $8B*
+*Generated: 2026-11-29 13:07 | Price: $43.37 | Mkt Cap: $8B*
 
 ## Sector Context
 Real Estate / REIT - Office

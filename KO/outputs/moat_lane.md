@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KO
-*Generated: 2026-11-28 12:50 | Price: $97.4 | Mkt Cap: $419B*
+*Generated: 2026-11-29 13:08 | Price: $97.4 | Mkt Cap: $419B*
 
 ## Sector Context
 Consumer Defensive / Beverages - Non-Alcoholic

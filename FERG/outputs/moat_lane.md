@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FERG
-*Generated: 2026-11-28 12:51 | Price: $261.91 | Mkt Cap: $51B*
+*Generated: 2026-11-29 13:08 | Price: $261.91 | Mkt Cap: $51B*
 
 ## Sector Context
 Industrials / Industrial Distribution
@@ -36,7 +36,7 @@ Industrials / Industrial Distribution
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Industrial Distribution
-- **Margin of Safety**: -39% — ABSENT ($262 > IV $159 at 15x for -5% growth)
+- **Margin of Safety**: -38% — ABSENT ($262 > IV $162 at 15x for -5% growth)
 - **Lollapalooza Effect**: No (0 forces only: none)
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Neutral

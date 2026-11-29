@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NDSN
-*Generated: 2026-11-28 12:52 | Price: $324.17 | Mkt Cap: $18B*
+*Generated: 2026-11-29 13:09 | Price: $324.17 | Mkt Cap: $18B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

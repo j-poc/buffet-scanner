@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CIEN
-*Generated: 2026-11-28 12:50 | Price: $256.58 | Mkt Cap: $36B*
+*Generated: 2026-11-29 13:07 | Price: $256.58 | Mkt Cap: $36B*
 
 ## Sector Context
 Technology / Communication Equipment

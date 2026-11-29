@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CRH
-*Generated: 2026-11-28 12:50 | Price: $98.11 | Mkt Cap: $65B*
+*Generated: 2026-11-29 13:08 | Price: $98.11 | Mkt Cap: $65B*
 
 ## Sector Context
 Basic Materials / Building Materials
@@ -36,7 +36,7 @@ Basic Materials / Building Materials
 ## Mental Models Applied
 
 - **Circle of Competence**: Basic Materials / Building Materials
-- **Margin of Safety**: -19% — ABSENT ($98 > IV $80 at 15x for -16% growth)
+- **Margin of Safety**: -18% — ABSENT ($98 > IV $80 at 15x for -16% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Neutral

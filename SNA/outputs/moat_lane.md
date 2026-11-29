@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SNA
-*Generated: 2026-11-28 12:55 | Price: $362.98 | Mkt Cap: $19B*
+*Generated: 2026-11-29 13:13 | Price: $362.98 | Mkt Cap: $19B*
 
 ## Sector Context
 Industrials / Tools & Accessories

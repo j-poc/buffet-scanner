@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CSCO
-*Generated: 2026-11-28 12:50 | Price: $97.04 | Mkt Cap: $383B*
+*Generated: 2026-11-29 13:08 | Price: $97.04 | Mkt Cap: $383B*
 
 ## Sector Context
 Technology / Communication Equipment

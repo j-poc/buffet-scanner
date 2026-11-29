@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WFC
-*Generated: 2026-11-28 12:56 | Price: $82.28 | Mkt Cap: $247B*
+*Generated: 2026-11-29 13:13 | Price: $82.28 | Mkt Cap: $247B*
 
 ## Sector Context
 Financial Services / Banks - Diversified
@@ -36,7 +36,7 @@ Financial Services / Banks - Diversified
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Banks - Diversified
-- **Margin of Safety**: 72% — PRESENT (IV $142 vs $82 at 20x)
+- **Margin of Safety**: 75% — PRESENT (IV $144 vs $82 at 20x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Neutral

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AXON
-*Generated: 2026-11-28 12:50 | Price: $363.48 | Mkt Cap: $30B*
+*Generated: 2026-11-29 13:07 | Price: $363.48 | Mkt Cap: $30B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

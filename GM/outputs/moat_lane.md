@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GM
-*Generated: 2026-11-28 12:51 | Price: $85.2 | Mkt Cap: $72B*
+*Generated: 2026-11-29 13:08 | Price: $85.2 | Mkt Cap: $72B*
 
 ## Sector Context
 Consumer Cyclical / Auto Manufacturers

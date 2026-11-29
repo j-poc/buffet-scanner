@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MPWR
-*Generated: 2026-11-28 12:52 | Price: $1265.02 | Mkt Cap: $62B*
+*Generated: 2026-11-29 13:09 | Price: $1265.02 | Mkt Cap: $62B*
 
 ## Sector Context
 Technology / Semiconductors

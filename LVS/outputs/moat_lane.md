@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LVS
-*Generated: 2026-11-28 12:51 | Price: $41.15 | Mkt Cap: $26B*
+*Generated: 2026-11-29 13:09 | Price: $41.15 | Mkt Cap: $26B*
 
 ## Sector Context
 Consumer Cyclical / Resorts & Casinos

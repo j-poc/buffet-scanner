@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ADBE
-*Generated: 2026-11-28 12:49 | Price: $234.79 | Mkt Cap: $91B*
+*Generated: 2026-11-29 13:07 | Price: $234.79 | Mkt Cap: $91B*
 
 ## Sector Context
 Technology / Software - Application

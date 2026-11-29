@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DHR
-*Generated: 2026-11-28 12:50 | Price: $228.89 | Mkt Cap: $161B*
+*Generated: 2026-11-29 13:08 | Price: $228.89 | Mkt Cap: $161B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research
@@ -36,7 +36,7 @@ Healthcare / Diagnostics & Research
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Diagnostics & Research
-- **Margin of Safety**: -34% — ABSENT ($229 > IV $151 at 25x for 25% growth)
+- **Margin of Safety**: -34% — ABSENT ($229 > IV $152 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Aligned — 10.8% insider ownership
 - **Mr. Market**: Neutral

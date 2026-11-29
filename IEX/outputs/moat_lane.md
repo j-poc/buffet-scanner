@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IEX
-*Generated: 2026-11-28 12:51 | Price: $227.42 | Mkt Cap: $17B*
+*Generated: 2026-11-29 13:09 | Price: $227.42 | Mkt Cap: $17B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

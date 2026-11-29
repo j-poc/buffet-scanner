@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VST
-*Generated: 2026-11-28 12:56 | Price: $122.65 | Mkt Cap: $42B*
+*Generated: 2026-11-29 13:13 | Price: $122.65 | Mkt Cap: $42B*
 
 ## Sector Context
 Utilities / Utilities - Independent Power Producers

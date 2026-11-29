@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TTWO
-*Generated: 2026-11-28 12:55 | Price: $230.22 | Mkt Cap: $43B*
+*Generated: 2026-11-29 13:13 | Price: $230.22 | Mkt Cap: $43B*
 
 ## Sector Context
 Communication Services / Electronic Gaming & Multimedia

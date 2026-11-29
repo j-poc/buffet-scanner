@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BR
-*Generated: 2026-11-28 12:50 | Price: $186.79 | Mkt Cap: $21B*
+*Generated: 2026-11-29 13:07 | Price: $186.79 | Mkt Cap: $21B*
 
 ## Sector Context
 Technology / Information Technology Services

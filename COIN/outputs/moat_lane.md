@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: COIN
-*Generated: 2026-11-28 12:50 | Price: $107.04 | Mkt Cap: $28B*
+*Generated: 2026-11-29 13:08 | Price: $107.04 | Mkt Cap: $28B*
 
 ## Sector Context
 Financial Services / Financial Data & Stock Exchanges

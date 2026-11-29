@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TRMB
-*Generated: 2026-11-28 12:55 | Price: $55.78 | Mkt Cap: $13B*
+*Generated: 2026-11-29 13:13 | Price: $55.78 | Mkt Cap: $13B*
 
 ## Sector Context
 Technology / Scientific & Technical Instruments

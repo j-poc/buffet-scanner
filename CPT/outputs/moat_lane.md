@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CPT
-*Generated: 2026-11-28 12:50 | Price: $98.95 | Mkt Cap: $10B*
+*Generated: 2026-11-29 13:07 | Price: $98.95 | Mkt Cap: $10B*
 
 ## Sector Context
 Real Estate / REIT - Residential

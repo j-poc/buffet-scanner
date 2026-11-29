@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RCL
-*Generated: 2026-11-28 12:55 | Price: $315.35 | Mkt Cap: $84B*
+*Generated: 2026-11-29 13:12 | Price: $315.35 | Mkt Cap: $84B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.5% inst.) as insider
 

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AFL
-*Generated: 2026-11-28 12:49 | Price: $127.44 | Mkt Cap: $63B*
+*Generated: 2026-11-29 13:07 | Price: $127.44 | Mkt Cap: $63B*
 
 > ⚠ DATA: yfinance misclassified Japan Post Holdings Co., Ltd. (10.2% inst.) as insider
 

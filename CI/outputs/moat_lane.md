@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CI
-*Generated: 2026-11-28 12:50 | Price: $272.12 | Mkt Cap: $72B*
+*Generated: 2026-11-29 13:07 | Price: $272.12 | Mkt Cap: $72B*
 
 ## Sector Context
 Healthcare / Healthcare Plans

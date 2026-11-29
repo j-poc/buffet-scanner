@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ESS
-*Generated: 2026-11-28 12:51 | Price: $280.79 | Mkt Cap: $19B*
+*Generated: 2026-11-29 13:08 | Price: $280.79 | Mkt Cap: $19B*
 
 ## Sector Context
 Real Estate / REIT - Residential

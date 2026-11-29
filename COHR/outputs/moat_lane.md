@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: COHR
-*Generated: 2026-11-28 12:50 | Price: $223.79 | Mkt Cap: $44B*
+*Generated: 2026-11-29 13:08 | Price: $223.79 | Mkt Cap: $44B*
 
 ## Sector Context
 Technology / Scientific & Technical Instruments

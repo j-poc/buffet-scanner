@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EVRG
-*Generated: 2026-11-28 12:51 | Price: $87.64 | Mkt Cap: $21B*
+*Generated: 2026-11-29 13:08 | Price: $87.64 | Mkt Cap: $21B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

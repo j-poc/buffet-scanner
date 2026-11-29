@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BF-B
-*Generated: 2026-11-28 12:50 | Price: $29.28 | Mkt Cap: $13B*
+*Generated: 2026-11-29 13:07 | Price: $29.28 | Mkt Cap: $13B*
 
 ## Sector Context
 Consumer Defensive / Beverages - Wineries & Distilleries

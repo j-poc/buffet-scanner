@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SBUX
-*Generated: 2026-11-28 12:55 | Price: $108.8 | Mkt Cap: $124B*
+*Generated: 2026-11-29 13:13 | Price: $108.8 | Mkt Cap: $124B*
 
 ## Sector Context
 Consumer Cyclical / Restaurants

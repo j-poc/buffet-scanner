@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AKAM
-*Generated: 2026-11-28 12:49 | Price: $90.62 | Mkt Cap: $13B*
+*Generated: 2026-11-29 13:07 | Price: $90.62 | Mkt Cap: $13B*
 
 ## Sector Context
 Technology / Software - Infrastructure

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RL
-*Generated: 2026-11-28 12:55 | Price: $399.88 | Mkt Cap: $24B*
+*Generated: 2026-11-29 13:12 | Price: $399.88 | Mkt Cap: $24B*
 
 ## Sector Context
 Consumer Cyclical / Apparel Manufacturing

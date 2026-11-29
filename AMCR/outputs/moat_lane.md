@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AMCR
-*Generated: 2026-11-28 12:49 | Price: $45.56 | Mkt Cap: $21B*
+*Generated: 2026-11-29 13:07 | Price: $45.56 | Mkt Cap: $21B*
 
 ## Sector Context
 Consumer Cyclical / Packaging & Containers

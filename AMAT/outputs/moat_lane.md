@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AMAT
-*Generated: 2026-11-28 12:50 | Price: $322.04 | Mkt Cap: $256B*
+*Generated: 2026-11-29 13:07 | Price: $322.04 | Mkt Cap: $256B*
 
 ## Sector Context
 Technology / Semiconductor Equipment & Materials

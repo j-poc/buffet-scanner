@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CDW
-*Generated: 2026-11-28 12:50 | Price: $179.1 | Mkt Cap: $22B*
+*Generated: 2026-11-29 13:07 | Price: $179.1 | Mkt Cap: $22B*
 
 ## Sector Context
 Technology / Information Technology Services

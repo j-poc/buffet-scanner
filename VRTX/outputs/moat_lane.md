@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VRTX
-*Generated: 2026-11-28 12:55 | Price: $534.57 | Mkt Cap: $136B*
+*Generated: 2026-11-29 13:13 | Price: $534.57 | Mkt Cap: $136B*
 
 ## Sector Context
 Healthcare / Biotechnology

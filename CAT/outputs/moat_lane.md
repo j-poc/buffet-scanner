@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CAT
-*Generated: 2026-11-28 12:50 | Price: $561.74 | Mkt Cap: $257B*
+*Generated: 2026-11-29 13:07 | Price: $561.74 | Mkt Cap: $257B*
 
 ## Sector Context
 Industrials / Farm & Heavy Construction Machinery

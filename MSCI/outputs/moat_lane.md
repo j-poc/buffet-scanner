@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MSCI
-*Generated: 2026-11-28 12:52 | Price: $637.41 | Mkt Cap: $46B*
+*Generated: 2026-11-29 13:09 | Price: $637.41 | Mkt Cap: $46B*
 
 ## Sector Context
 Financial Services / Financial Data & Stock Exchanges

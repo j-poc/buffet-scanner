@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AIZ
-*Generated: 2026-11-28 12:50 | Price: $328.18 | Mkt Cap: $16B*
+*Generated: 2026-11-29 13:07 | Price: $328.18 | Mkt Cap: $16B*
 
 ## Sector Context
 Financial Services / Insurance - Property & Casualty

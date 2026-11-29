@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EXE
-*Generated: 2026-11-28 12:51 | Price: $87.45 | Mkt Cap: $20B*
+*Generated: 2026-11-29 13:08 | Price: $87.45 | Mkt Cap: $20B*
 
 ## Sector Context
 Energy / Oil & Gas E&P

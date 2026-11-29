@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FISV
-*Generated: 2026-11-28 12:51 | Price: $61.49 | Mkt Cap: $33B*
+*Generated: 2026-11-29 13:08 | Price: $61.49 | Mkt Cap: $33B*
 
 ## Sector Context
  / 

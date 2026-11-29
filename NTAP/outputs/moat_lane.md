@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NTAP
-*Generated: 2026-11-28 12:52 | Price: $172.67 | Mkt Cap: $34B*
+*Generated: 2026-11-29 13:09 | Price: $172.67 | Mkt Cap: $34B*
 
 ## Sector Context
 Technology / Software - Infrastructure

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CHTR
-*Generated: 2026-11-28 12:50 | Price: $153.87 | Mkt Cap: $28B*
+*Generated: 2026-11-29 13:07 | Price: $153.87 | Mkt Cap: $28B*
 
 ## Sector Context
 Communication Services / Telecom Services

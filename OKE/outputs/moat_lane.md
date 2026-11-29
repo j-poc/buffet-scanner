@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: OKE
-*Generated: 2026-11-28 12:52 | Price: $87.74 | Mkt Cap: $55B*
+*Generated: 2026-11-29 13:09 | Price: $87.74 | Mkt Cap: $55B*
 
 ## Sector Context
 Energy / Oil & Gas Midstream

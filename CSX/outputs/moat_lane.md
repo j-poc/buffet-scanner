@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CSX
-*Generated: 2026-11-28 12:50 | Price: $51.38 | Mkt Cap: $95B*
+*Generated: 2026-11-29 13:08 | Price: $51.38 | Mkt Cap: $95B*
 
 ## Sector Context
 Industrials / Railroads

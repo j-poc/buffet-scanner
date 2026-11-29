@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AWK
-*Generated: 2026-11-28 12:49 | Price: $153.76 | Mkt Cap: $31B*
+*Generated: 2026-11-29 13:07 | Price: $153.76 | Mkt Cap: $31B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Water

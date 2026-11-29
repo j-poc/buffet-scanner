@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PWR
-*Generated: 2026-11-28 12:55 | Price: $580.6 | Mkt Cap: $87B*
+*Generated: 2026-11-29 13:12 | Price: $580.6 | Mkt Cap: $87B*
 
 ## Sector Context
 Industrials / Engineering & Construction

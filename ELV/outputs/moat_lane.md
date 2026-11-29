@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ELV
-*Generated: 2026-11-28 12:50 | Price: $393.22 | Mkt Cap: $85B*
+*Generated: 2026-11-29 13:08 | Price: $393.22 | Mkt Cap: $85B*
 
 ## Sector Context
 Healthcare / Healthcare Plans

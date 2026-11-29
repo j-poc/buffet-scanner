@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NDAQ
-*Generated: 2026-11-28 12:52 | Price: $109.14 | Mkt Cap: $61B*
+*Generated: 2026-11-29 13:09 | Price: $109.14 | Mkt Cap: $61B*
 
 > ⚠ DATA: yfinance misclassified Investor AB (10.5% inst.) as insider
 

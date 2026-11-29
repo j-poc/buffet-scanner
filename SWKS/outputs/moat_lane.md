@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SWKS
-*Generated: 2026-11-28 12:55 | Price: $86.66 | Mkt Cap: $20B*
+*Generated: 2026-11-29 13:12 | Price: $86.66 | Mkt Cap: $20B*
 
 ## Sector Context
 Technology / Semiconductors

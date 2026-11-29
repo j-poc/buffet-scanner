@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ACGL
-*Generated: 2026-11-28 12:50 | Price: $110.33 | Mkt Cap: $36B*
+*Generated: 2026-11-29 13:07 | Price: $110.33 | Mkt Cap: $36B*
 
 ## Sector Context
 Financial Services / Insurance - Diversified

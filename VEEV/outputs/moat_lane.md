@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VEEV
-*Generated: 2026-11-28 12:55 | Price: $271.6 | Mkt Cap: $44B*
+*Generated: 2026-11-29 13:13 | Price: $271.6 | Mkt Cap: $44B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.4% inst.) as insider
 

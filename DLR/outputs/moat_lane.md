@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DLR
-*Generated: 2026-11-28 12:50 | Price: $167.16 | Mkt Cap: $64B*
+*Generated: 2026-11-29 13:08 | Price: $167.16 | Mkt Cap: $64B*
 
 ## Sector Context
 Real Estate / REIT - Specialty

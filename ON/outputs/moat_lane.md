@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ON
-*Generated: 2026-11-28 12:52 | Price: $66.24 | Mkt Cap: $26B*
+*Generated: 2026-11-29 13:09 | Price: $66.24 | Mkt Cap: $26B*
 
 ## Sector Context
 Technology / Semiconductors
@@ -36,7 +36,7 @@ Technology / Semiconductors
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Semiconductors
-- **Margin of Safety**: -35% — ABSENT ($66 > IV $43 at 25x for 25% growth)
+- **Margin of Safety**: -32% — ABSENT ($66 > IV $45 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.4% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

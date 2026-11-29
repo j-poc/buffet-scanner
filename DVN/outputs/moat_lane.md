@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DVN
-*Generated: 2026-11-28 12:50 | Price: $42.84 | Mkt Cap: $49B*
+*Generated: 2026-11-29 13:08 | Price: $42.84 | Mkt Cap: $49B*
 
 ## Sector Context
 Energy / Oil & Gas E&P

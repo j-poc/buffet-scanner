@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IQV
-*Generated: 2026-11-28 12:51 | Price: $249.39 | Mkt Cap: $41B*
+*Generated: 2026-11-29 13:09 | Price: $249.39 | Mkt Cap: $41B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research

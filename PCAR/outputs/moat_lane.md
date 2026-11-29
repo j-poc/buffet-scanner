@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PCAR
-*Generated: 2026-11-28 12:52 | Price: $109.97 | Mkt Cap: $58B*
+*Generated: 2026-11-29 13:09 | Price: $109.97 | Mkt Cap: $58B*
 
 ## Sector Context
 Industrials / Farm & Heavy Construction Machinery

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: COF
-*Generated: 2026-11-28 12:50 | Price: $184.93 | Mkt Cap: $111B*
+*Generated: 2026-11-29 13:07 | Price: $184.93 | Mkt Cap: $111B*
 
 ## Sector Context
 Financial Services / Credit Services

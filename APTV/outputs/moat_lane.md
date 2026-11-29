@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: APTV
-*Generated: 2026-11-28 12:50 | Price: $38.09 | Mkt Cap: $8B*
+*Generated: 2026-11-29 13:07 | Price: $38.09 | Mkt Cap: $8B*
 
 ## Sector Context
 Consumer Cyclical / Auto Parts

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MCO
-*Generated: 2026-11-28 12:52 | Price: $487.94 | Mkt Cap: $84B*
+*Generated: 2026-11-29 13:09 | Price: $487.94 | Mkt Cap: $84B*
 
 ## Sector Context
 Financial Services / Financial Data & Stock Exchanges

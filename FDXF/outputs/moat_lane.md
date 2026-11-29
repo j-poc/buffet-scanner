@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FDXF
-*Generated: 2026-11-28 12:51 | Price: $121.07 | Mkt Cap: $18B*
+*Generated: 2026-11-29 13:08 | Price: $121.07 | Mkt Cap: $18B*
 
 ## Sector Context
 Industrials / Integrated Freight & Logistics
@@ -36,7 +36,7 @@ Industrials / Integrated Freight & Logistics
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Integrated Freight & Logistics
-- **Margin of Safety**: -58% — ABSENT ($121 > IV $51 at 15x for -50% growth)
+- **Margin of Safety**: -57% — ABSENT ($121 > IV $52 at 15x for -50% growth)
 - **Lollapalooza Effect**: No (0 forces only: none)
 - **Incentive-Caused Bias**: Aligned — 20.1% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

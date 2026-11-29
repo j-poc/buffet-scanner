@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WDAY
-*Generated: 2026-11-28 12:56 | Price: $181.93 | Mkt Cap: $43B*
+*Generated: 2026-11-29 13:13 | Price: $181.93 | Mkt Cap: $43B*
 
 ## Sector Context
 Technology / Software - Application

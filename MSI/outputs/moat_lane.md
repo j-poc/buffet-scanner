@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MSI
-*Generated: 2026-11-28 12:52 | Price: $544.83 | Mkt Cap: $90B*
+*Generated: 2026-11-29 13:09 | Price: $544.83 | Mkt Cap: $90B*
 
 ## Sector Context
 Technology / Communication Equipment

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SMCI
-*Generated: 2026-11-28 12:55 | Price: $23.76 | Mkt Cap: $16B*
+*Generated: 2026-11-29 13:13 | Price: $23.76 | Mkt Cap: $16B*
 
 ## Sector Context
 Technology / Computer Hardware

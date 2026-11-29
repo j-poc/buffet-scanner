@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CDNS
-*Generated: 2026-11-28 12:50 | Price: $303.91 | Mkt Cap: $83B*
+*Generated: 2026-11-29 13:07 | Price: $303.91 | Mkt Cap: $83B*
 
 ## Sector Context
 Technology / Software - Application

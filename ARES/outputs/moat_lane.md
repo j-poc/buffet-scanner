@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ARES
-*Generated: 2026-11-28 12:50 | Price: $136.46 | Mkt Cap: $45B*
+*Generated: 2026-11-29 13:07 | Price: $136.46 | Mkt Cap: $45B*
 
 ## Sector Context
 Financial Services / Asset Management
@@ -36,7 +36,7 @@ Financial Services / Asset Management
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Asset Management
-- **Margin of Safety**: -87% — ABSENT ($136 > IV $18 at 15x for -82% growth)
+- **Margin of Safety**: -86% — ABSENT ($136 > IV $19 at 15x for -82% growth)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Aligned — 11.1% insider ownership
 - **Mr. Market**: Neutral

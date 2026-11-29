@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RF
-*Generated: 2026-11-28 12:55 | Price: $28.1 | Mkt Cap: $24B*
+*Generated: 2026-11-29 13:12 | Price: $28.1 | Mkt Cap: $24B*
 
 ## Sector Context
 Financial Services / Banks - Regional

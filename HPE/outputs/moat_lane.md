@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HPE
-*Generated: 2026-11-28 12:51 | Price: $42.76 | Mkt Cap: $56B*
+*Generated: 2026-11-29 13:08 | Price: $42.76 | Mkt Cap: $56B*
 
 ## Sector Context
 Technology / Communication Equipment

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SYF
-*Generated: 2026-11-28 12:55 | Price: $69.77 | Mkt Cap: $22B*
+*Generated: 2026-11-29 13:13 | Price: $69.77 | Mkt Cap: $22B*
 
 ## Sector Context
 Financial Services / Credit Services

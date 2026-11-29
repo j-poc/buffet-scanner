@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EMR
-*Generated: 2026-11-28 12:51 | Price: $162.29 | Mkt Cap: $89B*
+*Generated: 2026-11-29 13:08 | Price: $162.29 | Mkt Cap: $89B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GIS
-*Generated: 2026-11-28 12:51 | Price: $35.85 | Mkt Cap: $19B*
+*Generated: 2026-11-29 13:08 | Price: $35.85 | Mkt Cap: $19B*
 
 ## Sector Context
 Consumer Defensive / Packaged Foods

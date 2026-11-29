@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ABNB
-*Generated: 2026-11-28 12:49 | Price: $179.16 | Mkt Cap: $107B*
+*Generated: 2026-11-29 13:07 | Price: $179.16 | Mkt Cap: $107B*
 
 ## Sector Context
 Consumer Cyclical / Travel Services
@@ -36,7 +36,7 @@ Consumer Cyclical / Travel Services
 ## Mental Models Applied
 
 - **Circle of Competence**: Consumer Cyclical / Travel Services
-- **Margin of Safety**: -26% — ABSENT ($179 > IV $133 at 25x for 25% growth)
+- **Margin of Safety**: -23% — ABSENT ($179 > IV $139 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 1.0% insider ownership
 - **Mr. Market**: Neutral

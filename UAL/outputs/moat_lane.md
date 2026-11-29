@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: UAL
-*Generated: 2026-11-28 12:55 | Price: $108.09 | Mkt Cap: $35B*
+*Generated: 2026-11-29 13:13 | Price: $108.09 | Mkt Cap: $35B*
 
 ## Sector Context
 Industrials / Airlines

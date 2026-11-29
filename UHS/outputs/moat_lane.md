@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: UHS
-*Generated: 2026-11-28 12:55 | Price: $192.96 | Mkt Cap: $11B*
+*Generated: 2026-11-29 13:13 | Price: $192.96 | Mkt Cap: $11B*
 
 > ⚠ DATA: yfinance misclassified Vanguard Capital Management LLC (6.5% inst.) as insider
 

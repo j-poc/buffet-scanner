@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SRE
-*Generated: 2026-11-28 12:55 | Price: $79.05 | Mkt Cap: $52B*
+*Generated: 2026-11-29 13:12 | Price: $79.05 | Mkt Cap: $52B*
 
 ## Sector Context
 Utilities / Utilities - Diversified

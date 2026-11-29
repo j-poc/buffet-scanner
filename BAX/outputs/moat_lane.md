@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BAX
-*Generated: 2026-11-28 12:50 | Price: $26.79 | Mkt Cap: $14B*
+*Generated: 2026-11-29 13:07 | Price: $26.79 | Mkt Cap: $14B*
 
 ## Sector Context
 Healthcare / Medical Instruments & Supplies

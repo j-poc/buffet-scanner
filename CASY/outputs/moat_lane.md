@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CASY
-*Generated: 2026-11-28 12:50 | Price: $715.02 | Mkt Cap: $26B*
+*Generated: 2026-11-29 13:07 | Price: $715.02 | Mkt Cap: $26B*
 
 ## Sector Context
 Consumer Cyclical / Specialty Retail

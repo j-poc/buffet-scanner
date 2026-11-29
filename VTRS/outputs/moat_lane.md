@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VTRS
-*Generated: 2026-11-28 12:55 | Price: $20.2 | Mkt Cap: $23B*
+*Generated: 2026-11-29 13:13 | Price: $20.2 | Mkt Cap: $23B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - Specialty & Generic

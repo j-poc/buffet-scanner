@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GD
-*Generated: 2026-11-28 12:51 | Price: $363.36 | Mkt Cap: $98B*
+*Generated: 2026-11-29 13:08 | Price: $363.36 | Mkt Cap: $98B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

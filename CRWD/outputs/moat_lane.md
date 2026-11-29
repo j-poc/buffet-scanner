@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CRWD
-*Generated: 2026-11-28 12:50 | Price: $217.2 | Mkt Cap: $224B*
+*Generated: 2026-11-29 13:08 | Price: $217.2 | Mkt Cap: $224B*
 
 ## Sector Context
 Technology / Software - Infrastructure

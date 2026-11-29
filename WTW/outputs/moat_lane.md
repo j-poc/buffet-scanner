@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WTW
-*Generated: 2026-11-28 12:56 | Price: $359.85 | Mkt Cap: $33B*
+*Generated: 2026-11-29 13:13 | Price: $359.85 | Mkt Cap: $33B*
 
 ## Sector Context
 Financial Services / Insurance Brokers

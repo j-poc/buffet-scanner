@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ZBH
-*Generated: 2026-11-28 12:56 | Price: $110.43 | Mkt Cap: $21B*
+*Generated: 2026-11-29 13:13 | Price: $110.43 | Mkt Cap: $21B*
 
 ## Sector Context
 Healthcare / Medical Devices
@@ -36,7 +36,7 @@ Healthcare / Medical Devices
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Medical Devices
-- **Margin of Safety**: -46% — ABSENT ($110 > IV $59 at 15x for -14% growth)
+- **Margin of Safety**: -46% — ABSENT ($110 > IV $60 at 15x for -14% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Greedy — exercise caution

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: OMC
-*Generated: 2026-11-28 12:52 | Price: $92.23 | Mkt Cap: $25B*
+*Generated: 2026-11-29 13:09 | Price: $92.23 | Mkt Cap: $25B*
 
 ## Sector Context
 Communication Services / Advertising Agencies

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: XEL
-*Generated: 2026-11-28 12:56 | Price: $81.47 | Mkt Cap: $52B*
+*Generated: 2026-11-29 13:13 | Price: $81.47 | Mkt Cap: $52B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: APH
-*Generated: 2026-11-28 12:49 | Price: $75.14 | Mkt Cap: $186B*
+*Generated: 2026-11-29 13:07 | Price: $75.14 | Mkt Cap: $186B*
 
 ## Sector Context
 Technology / Electronic Components
@@ -36,7 +36,7 @@ Technology / Electronic Components
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Electronic Components
-- **Margin of Safety**: -23% — ABSENT ($75 > IV $58 at 25x for 25% growth)
+- **Margin of Safety**: -21% — ABSENT ($75 > IV $59 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 0.5% insider ownership
 - **Mr. Market**: Neutral

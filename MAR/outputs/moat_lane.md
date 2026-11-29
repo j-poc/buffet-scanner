@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MAR
-*Generated: 2026-11-28 12:52 | Price: $421.01 | Mkt Cap: $108B*
+*Generated: 2026-11-29 13:09 | Price: $421.01 | Mkt Cap: $108B*
 
 ## Sector Context
 Consumer Cyclical / Lodging

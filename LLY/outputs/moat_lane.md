@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LLY
-*Generated: 2026-11-28 12:51 | Price: $1392.38 | Mkt Cap: $1240B*
+*Generated: 2026-11-29 13:09 | Price: $1392.38 | Mkt Cap: $1240B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General

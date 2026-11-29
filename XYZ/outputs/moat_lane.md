@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: XYZ
-*Generated: 2026-11-28 12:50 | Price: $77.68 | Mkt Cap: $47B*
+*Generated: 2026-11-29 13:07 | Price: $77.68 | Mkt Cap: $47B*
 
 ## Sector Context
 Technology / Software - Infrastructure

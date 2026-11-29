@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DD
-*Generated: 2026-11-28 12:50 | Price: $157.28 | Mkt Cap: $21B*
+*Generated: 2026-11-29 13:08 | Price: $157.28 | Mkt Cap: $21B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals
@@ -36,7 +36,7 @@ Basic Materials / Specialty Chemicals
 ## Mental Models Applied
 
 - **Circle of Competence**: Basic Materials / Specialty Chemicals
-- **Margin of Safety**: -73% — ABSENT ($157 > IV $43 at 15x for 4% growth)
+- **Margin of Safety**: -72% — ABSENT ($157 > IV $44 at 15x for 4% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Greedy — exercise caution

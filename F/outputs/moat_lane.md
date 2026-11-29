@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: F
-*Generated: 2026-11-28 12:51 | Price: $12.33 | Mkt Cap: $49B*
+*Generated: 2026-11-29 13:08 | Price: $12.33 | Mkt Cap: $49B*
 
 ## Sector Context
 Consumer Cyclical / Auto Manufacturers

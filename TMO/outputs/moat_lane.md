@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TMO
-*Generated: 2026-11-28 12:55 | Price: $683.04 | Mkt Cap: $253B*
+*Generated: 2026-11-29 13:13 | Price: $683.04 | Mkt Cap: $253B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research

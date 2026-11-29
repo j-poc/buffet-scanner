@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VZ
-*Generated: 2026-11-28 12:55 | Price: $47.54 | Mkt Cap: $197B*
+*Generated: 2026-11-29 13:13 | Price: $47.54 | Mkt Cap: $197B*
 
 ## Sector Context
 Communication Services / Telecom Services

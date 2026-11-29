@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MLM
-*Generated: 2026-11-28 12:52 | Price: $542.57 | Mkt Cap: $39B*
+*Generated: 2026-11-29 13:09 | Price: $542.57 | Mkt Cap: $39B*
 
 ## Sector Context
 Basic Materials / Building Materials

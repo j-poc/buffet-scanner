@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NVDA
-*Generated: 2026-11-28 12:52 | Price: $150.49 | Mkt Cap: $3634B*
+*Generated: 2026-11-29 13:09 | Price: $150.49 | Mkt Cap: $3634B*
 
 ## Sector Context
 Technology / Semiconductors

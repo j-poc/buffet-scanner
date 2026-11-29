@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VMC
-*Generated: 2026-11-28 12:56 | Price: $295.05 | Mkt Cap: $38B*
+*Generated: 2026-11-29 13:13 | Price: $295.05 | Mkt Cap: $38B*
 
 ## Sector Context
 Basic Materials / Building Materials

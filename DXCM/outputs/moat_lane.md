@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DXCM
-*Generated: 2026-11-28 12:50 | Price: $85.15 | Mkt Cap: $32B*
+*Generated: 2026-11-29 13:08 | Price: $85.15 | Mkt Cap: $32B*
 
 ## Sector Context
 Healthcare / Medical Devices

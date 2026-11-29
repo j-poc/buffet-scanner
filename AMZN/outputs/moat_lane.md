@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AMZN
-*Generated: 2026-11-28 12:49 | Price: $254.12 | Mkt Cap: $2748B*
+*Generated: 2026-11-29 13:07 | Price: $254.12 | Mkt Cap: $2748B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (6.9% inst.) as insider
 

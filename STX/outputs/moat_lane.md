@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: STX
-*Generated: 2026-11-28 12:55 | Price: $509.66 | Mkt Cap: $117B*
+*Generated: 2026-11-29 13:12 | Price: $509.66 | Mkt Cap: $117B*
 
 ## Sector Context
 Technology / Computer Hardware

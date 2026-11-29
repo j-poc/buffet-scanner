@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NEM
-*Generated: 2026-11-28 12:52 | Price: $106.87 | Mkt Cap: $111B*
+*Generated: 2026-11-29 13:09 | Price: $106.87 | Mkt Cap: $111B*
 
 ## Sector Context
 Basic Materials / Gold

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DPZ
-*Generated: 2026-11-28 12:50 | Price: $358.3 | Mkt Cap: $12B*
+*Generated: 2026-11-29 13:08 | Price: $358.3 | Mkt Cap: $12B*
 
 ## Sector Context
 Consumer Cyclical / Restaurants

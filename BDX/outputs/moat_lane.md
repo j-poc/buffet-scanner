@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BDX
-*Generated: 2026-11-28 12:50 | Price: $219.36 | Mkt Cap: $59B*
+*Generated: 2026-11-29 13:07 | Price: $219.36 | Mkt Cap: $59B*
 
 ## Sector Context
 Healthcare / Medical Instruments & Supplies

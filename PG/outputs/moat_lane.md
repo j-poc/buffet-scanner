@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PG
-*Generated: 2026-11-28 12:52 | Price: $172.86 | Mkt Cap: $401B*
+*Generated: 2026-11-29 13:12 | Price: $172.86 | Mkt Cap: $401B*
 
 ## Sector Context
 Consumer Defensive / Household & Personal Products

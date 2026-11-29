@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BBY
-*Generated: 2026-11-28 12:50 | Price: $104.18 | Mkt Cap: $22B*
+*Generated: 2026-11-29 13:07 | Price: $104.18 | Mkt Cap: $22B*
 
 > ⚠ DATA: yfinance misclassified State Street Corporation (6.6% inst.) as insider
 

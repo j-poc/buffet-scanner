@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: JBHT
-*Generated: 2026-11-28 12:51 | Price: $231.57 | Mkt Cap: $22B*
+*Generated: 2026-11-29 13:09 | Price: $231.57 | Mkt Cap: $22B*
 
 ## Sector Context
 Industrials / Integrated Freight & Logistics
@@ -36,7 +36,7 @@ Industrials / Integrated Freight & Logistics
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Integrated Freight & Logistics
-- **Margin of Safety**: -54% — ABSENT ($232 > IV $106 at 15x for 3% growth)
+- **Margin of Safety**: -53% — ABSENT ($232 > IV $108 at 15x for 3% growth)
 - **Lollapalooza Effect**: No (1 forces only: secular growth)
 - **Incentive-Caused Bias**: Aligned — 20.5% insider ownership
 - **Mr. Market**: Neutral

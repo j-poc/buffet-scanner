@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: OTIS
-*Generated: 2026-11-28 12:52 | Price: $79.5 | Mkt Cap: $30B*
+*Generated: 2026-11-29 13:09 | Price: $79.5 | Mkt Cap: $30B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

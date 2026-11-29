@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CMCSA
-*Generated: 2026-11-28 12:50 | Price: $26.08 | Mkt Cap: $93B*
+*Generated: 2026-11-29 13:08 | Price: $26.08 | Mkt Cap: $93B*
 
 ## Sector Context
 Communication Services / Telecom Services

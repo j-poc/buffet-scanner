@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TROW
-*Generated: 2026-11-28 12:55 | Price: $106.57 | Mkt Cap: $23B*
+*Generated: 2026-11-29 13:13 | Price: $106.57 | Mkt Cap: $23B*
 
 ## Sector Context
 Financial Services / Asset Management

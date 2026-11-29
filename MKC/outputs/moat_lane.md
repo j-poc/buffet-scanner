@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MKC
-*Generated: 2026-11-28 12:52 | Price: $49.66 | Mkt Cap: $13B*
+*Generated: 2026-11-29 13:09 | Price: $49.66 | Mkt Cap: $13B*
 
 ## Sector Context
 Consumer Defensive / Packaged Foods

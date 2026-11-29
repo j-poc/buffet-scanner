@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WAB
-*Generated: 2026-11-28 12:56 | Price: $296.15 | Mkt Cap: $50B*
+*Generated: 2026-11-29 13:13 | Price: $296.15 | Mkt Cap: $50B*
 
 ## Sector Context
 Industrials / Railroads

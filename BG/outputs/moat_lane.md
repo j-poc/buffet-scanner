@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BG
-*Generated: 2026-11-28 12:50 | Price: $91.4 | Mkt Cap: $18B*
+*Generated: 2026-11-29 13:07 | Price: $91.4 | Mkt Cap: $18B*
 
 > ⚠ DATA: yfinance misclassified Glencore Plc (17.1% inst.) as insider
 

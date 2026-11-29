@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PNC
-*Generated: 2026-11-28 12:52 | Price: $222.7 | Mkt Cap: $88B*
+*Generated: 2026-11-29 13:09 | Price: $222.7 | Mkt Cap: $88B*
 
 ## Sector Context
 Financial Services / Banks - Regional

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DASH
-*Generated: 2026-11-28 12:50 | Price: $167.9 | Mkt Cap: $73B*
+*Generated: 2026-11-29 13:08 | Price: $167.9 | Mkt Cap: $73B*
 
 ## Sector Context
 Consumer Cyclical / Internet Retail

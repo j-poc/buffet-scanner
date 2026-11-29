@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HLT
-*Generated: 2026-11-28 12:51 | Price: $369.94 | Mkt Cap: $82B*
+*Generated: 2026-11-29 13:08 | Price: $369.94 | Mkt Cap: $82B*
 
 ## Sector Context
 Consumer Cyclical / Lodging

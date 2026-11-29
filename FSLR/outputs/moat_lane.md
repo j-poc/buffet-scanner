@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FSLR
-*Generated: 2026-11-28 12:51 | Price: $149.77 | Mkt Cap: $16B*
+*Generated: 2026-11-29 13:08 | Price: $149.77 | Mkt Cap: $16B*
 
 > ⚠ DATA: yfinance misclassified Vanguard Capital Management LLC (6.4% inst.) as insider
 

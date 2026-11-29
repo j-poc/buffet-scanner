@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ADP
-*Generated: 2026-11-28 12:50 | Price: $319.43 | Mkt Cap: $126B*
+*Generated: 2026-11-29 13:07 | Price: $319.43 | Mkt Cap: $126B*
 
 ## Sector Context
 Technology / Software - Application

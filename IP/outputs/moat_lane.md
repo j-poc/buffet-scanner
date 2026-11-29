@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IP
-*Generated: 2026-11-28 12:51 | Price: $34.29 | Mkt Cap: $18B*
+*Generated: 2026-11-29 13:09 | Price: $34.29 | Mkt Cap: $18B*
 
 ## Sector Context
 Consumer Cyclical / Packaging & Containers

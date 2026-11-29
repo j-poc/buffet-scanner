@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IR
-*Generated: 2026-11-28 12:51 | Price: $85.11 | Mkt Cap: $33B*
+*Generated: 2026-11-29 13:09 | Price: $85.11 | Mkt Cap: $33B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

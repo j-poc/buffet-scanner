@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ALL
-*Generated: 2026-11-28 12:49 | Price: $272.51 | Mkt Cap: $67B*
+*Generated: 2026-11-29 13:07 | Price: $272.51 | Mkt Cap: $67B*
 
 ## Sector Context
 Financial Services / Insurance - Property & Casualty

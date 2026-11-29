@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DE
-*Generated: 2026-11-28 12:50 | Price: $654.24 | Mkt Cap: $176B*
+*Generated: 2026-11-29 13:08 | Price: $654.24 | Mkt Cap: $176B*
 
 ## Sector Context
 Industrials / Farm & Heavy Construction Machinery

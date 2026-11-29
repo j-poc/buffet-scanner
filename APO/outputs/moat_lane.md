@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: APO
-*Generated: 2026-11-28 12:50 | Price: $122.97 | Mkt Cap: $73B*
+*Generated: 2026-11-29 13:07 | Price: $122.97 | Mkt Cap: $73B*
 
 ## Sector Context
 Financial Services / Asset Management

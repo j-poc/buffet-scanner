@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PEP
-*Generated: 2026-11-28 12:52 | Price: $144.6 | Mkt Cap: $197B*
+*Generated: 2026-11-29 13:09 | Price: $144.6 | Mkt Cap: $197B*
 
 ## Sector Context
 Consumer Defensive / Beverages - Non-Alcoholic

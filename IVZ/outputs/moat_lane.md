@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IVZ
-*Generated: 2026-11-28 12:51 | Price: $28.99 | Mkt Cap: $13B*
+*Generated: 2026-11-29 13:09 | Price: $28.99 | Mkt Cap: $13B*
 
 ## Sector Context
 Financial Services / Asset Management

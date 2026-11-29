@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ED
-*Generated: 2026-11-28 12:50 | Price: $120.18 | Mkt Cap: $45B*
+*Generated: 2026-11-29 13:08 | Price: $120.18 | Mkt Cap: $45B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

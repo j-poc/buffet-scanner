@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SJM
-*Generated: 2026-11-28 12:55 | Price: $126.86 | Mkt Cap: $14B*
+*Generated: 2026-11-29 13:13 | Price: $126.86 | Mkt Cap: $14B*
 
 ## Sector Context
 Consumer Defensive / Packaged Foods

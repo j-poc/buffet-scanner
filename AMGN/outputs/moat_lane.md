@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AMGN
-*Generated: 2026-11-28 12:49 | Price: $474.08 | Mkt Cap: $256B*
+*Generated: 2026-11-29 13:07 | Price: $474.08 | Mkt Cap: $256B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General
@@ -36,7 +36,7 @@ Healthcare / Drug Manufacturers - General
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Drug Manufacturers - General
-- **Margin of Safety**: -27% — ABSENT ($474 > IV $345 at 20x for 19% growth)
+- **Margin of Safety**: -26% — ABSENT ($474 > IV $349 at 20x for 19% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Greedy — exercise caution

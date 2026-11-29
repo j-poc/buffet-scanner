@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PODD
-*Generated: 2026-11-28 12:51 | Price: $138.9 | Mkt Cap: $10B*
+*Generated: 2026-11-29 13:09 | Price: $138.9 | Mkt Cap: $10B*
 
 ## Sector Context
 Healthcare / Medical Devices

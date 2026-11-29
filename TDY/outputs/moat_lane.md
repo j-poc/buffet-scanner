@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TDY
-*Generated: 2026-11-28 12:55 | Price: $645.51 | Mkt Cap: $30B*
+*Generated: 2026-11-29 13:13 | Price: $645.51 | Mkt Cap: $30B*
 
 ## Sector Context
 Technology / Scientific & Technical Instruments

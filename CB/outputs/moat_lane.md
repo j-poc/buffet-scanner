@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CB
-*Generated: 2026-11-28 12:50 | Price: $381.02 | Mkt Cap: $146B*
+*Generated: 2026-11-29 13:07 | Price: $381.02 | Mkt Cap: $146B*
 
 ## Sector Context
 Financial Services / Insurance - Property & Casualty

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VYLR
-*Generated: 2026-11-28 12:56 | Price: $70.58 | Mkt Cap: $47B*
+*Generated: 2026-11-29 13:13 | Price: $70.58 | Mkt Cap: $47B*
 
 ## Sector Context
 Financial Services / Shell Companies

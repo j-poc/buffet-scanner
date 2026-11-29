@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PANW
-*Generated: 2026-11-28 12:52 | Price: $366.76 | Mkt Cap: $301B*
+*Generated: 2026-11-29 13:09 | Price: $366.76 | Mkt Cap: $301B*
 
 ## Sector Context
 Technology / Software - Infrastructure

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: JBL
-*Generated: 2026-11-28 12:51 | Price: $235.91 | Mkt Cap: $24B*
+*Generated: 2026-11-29 13:09 | Price: $235.91 | Mkt Cap: $24B*
 
 ## Sector Context
 Technology / Electronic Components

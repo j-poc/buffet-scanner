@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VLO
-*Generated: 2026-11-28 12:55 | Price: $329.39 | Mkt Cap: $92B*
+*Generated: 2026-11-29 13:13 | Price: $329.39 | Mkt Cap: $92B*
 
 ## Sector Context
 Energy / Oil & Gas Refining & Marketing

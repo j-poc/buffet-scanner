@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: REGN
-*Generated: 2026-11-28 12:55 | Price: $992.14 | Mkt Cap: $103B*
+*Generated: 2026-11-29 13:12 | Price: $992.14 | Mkt Cap: $103B*
 
 ## Sector Context
 Healthcare / Biotechnology

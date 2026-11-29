@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: STT
-*Generated: 2026-11-28 12:55 | Price: $164.69 | Mkt Cap: $45B*
+*Generated: 2026-11-29 13:13 | Price: $164.69 | Mkt Cap: $45B*
 
 ## Sector Context
 Financial Services / Asset Management

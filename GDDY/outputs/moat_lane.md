@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GDDY
-*Generated: 2026-11-28 12:51 | Price: $103.07 | Mkt Cap: $12B*
+*Generated: 2026-11-29 13:08 | Price: $103.07 | Mkt Cap: $12B*
 
 ## Sector Context
 Technology / Software - Infrastructure

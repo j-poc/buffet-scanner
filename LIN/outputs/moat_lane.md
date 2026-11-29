@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LIN
-*Generated: 2026-11-28 12:51 | Price: $532.61 | Mkt Cap: $245B*
+*Generated: 2026-11-29 13:09 | Price: $532.61 | Mkt Cap: $245B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals
@@ -36,7 +36,7 @@ Basic Materials / Specialty Chemicals
 ## Mental Models Applied
 
 - **Circle of Competence**: Basic Materials / Specialty Chemicals
-- **Margin of Safety**: -58% — ABSENT ($533 > IV $226 at 15x for -10% growth)
+- **Margin of Safety**: -57% — ABSENT ($533 > IV $229 at 15x for -10% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Greedy — exercise caution

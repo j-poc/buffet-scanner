@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ANET
-*Generated: 2026-11-28 12:50 | Price: $174.73 | Mkt Cap: $221B*
+*Generated: 2026-11-29 13:07 | Price: $174.73 | Mkt Cap: $221B*
 
 ## Sector Context
 Technology / Computer Hardware

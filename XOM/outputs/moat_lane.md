@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: XOM
-*Generated: 2026-11-28 12:51 | Price: $160.18 | Mkt Cap: $653B*
+*Generated: 2026-11-29 13:08 | Price: $160.18 | Mkt Cap: $653B*
 
 ## Sector Context
 Energy / Oil & Gas Integrated
@@ -36,7 +36,7 @@ Energy / Oil & Gas Integrated
 ## Mental Models Applied
 
 - **Circle of Competence**: Energy / Oil & Gas Integrated
-- **Margin of Safety**: 52% — PRESENT (IV $243 vs $160 at 25x)
+- **Margin of Safety**: 54% — PRESENT (IV $246 vs $160 at 25x)
 - **Lollapalooza Effect**: No (2 forces only: attractive valuation, secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Neutral

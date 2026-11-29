@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PEG
-*Generated: 2026-11-28 12:55 | Price: $75.28 | Mkt Cap: $38B*
+*Generated: 2026-11-29 13:12 | Price: $75.28 | Mkt Cap: $38B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

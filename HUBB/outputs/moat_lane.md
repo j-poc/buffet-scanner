@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HUBB
-*Generated: 2026-11-28 12:51 | Price: $434.01 | Mkt Cap: $23B*
+*Generated: 2026-11-29 13:08 | Price: $434.01 | Mkt Cap: $23B*
 
 ## Sector Context
 Industrials / Electrical Equipment & Parts

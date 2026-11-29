@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ERIE
-*Generated: 2026-11-28 12:51 | Price: $280.35 | Mkt Cap: $15B*
+*Generated: 2026-11-29 13:08 | Price: $280.35 | Mkt Cap: $15B*
 
 ## Sector Context
 Financial Services / Insurance Brokers

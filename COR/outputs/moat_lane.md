@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: COR
-*Generated: 2026-11-28 12:50 | Price: $354.34 | Mkt Cap: $67B*
+*Generated: 2026-11-29 13:07 | Price: $354.34 | Mkt Cap: $67B*
 
 ## Sector Context
 Healthcare / Medical Distribution

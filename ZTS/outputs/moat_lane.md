@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ZTS
-*Generated: 2026-11-28 12:56 | Price: $82.45 | Mkt Cap: $34B*
+*Generated: 2026-11-29 13:13 | Price: $82.45 | Mkt Cap: $34B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - Specialty & Generic

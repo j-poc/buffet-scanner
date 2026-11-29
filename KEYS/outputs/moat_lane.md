@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KEYS
-*Generated: 2026-11-28 12:51 | Price: $278.74 | Mkt Cap: $47B*
+*Generated: 2026-11-29 13:09 | Price: $278.74 | Mkt Cap: $47B*
 
 ## Sector Context
 Technology / Scientific & Technical Instruments

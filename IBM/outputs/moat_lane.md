@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IBM
-*Generated: 2026-11-28 12:51 | Price: $248.08 | Mkt Cap: $234B*
+*Generated: 2026-11-29 13:09 | Price: $248.08 | Mkt Cap: $234B*
 
 ## Sector Context
 Technology / Information Technology Services

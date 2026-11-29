@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CRM
-*Generated: 2026-11-28 12:55 | Price: $198.21 | Mkt Cap: $163B*
+*Generated: 2026-11-29 13:12 | Price: $198.21 | Mkt Cap: $163B*
 
 ## Sector Context
 Technology / Software - Application

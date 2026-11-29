@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GWW
-*Generated: 2026-11-28 12:56 | Price: $1431.87 | Mkt Cap: $67B*
+*Generated: 2026-11-29 13:13 | Price: $1431.87 | Mkt Cap: $67B*
 
 > ⚠ DATA: yfinance misclassified Vanguard Capital Management LLC (6.2% inst.) as insider
 

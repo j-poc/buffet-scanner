@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BRO
-*Generated: 2026-11-28 12:50 | Price: $78.38 | Mkt Cap: $26B*
+*Generated: 2026-11-29 13:07 | Price: $78.38 | Mkt Cap: $26B*
 
 ## Sector Context
 Financial Services / Insurance Brokers

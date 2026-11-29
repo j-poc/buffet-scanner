@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LYB
-*Generated: 2026-11-28 12:51 | Price: $57.77 | Mkt Cap: $19B*
+*Generated: 2026-11-29 13:09 | Price: $57.77 | Mkt Cap: $19B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals

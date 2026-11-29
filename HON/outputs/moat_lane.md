@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HON
-*Generated: 2026-11-28 12:51 | Price: $228.48 | Mkt Cap: $73B*
+*Generated: 2026-11-29 13:08 | Price: $228.48 | Mkt Cap: $73B*
 
 ## Sector Context
 Industrials / Conglomerates

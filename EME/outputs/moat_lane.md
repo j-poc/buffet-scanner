@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EME
-*Generated: 2026-11-28 12:51 | Price: $634.97 | Mkt Cap: $28B*
+*Generated: 2026-11-29 13:08 | Price: $634.97 | Mkt Cap: $28B*
 
 ## Sector Context
 Industrials / Engineering & Construction

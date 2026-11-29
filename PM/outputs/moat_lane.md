@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PM
-*Generated: 2026-11-28 12:52 | Price: $187.8 | Mkt Cap: $293B*
+*Generated: 2026-11-29 13:09 | Price: $187.8 | Mkt Cap: $293B*
 
 ## Sector Context
 Consumer Defensive / Tobacco
@@ -36,7 +36,7 @@ Consumer Defensive / Tobacco
 ## Mental Models Applied
 
 - **Circle of Competence**: Consumer Defensive / Tobacco
-- **Margin of Safety**: -45% — ABSENT ($188 > IV $103 at 15x for -5% growth)
+- **Margin of Safety**: -44% — ABSENT ($188 > IV $105 at 15x for -5% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Neutral

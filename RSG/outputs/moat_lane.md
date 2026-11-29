@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RSG
-*Generated: 2026-11-28 12:55 | Price: $253.26 | Mkt Cap: $77B*
+*Generated: 2026-11-29 13:12 | Price: $253.26 | Mkt Cap: $77B*
 
 ## Sector Context
 Industrials / Waste Management
@@ -36,7 +36,7 @@ Industrials / Waste Management
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Waste Management
-- **Margin of Safety**: -52% — ABSENT ($253 > IV $123 at 17x for 10% growth)
+- **Margin of Safety**: -52% — ABSENT ($253 > IV $122 at 17x for 10% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Greedy — exercise caution

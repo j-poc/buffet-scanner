@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ABT
-*Generated: 2026-11-28 12:49 | Price: $108.07 | Mkt Cap: $187B*
+*Generated: 2026-11-29 13:07 | Price: $108.07 | Mkt Cap: $187B*
 
 ## Sector Context
 Healthcare / Medical Devices

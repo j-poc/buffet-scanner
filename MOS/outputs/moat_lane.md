@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MOS
-*Generated: 2026-11-28 12:52 | Price: $21.04 | Mkt Cap: $7B*
+*Generated: 2026-11-29 13:09 | Price: $21.04 | Mkt Cap: $7B*
 
 ## Sector Context
 Basic Materials / Agricultural Inputs

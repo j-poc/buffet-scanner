@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: COP
-*Generated: 2026-11-28 12:50 | Price: $136.8 | Mkt Cap: $162B*
+*Generated: 2026-11-29 13:08 | Price: $136.8 | Mkt Cap: $162B*
 
 ## Sector Context
 Energy / Oil & Gas E&P

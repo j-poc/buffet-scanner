@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: APP
-*Generated: 2026-11-28 12:50 | Price: $399.21 | Mkt Cap: $132B*
+*Generated: 2026-11-29 13:07 | Price: $399.21 | Mkt Cap: $132B*
 
 ## Sector Context
 Communication Services / Advertising Agencies

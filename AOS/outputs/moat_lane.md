@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AOS
-*Generated: 2026-11-28 12:49 | Price: $67.4 | Mkt Cap: $9B*
+*Generated: 2026-11-29 13:07 | Price: $67.4 | Mkt Cap: $9B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

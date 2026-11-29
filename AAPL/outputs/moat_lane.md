@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AAPL
-*Generated: 2026-11-28 12:50 | Price: $358.54 | Mkt Cap: $5210B*
+*Generated: 2026-11-29 13:07 | Price: $358.54 | Mkt Cap: $5210B*
 
 ## Sector Context
 Technology / Consumer Electronics

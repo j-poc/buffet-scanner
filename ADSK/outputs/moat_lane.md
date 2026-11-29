@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ADSK
-*Generated: 2026-11-28 12:50 | Price: $251.88 | Mkt Cap: $52B*
+*Generated: 2026-11-29 13:07 | Price: $251.88 | Mkt Cap: $52B*
 
 ## Sector Context
 Technology / Software - Application

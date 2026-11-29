@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TPL
-*Generated: 2026-11-28 12:55 | Price: $263.51 | Mkt Cap: $18B*
+*Generated: 2026-11-29 13:13 | Price: $263.51 | Mkt Cap: $18B*
 
 ## Sector Context
 Energy / Oil & Gas E&P

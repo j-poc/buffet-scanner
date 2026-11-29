@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DDOG
-*Generated: 2026-11-28 12:50 | Price: $165.75 | Mkt Cap: $60B*
+*Generated: 2026-11-29 13:08 | Price: $165.75 | Mkt Cap: $60B*
 
 ## Sector Context
 Technology / Software - Application

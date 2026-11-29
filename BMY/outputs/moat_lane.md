@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BMY
-*Generated: 2026-11-28 12:50 | Price: $61.12 | Mkt Cap: $125B*
+*Generated: 2026-11-29 13:07 | Price: $61.12 | Mkt Cap: $125B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General

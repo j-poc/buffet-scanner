@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TKO
-*Generated: 2026-11-28 12:55 | Price: $193.7 | Mkt Cap: $37B*
+*Generated: 2026-11-29 13:13 | Price: $193.7 | Mkt Cap: $37B*
 
 ## Sector Context
 Communication Services / Entertainment

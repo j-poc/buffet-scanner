@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LMT
-*Generated: 2026-11-28 12:51 | Price: $605.88 | Mkt Cap: $140B*
+*Generated: 2026-11-29 13:09 | Price: $605.88 | Mkt Cap: $140B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

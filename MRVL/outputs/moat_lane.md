@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MRVL
-*Generated: 2026-11-28 12:52 | Price: $140.54 | Mkt Cap: $126B*
+*Generated: 2026-11-29 13:09 | Price: $140.54 | Mkt Cap: $126B*
 
 ## Sector Context
 Technology / Semiconductors

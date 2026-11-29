@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BSX
-*Generated: 2026-11-28 12:50 | Price: $45.25 | Mkt Cap: $66B*
+*Generated: 2026-11-29 13:07 | Price: $45.25 | Mkt Cap: $66B*
 
 ## Sector Context
 Healthcare / Medical Devices

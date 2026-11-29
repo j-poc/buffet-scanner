@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NOC
-*Generated: 2026-11-28 12:52 | Price: $561.47 | Mkt Cap: $80B*
+*Generated: 2026-11-29 13:09 | Price: $561.47 | Mkt Cap: $80B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EXPD
-*Generated: 2026-11-28 12:51 | Price: $199.46 | Mkt Cap: $26B*
+*Generated: 2026-11-29 13:08 | Price: $199.46 | Mkt Cap: $26B*
 
 ## Sector Context
 Industrials / Integrated Freight & Logistics

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HWM
-*Generated: 2026-11-28 12:51 | Price: $217.41 | Mkt Cap: $86B*
+*Generated: 2026-11-29 13:08 | Price: $217.41 | Mkt Cap: $86B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

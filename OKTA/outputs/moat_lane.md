@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: OKTA
-*Generated: 2026-11-28 12:52 | Price: $207.46 | Mkt Cap: $36B*
+*Generated: 2026-11-29 13:09 | Price: $207.46 | Mkt Cap: $36B*
 
 ## Sector Context
 Technology / Software - Infrastructure

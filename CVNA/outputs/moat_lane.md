@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CVNA
-*Generated: 2026-11-28 12:50 | Price: $70.08 | Mkt Cap: $77B*
+*Generated: 2026-11-29 13:07 | Price: $70.08 | Mkt Cap: $77B*
 
 ## Sector Context
 Consumer Cyclical / Auto & Truck Dealerships

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AMT
-*Generated: 2026-11-28 12:49 | Price: $184.93 | Mkt Cap: $86B*
+*Generated: 2026-11-29 13:07 | Price: $184.93 | Mkt Cap: $86B*
 
 ## Sector Context
 Real Estate / REIT - Specialty

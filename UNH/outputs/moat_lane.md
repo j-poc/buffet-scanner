@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: UNH
-*Generated: 2026-11-28 12:55 | Price: $351.41 | Mkt Cap: $315B*
+*Generated: 2026-11-29 13:13 | Price: $351.41 | Mkt Cap: $315B*
 
 ## Sector Context
 Healthcare / Healthcare Plans

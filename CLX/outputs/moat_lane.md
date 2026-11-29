@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CLX
-*Generated: 2026-11-28 12:50 | Price: $111.26 | Mkt Cap: $13B*
+*Generated: 2026-11-29 13:08 | Price: $111.26 | Mkt Cap: $13B*
 
 ## Sector Context
 Consumer Defensive / Household & Personal Products

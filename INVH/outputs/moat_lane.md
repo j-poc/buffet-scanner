@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: INVH
-*Generated: 2026-11-28 12:51 | Price: $27.85 | Mkt Cap: $16B*
+*Generated: 2026-11-29 13:09 | Price: $27.85 | Mkt Cap: $16B*
 
 ## Sector Context
 Real Estate / REIT - Residential

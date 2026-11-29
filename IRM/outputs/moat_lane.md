@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IRM
-*Generated: 2026-11-28 12:51 | Price: $104.36 | Mkt Cap: $31B*
+*Generated: 2026-11-29 13:09 | Price: $104.36 | Mkt Cap: $31B*
 
 ## Sector Context
 Real Estate / REIT - Specialty

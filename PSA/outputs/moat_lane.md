@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PSA
-*Generated: 2026-11-28 12:55 | Price: $338.2 | Mkt Cap: $63B*
+*Generated: 2026-11-29 13:12 | Price: $338.2 | Mkt Cap: $63B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (9.8% inst.) as insider
 

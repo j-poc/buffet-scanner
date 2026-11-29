@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FTV
-*Generated: 2026-11-28 12:51 | Price: $66.03 | Mkt Cap: $20B*
+*Generated: 2026-11-29 13:08 | Price: $66.03 | Mkt Cap: $20B*
 
 ## Sector Context
 Technology / Scientific & Technical Instruments

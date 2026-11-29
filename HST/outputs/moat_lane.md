@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HST
-*Generated: 2026-11-28 12:51 | Price: $25.07 | Mkt Cap: $17B*
+*Generated: 2026-11-29 13:08 | Price: $25.07 | Mkt Cap: $17B*
 
 ## Sector Context
 Real Estate / REIT - Hotel & Motel

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SCHW
-*Generated: 2026-11-28 12:50 | Price: $94.06 | Mkt Cap: $162B*
+*Generated: 2026-11-29 13:07 | Price: $94.06 | Mkt Cap: $162B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.7% inst.) as insider
 

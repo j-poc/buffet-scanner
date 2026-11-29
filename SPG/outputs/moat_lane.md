@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SPG
-*Generated: 2026-11-28 12:55 | Price: $235.27 | Mkt Cap: $89B*
+*Generated: 2026-11-29 13:12 | Price: $235.27 | Mkt Cap: $89B*
 
 ## Sector Context
 Real Estate / REIT - Retail

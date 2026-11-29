@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: UDR
-*Generated: 2026-11-28 12:55 | Price: $36.77 | Mkt Cap: $13B*
+*Generated: 2026-11-29 13:13 | Price: $36.77 | Mkt Cap: $13B*
 
 ## Sector Context
 Real Estate / REIT - Residential

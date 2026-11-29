@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DGX
-*Generated: 2026-11-28 12:55 | Price: $263.29 | Mkt Cap: $29B*
+*Generated: 2026-11-29 13:12 | Price: $263.29 | Mkt Cap: $29B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research

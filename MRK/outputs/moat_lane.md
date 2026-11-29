@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MRK
-*Generated: 2026-11-28 12:52 | Price: $141.32 | Mkt Cap: $348B*
+*Generated: 2026-11-29 13:09 | Price: $141.32 | Mkt Cap: $348B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General

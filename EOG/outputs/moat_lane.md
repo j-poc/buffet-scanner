@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EOG
-*Generated: 2026-11-28 12:51 | Price: $148.7 | Mkt Cap: $77B*
+*Generated: 2026-11-29 13:08 | Price: $148.7 | Mkt Cap: $77B*
 
 ## Sector Context
 Energy / Oil & Gas E&P
