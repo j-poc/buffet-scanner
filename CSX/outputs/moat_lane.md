@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CSX
-*Generated: 2026-11-29 13:08 | Price: $51.38 | Mkt Cap: $95B*
+*Generated: 2026-11-30 15:06 | Price: $51.245 | Mkt Cap: $94B*
 
 ## Sector Context
 Industrials / Railroads
@@ -36,7 +36,7 @@ Industrials / Railroads
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Railroads
-- **Margin of Safety**: -7% — ABSENT ($51 > IV $48 at 25x for 25% growth)
+- **Margin of Safety**: -6% — ABSENT ($51 > IV $48 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Greedy — exercise caution

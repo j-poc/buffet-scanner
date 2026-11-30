@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DOV
-*Generated: 2026-11-29 13:08 | Price: $206.92 | Mkt Cap: $28B*
+*Generated: 2026-11-30 15:07 | Price: $207.205 | Mkt Cap: $28B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

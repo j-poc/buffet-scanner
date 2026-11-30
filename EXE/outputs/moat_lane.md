@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EXE
-*Generated: 2026-11-29 13:08 | Price: $87.45 | Mkt Cap: $20B*
+*Generated: 2026-11-30 15:07 | Price: $87.54 | Mkt Cap: $20B*
 
 ## Sector Context
 Energy / Oil & Gas E&P
@@ -36,7 +36,7 @@ Energy / Oil & Gas E&P
 ## Mental Models Applied
 
 - **Circle of Competence**: Energy / Oil & Gas E&P
-- **Margin of Safety**: 99% — PRESENT (IV $174 vs $87 at 15x)
+- **Margin of Safety**: 99% — PRESENT (IV $174 vs $88 at 15x)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.4% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RDDT
-*Generated: 2026-11-29 13:12 | Price: $93.83 | Mkt Cap: $18B*
+*Generated: 2026-11-30 15:10 | Price: $93.365 | Mkt Cap: $18B*
 
 ## Sector Context
 Communication Services / Internet Content & Information
@@ -36,7 +36,7 @@ Communication Services / Internet Content & Information
 ## Mental Models Applied
 
 - **Circle of Competence**: Communication Services / Internet Content & Information
-- **Margin of Safety**: 31% — PRESENT (IV $123 vs $94 at 25x)
+- **Margin of Safety**: 31% — PRESENT (IV $123 vs $93 at 25x)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 0.7% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

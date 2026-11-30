@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BNY
-*Generated: 2026-11-29 13:07 | Price: $149.66 | Mkt Cap: $101B*
+*Generated: 2026-11-30 15:06 | Price: $149.77 | Mkt Cap: $101B*
 
 ## Sector Context
 Financial Services / Banks - Diversified

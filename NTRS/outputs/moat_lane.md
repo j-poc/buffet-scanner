@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NTRS
-*Generated: 2026-11-29 13:09 | Price: $169.35 | Mkt Cap: $31B*
+*Generated: 2026-11-30 15:09 | Price: $169.62 | Mkt Cap: $31B*
 
 ## Sector Context
 Financial Services / Asset Management
@@ -36,7 +36,7 @@ Financial Services / Asset Management
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Asset Management
-- **Margin of Safety**: 88% — PRESENT (IV $319 vs $169 at 25x)
+- **Margin of Safety**: 88% — PRESENT (IV $319 vs $170 at 25x)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.9% insider ownership
 - **Mr. Market**: Neutral

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PCG
-*Generated: 2026-11-29 13:09 | Price: $14.43 | Mkt Cap: $32B*
+*Generated: 2026-11-30 15:09 | Price: $14.445 | Mkt Cap: $32B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

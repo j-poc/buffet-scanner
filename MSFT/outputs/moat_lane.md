@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MSFT
-*Generated: 2026-11-29 13:09 | Price: $492.85 | Mkt Cap: $3660B*
+*Generated: 2026-11-30 15:09 | Price: $492.28 | Mkt Cap: $3656B*
 
 ## Sector Context
 Technology / Software - Infrastructure
@@ -36,7 +36,7 @@ Technology / Software - Infrastructure
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Software - Infrastructure
-- **Margin of Safety**: -3% — ABSENT ($493 > IV $479 at 25x for 25% growth)
+- **Margin of Safety**: -3% — ABSENT ($492 > IV $479 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (2 forces only: high quality, strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Neutral

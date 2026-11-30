@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BG
-*Generated: 2026-11-29 13:07 | Price: $91.4 | Mkt Cap: $18B*
+*Generated: 2026-11-30 15:06 | Price: $91.255 | Mkt Cap: $18B*
 
 > ⚠ DATA: yfinance misclassified Glencore Plc (17.1% inst.) as insider
 
@@ -38,7 +38,7 @@ Consumer Defensive / Farm Products
 ## Mental Models Applied
 
 - **Circle of Competence**: Consumer Defensive / Farm Products
-- **Margin of Safety**: 59% — PRESENT (IV $146 vs $91 at 25x)
+- **Margin of Safety**: 65% — PRESENT (IV $151 vs $91 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.0% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NFLX
-*Generated: 2026-11-29 13:09 | Price: $60.93 | Mkt Cap: $250B*
+*Generated: 2026-11-30 15:09 | Price: $61.0 | Mkt Cap: $250B*
 
 ## Sector Context
 Communication Services / Entertainment
@@ -20,7 +20,7 @@ Communication Services / Entertainment
 
 | Pillar | Score | Weight | Weighted | Rationale | Inversion Flag |
 |--------|-------|--------|----------|-----------|----------------|
-| Quality | 6.6/10 | 30% | 2.0 | Avg ROIC: 19.0% (4y); Earnings: 3/3 up-years (monotonic); 5y price drawdown: 75% (severe cyclicality); FCF/NI: 82% (strong); Gross margin: 51% | - |
+| Quality | 6.6/10 | 30% | 2.0 | Avg ROIC: 19.0% (4y); Earnings: 3/3 up-years (monotonic); 5y price drawdown: 74% (severe cyclicality); FCF/NI: 82% (strong); Gross margin: 51% | - |
 | Management | 4.0/10 | 25% | 1.0 | Insider ownership: 0.6% (minimal); Insider activity: 0B/0S last 6m; Restricted stock: 0.7% (low) | - |
 | Moat | 7.5/10 | 25% | 1.9 | Gross margin 51% — moderate moat for Communication Services; Operating margin 31% — durable for Communication Services | - |
 | Valuation Fit | 10.0/10 | 20% | 2.0 | P/E 16.2x — fair price; Near 52w low (8% of range) — Mr. Market fearful; Owner earnings yield: 10.2% (>5%); Earnings yield < 7% — tight vs index | - |
@@ -36,7 +36,7 @@ Communication Services / Entertainment
 ## Mental Models Applied
 
 - **Circle of Competence**: Communication Services / Entertainment
-- **Margin of Safety**: 46% — PRESENT (IV $89 vs $61 at 25x)
+- **Margin of Safety**: 45% — PRESENT (IV $89 vs $61 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.6% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TSN
-*Generated: 2026-11-29 13:13 | Price: $63.2 | Mkt Cap: $22B*
+*Generated: 2026-11-30 15:10 | Price: $63.1904 | Mkt Cap: $22B*
 
 ## Sector Context
 Consumer Defensive / Farm Products

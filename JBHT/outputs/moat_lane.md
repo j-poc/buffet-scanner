@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: JBHT
-*Generated: 2026-11-29 13:09 | Price: $231.57 | Mkt Cap: $22B*
+*Generated: 2026-11-30 15:08 | Price: $231.55 | Mkt Cap: $22B*
 
 ## Sector Context
 Industrials / Integrated Freight & Logistics

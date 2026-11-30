@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EQT
-*Generated: 2026-11-29 13:08 | Price: $51.86 | Mkt Cap: $32B*
+*Generated: 2026-11-30 15:07 | Price: $51.755 | Mkt Cap: $32B*
 
 ## Sector Context
 Energy / Oil & Gas E&P

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WST
-*Generated: 2026-11-29 13:13 | Price: $366.17 | Mkt Cap: $26B*
+*Generated: 2026-11-30 15:11 | Price: $366.28 | Mkt Cap: $26B*
 
 ## Sector Context
 Healthcare / Medical Instruments & Supplies
