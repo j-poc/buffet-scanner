@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CCI
-*Generated: 2026-11-30 15:06 | Price: $84.195 | Mkt Cap: $36B*
+*Generated: 2026-12-01 22:24 | Price: $84.02 | Mkt Cap: $36B*
 
 ## Sector Context
 Real Estate / REIT - Specialty
@@ -36,7 +36,7 @@ Real Estate / REIT - Specialty
 ## Mental Models Applied
 
 - **Circle of Competence**: Real Estate / REIT - Specialty
-- **Margin of Safety**: -55% — ABSENT ($84 > IV $38 at 15x for -10% growth)
+- **Margin of Safety**: -56% — ABSENT ($84 > IV $37 at 15x for -10% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Neutral

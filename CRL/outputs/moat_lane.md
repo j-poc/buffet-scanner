@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CRL
-*Generated: 2026-11-30 15:06 | Price: $344.97 | Mkt Cap: $17B*
+*Generated: 2026-12-01 22:24 | Price: $344.8 | Mkt Cap: $17B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research

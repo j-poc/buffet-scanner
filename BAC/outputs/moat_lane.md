@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BAC
-*Generated: 2026-11-30 15:06 | Price: $48.77 | Mkt Cap: $337B*
+*Generated: 2026-12-01 22:24 | Price: $48.7 | Mkt Cap: $336B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.7% inst.) as insider
 
@@ -38,7 +38,7 @@ Financial Services / Banks - Diversified
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Banks - Diversified
-- **Margin of Safety**: 30% — PRESENT (IV $64 vs $49 at 15x)
+- **Margin of Safety**: 31% — PRESENT (IV $64 vs $49 at 15x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.0% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KDP
-*Generated: 2026-11-30 15:08 | Price: $34.445 | Mkt Cap: $49B*
+*Generated: 2026-12-01 22:25 | Price: $34.4 | Mkt Cap: $49B*
 
 ## Sector Context
 Consumer Defensive / Beverages - Non-Alcoholic
@@ -36,7 +36,7 @@ Consumer Defensive / Beverages - Non-Alcoholic
 ## Mental Models Applied
 
 - **Circle of Competence**: Consumer Defensive / Beverages - Non-Alcoholic
-- **Margin of Safety**: -20% — ABSENT ($34 > IV $28 at 25x for 21% growth)
+- **Margin of Safety**: -19% — ABSENT ($34 > IV $28 at 25x for 21% growth)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 4.5% insider ownership
 - **Mr. Market**: Neutral

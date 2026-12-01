@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FERG
-*Generated: 2026-11-30 15:07 | Price: $258.527 | Mkt Cap: $50B*
+*Generated: 2026-12-01 22:25 | Price: $258.72 | Mkt Cap: $50B*
 
 ## Sector Context
 Industrials / Industrial Distribution

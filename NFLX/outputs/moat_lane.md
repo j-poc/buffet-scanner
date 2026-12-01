@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NFLX
-*Generated: 2026-11-30 15:09 | Price: $61.0 | Mkt Cap: $250B*
+*Generated: 2026-12-01 22:26 | Price: $61.02 | Mkt Cap: $251B*
 
 ## Sector Context
 Communication Services / Entertainment
@@ -36,7 +36,7 @@ Communication Services / Entertainment
 ## Mental Models Applied
 
 - **Circle of Competence**: Communication Services / Entertainment
-- **Margin of Safety**: 45% — PRESENT (IV $89 vs $61 at 25x)
+- **Margin of Safety**: 42% — PRESENT (IV $86 vs $61 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.6% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

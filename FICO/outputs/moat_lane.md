@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FICO
-*Generated: 2026-11-30 15:07 | Price: $695.39 | Mkt Cap: $15B*
+*Generated: 2026-12-01 22:25 | Price: $695.31 | Mkt Cap: $15B*
 
 ## Sector Context
 Technology / Software - Application

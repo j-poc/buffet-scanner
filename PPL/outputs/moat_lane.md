@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PPL
-*Generated: 2026-11-30 15:09 | Price: $35.255 | Mkt Cap: $27B*
+*Generated: 2026-12-01 22:26 | Price: $35.2 | Mkt Cap: $26B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

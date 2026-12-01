@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CVX
-*Generated: 2026-11-30 15:06 | Price: $213.79 | Mkt Cap: $417B*
+*Generated: 2026-12-01 22:24 | Price: $213.61 | Mkt Cap: $417B*
 
 ## Sector Context
 Energy / Oil & Gas Integrated

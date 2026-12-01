@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KMB
-*Generated: 2026-11-30 15:08 | Price: $107.5 | Mkt Cap: $66B*
+*Generated: 2026-12-01 22:25 | Price: $107.44 | Mkt Cap: $66B*
 
 ## Sector Context
 Consumer Defensive / Household & Personal Products
