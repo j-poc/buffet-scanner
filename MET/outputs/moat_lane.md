@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MET
-*Generated: 2026-12-01 22:26 | Price: $100.92 | Mkt Cap: $63B*
+*Generated: 2026-12-03 03:37 | Price: $100.92 | Mkt Cap: $63B*
 
 ## Sector Context
 Financial Services / Insurance - Life
@@ -36,7 +36,7 @@ Financial Services / Insurance - Life
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Insurance - Life
-- **Margin of Safety**: 90% — PRESENT (IV $191 vs $101 at 25x)
+- **Margin of Safety**: 92% — PRESENT (IV $194 vs $101 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Aligned — 16.3% insider ownership
 - **Mr. Market**: Greedy — exercise caution

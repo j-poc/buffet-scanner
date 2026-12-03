@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NVDA
-*Generated: 2026-12-01 22:26 | Price: $156.67 | Mkt Cap: $3783B*
+*Generated: 2026-12-03 03:37 | Price: $151.72 | Mkt Cap: $3664B*
 
 ## Sector Context
 Technology / Semiconductors
@@ -20,13 +20,13 @@ Technology / Semiconductors
 
 | Pillar | Score | Weight | Weighted | Rationale | Inversion Flag |
 |--------|-------|--------|----------|-----------|----------------|
-| Quality | 10.0/10 | 30% | 3.0 | Avg ROIC: 51.3% (4y); Earnings: 3/3 up-years (monotonic); 5y price drawdown: 0% (stable); FCF/NI: 85% (strong); Gross margin: 75% (pricing power for Technology) | - |
-| Management | 9.0/10 | 25% | 2.2 | Insider value: $153B (4.0%) — massive skin in game; Insider activity: 0B/0S last 6m; Restricted stock: 4.2% (low) | - |
+| Quality | 8.5/10 | 30% | 2.5 | Avg ROIC: 51.3% (4y); Earnings: 3/3 up-years (monotonic); 5y price drawdown: 65% (severe cyclicality); FCF/NI: 85% (strong); Gross margin: 75% (pricing power for Technology) | - |
+| Management | 9.0/10 | 25% | 2.2 | Insider value: $148B (4.0%) — massive skin in game; Insider activity: 0B/0S last 6m; Restricted stock: 4.2% (low) | - |
 | Moat | 9.5/10 | 25% | 2.4 | Gross margin 75% vs sector strong cutoff 60% — strong pricing power; Operating margin 66% — durable for Technology; Rev growth 103% — demand pull | - |
-| Valuation Fit | 10.0/10 | 20% | 2.0 | P/E 9.4x — deep value; Near 52w low (27% of range) — Mr. Market fearful; Owner earnings yield: 2.6% | - |
-| **TOTAL** | **9.6/10** | **100%** | **9.6** | | |
+| Valuation Fit | 10.0/10 | 20% | 2.0 | P/E 9.1x — deep value; Near 52w low (23% of range) — Mr. Market fearful; Owner earnings yield: 2.7% | - |
+| **TOTAL** | **9.2/10** | **100%** | **9.2** | | |
 
-## Buffett Score: 9.6 / 10
+## Buffett Score: 9.2 / 10
 ## Alpha Adjustment: +0.40
 ## Conviction: HIGH
 ## Verdict: Own Forever
@@ -36,7 +36,7 @@ Technology / Semiconductors
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Semiconductors
-- **Margin of Safety**: 49% — PRESENT (IV $233 vs $157 at 25x)
+- **Margin of Safety**: 58% — PRESENT (IV $239 vs $152 at 25x)
 - **Lollapalooza Effect**: YES — 4 forces aligning: high quality, strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 4.0% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

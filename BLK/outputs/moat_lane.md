@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BLK
-*Generated: 2026-12-01 22:24 | Price: $1166.45 | Mkt Cap: $180B*
+*Generated: 2026-12-03 03:35 | Price: $1167.61 | Mkt Cap: $180B*
 
 ## Sector Context
 Financial Services / Asset Management
@@ -36,7 +36,7 @@ Financial Services / Asset Management
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Asset Management
-- **Margin of Safety**: -6% — ABSENT ($1166 > IV $1098 at 25x for 25% growth)
+- **Margin of Safety**: -6% — ABSENT ($1168 > IV $1100 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 1.9% insider ownership
 - **Mr. Market**: Neutral

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SYK
-*Generated: 2026-12-01 22:29 | Price: $315.59 | Mkt Cap: $120B*
+*Generated: 2026-12-03 03:37 | Price: $315.97 | Mkt Cap: $120B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.1% inst.) as insider
 

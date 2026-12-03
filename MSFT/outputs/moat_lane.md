@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MSFT
-*Generated: 2026-12-01 22:26 | Price: $475.46 | Mkt Cap: $3531B*
+*Generated: 2026-12-03 03:37 | Price: $476.54 | Mkt Cap: $3539B*
 
 ## Sector Context
 Technology / Software - Infrastructure
@@ -23,7 +23,7 @@ Technology / Software - Infrastructure
 | Quality | 9.0/10 | 30% | 2.7 | Avg ROIC: 27.3% (4y); Earnings: 3/3 up-years (monotonic); 5y price drawdown: 37% (stable); FCF/NI: 72%; Gross margin: 68% (pricing power for Technology) | - |
 | Management | 7.5/10 | 25% | 1.9 | Insider value: $4.1B (0.1%) — significant; Insider activity: 0B/0S last 6m; Restricted stock: 0.1% (low) | - |
 | Moat | 9.0/10 | 25% | 2.2 | Gross margin 68% vs sector strong cutoff 60% — strong pricing power; Operating margin 47% — durable for Technology | - |
-| Valuation Fit | 8.5/10 | 20% | 1.7 | P/E 19.6x — fair price; 52w range position: 60%; Owner earnings yield: 0.1%; Earnings yield < 7% — tight vs index | - |
+| Valuation Fit | 8.5/10 | 20% | 1.7 | P/E 19.7x — fair price; 52w range position: 61%; Owner earnings yield: 0.1%; Earnings yield < 7% — tight vs index | - |
 | **TOTAL** | **8.5/10** | **100%** | **8.5** | | |
 
 ## Buffett Score: 8.5 / 10

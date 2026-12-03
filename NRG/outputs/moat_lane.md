@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NRG
-*Generated: 2026-12-01 22:26 | Price: $101.53 | Mkt Cap: $21B*
+*Generated: 2026-12-03 03:37 | Price: $101.78 | Mkt Cap: $21B*
 
 ## Sector Context
 Utilities / Utilities - Independent Power Producers
@@ -36,7 +36,7 @@ Utilities / Utilities - Independent Power Producers
 ## Mental Models Applied
 
 - **Circle of Competence**: Utilities / Utilities - Independent Power Producers
-- **Margin of Safety**: 41% — PRESENT (IV $143 vs $102 at 25x)
+- **Margin of Safety**: 40% — PRESENT (IV $143 vs $102 at 25x)
 - **Lollapalooza Effect**: No (2 forces only: attractive valuation, secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 4.5% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

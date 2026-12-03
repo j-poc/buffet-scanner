@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FOXA
-*Generated: 2026-12-01 22:25 | Price: $68.05 | Mkt Cap: $39B*
+*Generated: 2026-12-03 03:36 | Price: $67.99 | Mkt Cap: $39B*
 
 ## Sector Context
 Communication Services / Entertainment
@@ -36,7 +36,7 @@ Communication Services / Entertainment
 ## Mental Models Applied
 
 - **Circle of Competence**: Communication Services / Entertainment
-- **Margin of Safety**: 75% — PRESENT (IV $119 vs $68 at 25x)
+- **Margin of Safety**: 76% — PRESENT (IV $120 vs $68 at 25x)
 - **Lollapalooza Effect**: No (2 forces only: attractive valuation, secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 1.0% insider ownership
 - **Mr. Market**: Neutral

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AAPL
-*Generated: 2026-12-01 22:23 | Price: $351.19 | Mkt Cap: $5104B*
+*Generated: 2026-12-03 03:35 | Price: $350.95 | Mkt Cap: $5100B*
 
 ## Sector Context
 Technology / Consumer Electronics
@@ -36,7 +36,7 @@ Technology / Consumer Electronics
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Consumer Electronics
-- **Margin of Safety**: -49% — ABSENT ($351 > IV $180 at 20x for 14% growth)
+- **Margin of Safety**: -49% — ABSENT ($351 > IV $178 at 20x for 14% growth)
 - **Lollapalooza Effect**: No (1 forces only: high quality)
 - **Incentive-Caused Bias**: Weak alignment — only 1.7% insider ownership
 - **Mr. Market**: Greedy — exercise caution

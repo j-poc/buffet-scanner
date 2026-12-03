@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KKR
-*Generated: 2026-12-01 22:26 | Price: $96.32 | Mkt Cap: $88B*
+*Generated: 2026-12-03 03:36 | Price: $96.16 | Mkt Cap: $88B*
 
 ## Sector Context
 Financial Services / Asset Management

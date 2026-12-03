@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ADBE
-*Generated: 2026-12-01 22:23 | Price: $223.14 | Mkt Cap: $87B*
+*Generated: 2026-12-03 03:35 | Price: $222.81 | Mkt Cap: $87B*
 
 ## Sector Context
 Technology / Software - Application
@@ -36,7 +36,7 @@ Technology / Software - Application
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Software - Application
-- **Margin of Safety**: 61% — PRESENT (IV $358 vs $223 at 20x)
+- **Margin of Safety**: 58% — PRESENT (IV $353 vs $223 at 20x)
 - **Lollapalooza Effect**: YES — 3 forces aligning: high quality, strong moat, attractive valuation
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SMCI
-*Generated: 2026-12-01 22:29 | Price: $25.625 | Mkt Cap: $17B*
+*Generated: 2026-12-03 03:37 | Price: $25.58 | Mkt Cap: $17B*
 
 ## Sector Context
 Technology / Computer Hardware
@@ -36,7 +36,7 @@ Technology / Computer Hardware
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Computer Hardware
-- **Margin of Safety**: 362% — PRESENT (IV $118 vs $26 at 25x)
+- **Margin of Safety**: 363% — PRESENT (IV $118 vs $26 at 25x)
 - **Lollapalooza Effect**: No (2 forces only: attractive valuation, secular growth)
 - **Incentive-Caused Bias**: Aligned — 12.6% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

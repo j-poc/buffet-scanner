@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KEY
-*Generated: 2026-12-01 22:25 | Price: $19.93 | Mkt Cap: $21B*
+*Generated: 2026-12-03 03:36 | Price: $19.96 | Mkt Cap: $21B*
 
 ## Sector Context
 Financial Services / Banks - Regional
@@ -36,7 +36,7 @@ Financial Services / Banks - Regional
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Banks - Regional
-- **Margin of Safety**: 128% — PRESENT (IV $46 vs $20 at 25x)
+- **Margin of Safety**: 123% — PRESENT (IV $44 vs $20 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

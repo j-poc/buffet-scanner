@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HUBB
-*Generated: 2026-12-01 22:25 | Price: $449.47 | Mkt Cap: $24B*
+*Generated: 2026-12-03 03:36 | Price: $448.74 | Mkt Cap: $24B*
 
 ## Sector Context
 Industrials / Electrical Equipment & Parts
@@ -36,7 +36,7 @@ Industrials / Electrical Equipment & Parts
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Electrical Equipment & Parts
-- **Margin of Safety**: -43% — ABSENT ($449 > IV $256 at 15x for 4% growth)
+- **Margin of Safety**: -42% — ABSENT ($449 > IV $262 at 15x for 4% growth)
 - **Lollapalooza Effect**: YES — 4 forces aligning: high quality, strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 0.4% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

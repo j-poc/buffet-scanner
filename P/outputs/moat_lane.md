@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: P
-*Generated: 2026-12-01 22:25 | Price: $111.49 | Mkt Cap: $37B*
+*Generated: 2026-12-03 03:36 | Price: $111.62 | Mkt Cap: $37B*
 
 ## Sector Context
 Technology / Computer Hardware
@@ -36,7 +36,7 @@ Technology / Computer Hardware
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Computer Hardware
-- **Margin of Safety**: -81% — ABSENT ($111 > IV $22 at 25x for 25% growth)
+- **Margin of Safety**: -80% — ABSENT ($112 > IV $22 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 4.4% insider ownership
 - **Mr. Market**: Neutral

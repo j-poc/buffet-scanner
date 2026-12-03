@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CDW
-*Generated: 2026-12-01 22:24 | Price: $172.85 | Mkt Cap: $22B*
+*Generated: 2026-12-03 03:35 | Price: $173.3 | Mkt Cap: $22B*
 
 ## Sector Context
 Technology / Information Technology Services
@@ -36,7 +36,7 @@ Technology / Information Technology Services
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Information Technology Services
-- **Margin of Safety**: -1% — ABSENT ($173 > IV $171 at 20x for 11% growth)
+- **Margin of Safety**: 1% — thin (IV $175 at 20x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.5% insider ownership
 - **Mr. Market**: Greedy — exercise caution
