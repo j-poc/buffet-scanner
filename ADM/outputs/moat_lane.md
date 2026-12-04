@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ADM
-*Generated: 2026-12-03 03:35 | Price: $67.31 | Mkt Cap: $32B*
+*Generated: 2026-12-04 05:03 | Price: $67.23 | Mkt Cap: $32B*
 
 ## Sector Context
 Consumer Defensive / Farm Products
@@ -36,7 +36,7 @@ Consumer Defensive / Farm Products
 ## Mental Models Applied
 
 - **Circle of Competence**: Consumer Defensive / Farm Products
-- **Margin of Safety**: 93% — PRESENT (IV $130 vs $67 at 25x)
+- **Margin of Safety**: 90% — PRESENT (IV $128 vs $67 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.7% insider ownership
 - **Mr. Market**: Neutral

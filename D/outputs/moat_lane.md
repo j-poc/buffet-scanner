@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: D
-*Generated: 2026-12-03 03:36 | Price: $69.94 | Mkt Cap: $62B*
+*Generated: 2026-12-04 05:04 | Price: $69.83 | Mkt Cap: $61B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric
@@ -20,7 +20,7 @@ Utilities / Utilities - Regulated Electric
 
 | Pillar | Score | Weight | Weighted | Rationale | Inversion Flag |
 |--------|-------|--------|----------|-----------|----------------|
-| Quality | 4.5/10 | 30% | 1.3 | Avg ROIC: 4.3% (4y); Earnings: 3/3 up-years (monotonic); 5y price drawdown: 0% (stable); FCF/NI: -277% (weak conversion); Gross margin: 47% (pricing power for Utilities) | - |
+| Quality | 4.0/10 | 30% | 1.2 | Avg ROIC: 4.3% (4y); Earnings: 3/3 up-years (monotonic); 5y price drawdown: 52% (moderate cyclicality); FCF/NI: -277% (weak conversion); Gross margin: 47% (pricing power for Utilities) | - |
 | Management | 4.0/10 | 25% | 1.0 | Insider ownership: 0.1% (minimal); Insider activity: 0B/0S last 6m; Restricted stock: 0.2% (low) | - |
 | Moat | 9.5/10 | 25% | 2.4 | Gross margin 47% vs sector strong cutoff 40% — strong pricing power; Operating margin 31% — durable for Utilities; Rev growth 24% — demand pull | - |
 | Valuation Fit | 8.5/10 | 20% | 1.7 | P/E 18.3x — fair price; 52w range position: 82%; Earnings yield < 7% — tight vs index | - |

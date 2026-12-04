@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MGM
-*Generated: 2026-12-03 03:37 | Price: $33.42 | Mkt Cap: $8B*
+*Generated: 2026-12-04 05:05 | Price: $33.46 | Mkt Cap: $8B*
 
 ## Sector Context
 Consumer Cyclical / Resorts & Casinos
@@ -36,7 +36,7 @@ Consumer Cyclical / Resorts & Casinos
 ## Mental Models Applied
 
 - **Circle of Competence**: Consumer Cyclical / Resorts & Casinos
-- **Margin of Safety**: 15% — thin (IV $39 at 15x)
+- **Margin of Safety**: 17% — thin (IV $39 at 15x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Aligned — 27.8% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

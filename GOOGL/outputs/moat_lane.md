@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GOOGL
-*Generated: 2026-12-03 03:35 | Price: $291.63 | Mkt Cap: $3585B*
+*Generated: 2026-12-04 05:03 | Price: $291.71 | Mkt Cap: $3586B*
 
 ## Sector Context
 Communication Services / Internet Content & Information

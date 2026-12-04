@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CSGP
-*Generated: 2026-12-03 03:36 | Price: $32.55 | Mkt Cap: $13B*
+*Generated: 2026-12-04 05:04 | Price: $32.56 | Mkt Cap: $13B*
 
 ## Sector Context
 Real Estate / Real Estate Services
@@ -36,7 +36,7 @@ Real Estate / Real Estate Services
 ## Mental Models Applied
 
 - **Circle of Competence**: Real Estate / Real Estate Services
-- **Margin of Safety**: -75% — ABSENT ($33 > IV $8 at 20x for 14% growth)
+- **Margin of Safety**: -74% — ABSENT ($33 > IV $9 at 20x for 14% growth)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.7% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

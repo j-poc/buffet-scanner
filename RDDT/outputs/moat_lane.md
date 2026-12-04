@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RDDT
-*Generated: 2026-12-03 03:37 | Price: $97.18 | Mkt Cap: $19B*
+*Generated: 2026-12-04 05:09 | Price: $97.57 | Mkt Cap: $19B*
 
 ## Sector Context
 Communication Services / Internet Content & Information

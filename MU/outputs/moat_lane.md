@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MU
-*Generated: 2026-12-03 03:37 | Price: $719.51 | Mkt Cap: $817B*
+*Generated: 2026-12-04 05:06 | Price: $761.1 | Mkt Cap: $864B*
 
 ## Sector Context
 Technology / Semiconductors
@@ -21,9 +21,9 @@ Technology / Semiconductors
 | Pillar | Score | Weight | Weighted | Rationale | Inversion Flag |
 |--------|-------|--------|----------|-----------|----------------|
 | Quality | 6.1/10 | 30% | 1.8 | Avg ROIC: 15.8% (4y); Earnings: 3/3 up-years (monotonic); 5y price drawdown: 58% (severe cyclicality); FCF/NI: 52%; Gross margin: 81% (pricing power for Technology) | - |
-| Management | 7.5/10 | 25% | 1.9 | Insider value: $1.9B (0.2%) — significant; Insider activity: 0B/0S last 6m; Restricted stock: 0.6% (low) | - |
+| Management | 7.5/10 | 25% | 1.9 | Insider value: $2.0B (0.2%) — significant; Insider activity: 0B/0S last 6m; Restricted stock: 0.6% (low) | - |
 | Moat | 9.5/10 | 25% | 2.4 | Gross margin 81% vs sector strong cutoff 60% — strong pricing power; Operating margin 75% — durable for Technology; Rev growth 379% — demand pull | - |
-| Valuation Fit | 10.0/10 | 20% | 2.0 | P/E 3.5x — deep value; 52w range position: 48%; Owner earnings yield: 3.6% | - |
+| Valuation Fit | 10.0/10 | 20% | 2.0 | P/E 3.7x — deep value; 52w range position: 52%; Owner earnings yield: 3.4% | - |
 | **TOTAL** | **8.1/10** | **100%** | **8.1** | | |
 
 ## Buffett Score: 8.1 / 10
@@ -36,7 +36,7 @@ Technology / Semiconductors
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Semiconductors
-- **Margin of Safety**: 174% — PRESENT (IV $1969 vs $720 at 25x)
+- **Margin of Safety**: 158% — PRESENT (IV $1966 vs $761 at 25x)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Neutral

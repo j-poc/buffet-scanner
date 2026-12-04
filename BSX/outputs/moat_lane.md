@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BSX
-*Generated: 2026-12-03 03:35 | Price: $44.09 | Mkt Cap: $64B*
+*Generated: 2026-12-04 05:04 | Price: $44.1 | Mkt Cap: $64B*
 
 ## Sector Context
 Healthcare / Medical Devices
@@ -36,7 +36,7 @@ Healthcare / Medical Devices
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Medical Devices
-- **Margin of Safety**: -20% — ABSENT ($44 > IV $35 at 15x for -22% growth)
+- **Margin of Safety**: -19% — ABSENT ($44 > IV $36 at 15x for -22% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

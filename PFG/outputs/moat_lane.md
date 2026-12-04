@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PFG
-*Generated: 2026-12-03 03:37 | Price: $109.03 | Mkt Cap: $23B*
+*Generated: 2026-12-04 05:06 | Price: $109.45 | Mkt Cap: $23B*
 
 ## Sector Context
 Financial Services / Asset Management
@@ -36,7 +36,7 @@ Financial Services / Asset Management
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Asset Management
-- **Margin of Safety**: 106% — PRESENT (IV $224 vs $109 at 25x)
+- **Margin of Safety**: 105% — PRESENT (IV $224 vs $109 at 25x)
 - **Lollapalooza Effect**: No (2 forces only: attractive valuation, secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 1.2% insider ownership
 - **Mr. Market**: Neutral

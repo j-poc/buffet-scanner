@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FTV
-*Generated: 2026-12-03 03:36 | Price: $67.93 | Mkt Cap: $20B*
+*Generated: 2026-12-04 05:05 | Price: $68.0 | Mkt Cap: $20B*
 
 ## Sector Context
 Technology / Scientific & Technical Instruments
@@ -36,7 +36,7 @@ Technology / Scientific & Technical Instruments
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Scientific & Technical Instruments
-- **Margin of Safety**: -21% — ABSENT ($68 > IV $54 at 25x for 25% growth)
+- **Margin of Safety**: -22% — ABSENT ($68 > IV $53 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.5% insider ownership
 - **Mr. Market**: Greedy — exercise caution

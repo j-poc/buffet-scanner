@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SPG
-*Generated: 2026-12-03 03:37 | Price: $230.68 | Mkt Cap: $87B*
+*Generated: 2026-12-04 05:09 | Price: $230.54 | Mkt Cap: $87B*
 
 ## Sector Context
 Real Estate / REIT - Retail
@@ -36,7 +36,7 @@ Real Estate / REIT - Retail
 ## Mental Models Applied
 
 - **Circle of Competence**: Real Estate / REIT - Retail
-- **Margin of Safety**: -10% — ABSENT ($231 > IV $207 at 15x for -17% growth)
+- **Margin of Safety**: -10% — ABSENT ($231 > IV $208 at 15x for -17% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 1.8% insider ownership
 - **Mr. Market**: Greedy — exercise caution

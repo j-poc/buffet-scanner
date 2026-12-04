@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PWR
-*Generated: 2026-12-03 03:37 | Price: $679.75 | Mkt Cap: $102B*
+*Generated: 2026-12-04 05:09 | Price: $680.28 | Mkt Cap: $103B*
 
 ## Sector Context
 Industrials / Engineering & Construction
@@ -36,7 +36,7 @@ Industrials / Engineering & Construction
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Engineering & Construction
-- **Margin of Safety**: -56% — ABSENT ($680 > IV $302 at 25x for 25% growth)
+- **Margin of Safety**: -59% — ABSENT ($680 > IV $276 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 0.7% insider ownership
 - **Mr. Market**: Neutral
