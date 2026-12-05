@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KIM
-*Generated: 2026-12-04 05:05 | Price: $25.4 | Mkt Cap: $17B*
+*Generated: 2026-12-05 13:10 | Price: $25.38 | Mkt Cap: $17B*
 
 ## Sector Context
 Real Estate / REIT - Retail

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CF
-*Generated: 2026-12-04 05:04 | Price: $120.24 | Mkt Cap: $18B*
+*Generated: 2026-12-05 13:09 | Price: $120.31 | Mkt Cap: $18B*
 
 ## Sector Context
 Basic Materials / Agricultural Inputs

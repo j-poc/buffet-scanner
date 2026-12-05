@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PSX
-*Generated: 2026-12-04 05:06 | Price: $251.23 | Mkt Cap: $98B*
+*Generated: 2026-12-05 13:11 | Price: $251.83 | Mkt Cap: $98B*
 
 ## Sector Context
 Energy / Oil & Gas Refining & Marketing
@@ -36,7 +36,7 @@ Energy / Oil & Gas Refining & Marketing
 ## Mental Models Applied
 
 - **Circle of Competence**: Energy / Oil & Gas Refining & Marketing
-- **Margin of Safety**: 208% — PRESENT (IV $775 vs $251 at 25x)
+- **Margin of Safety**: 210% — PRESENT (IV $780 vs $252 at 25x)
 - **Lollapalooza Effect**: No (2 forces only: attractive valuation, secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 0.2% insider ownership
 - **Mr. Market**: Neutral

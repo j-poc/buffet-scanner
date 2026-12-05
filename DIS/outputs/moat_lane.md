@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DIS
-*Generated: 2026-12-04 05:09 | Price: $129.95 | Mkt Cap: $222B*
+*Generated: 2026-12-05 13:14 | Price: $130.03 | Mkt Cap: $222B*
 
 ## Sector Context
 Communication Services / Entertainment

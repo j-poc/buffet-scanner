@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LHX
-*Generated: 2026-12-04 05:05 | Price: $269.82 | Mkt Cap: $50B*
+*Generated: 2026-12-05 13:10 | Price: $270.15 | Mkt Cap: $50B*
 
 ## Sector Context
 Industrials / Aerospace & Defense
@@ -36,7 +36,7 @@ Industrials / Aerospace & Defense
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Aerospace & Defense
-- **Margin of Safety**: 1% — thin (IV $272 at 25x)
+- **Margin of Safety**: -1% — ABSENT ($270 > IV $268 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.5% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

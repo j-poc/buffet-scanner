@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TEL
-*Generated: 2026-12-04 05:09 | Price: $216.41 | Mkt Cap: $62B*
+*Generated: 2026-12-05 13:14 | Price: $216.61 | Mkt Cap: $62B*
 
 ## Sector Context
 Technology / Electronic Components

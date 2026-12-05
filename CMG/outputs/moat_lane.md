@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CMG
-*Generated: 2026-12-04 05:04 | Price: $38.6 | Mkt Cap: $49B*
+*Generated: 2026-12-05 13:09 | Price: $38.65 | Mkt Cap: $49B*
 
 ## Sector Context
 Consumer Cyclical / Restaurants

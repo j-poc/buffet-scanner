@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NOC
-*Generated: 2026-12-04 05:06 | Price: $585.63 | Mkt Cap: $83B*
+*Generated: 2026-12-05 13:11 | Price: $586.8 | Mkt Cap: $83B*
 
 ## Sector Context
 Industrials / Aerospace & Defense
@@ -36,7 +36,7 @@ Industrials / Aerospace & Defense
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Aerospace & Defense
-- **Margin of Safety**: -19% — ABSENT ($586 > IV $475 at 15x for 3% growth)
+- **Margin of Safety**: -19% — ABSENT ($587 > IV $475 at 15x for 3% growth)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Neutral

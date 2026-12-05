@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EOG
-*Generated: 2026-12-04 05:04 | Price: $149.75 | Mkt Cap: $78B*
+*Generated: 2026-12-05 13:09 | Price: $149.91 | Mkt Cap: $78B*
 
 ## Sector Context
 Energy / Oil & Gas E&P
@@ -36,7 +36,7 @@ Energy / Oil & Gas E&P
 ## Mental Models Applied
 
 - **Circle of Competence**: Energy / Oil & Gas E&P
-- **Margin of Safety**: 159% — PRESENT (IV $387 vs $150 at 25x)
+- **Margin of Safety**: 158% — PRESENT (IV $387 vs $150 at 25x)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Neutral

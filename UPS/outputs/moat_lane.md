@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: UPS
-*Generated: 2026-12-04 05:09 | Price: $119.13 | Mkt Cap: $101B*
+*Generated: 2026-12-05 13:14 | Price: $119.1 | Mkt Cap: $101B*
 
 ## Sector Context
 Industrials / Integrated Freight & Logistics
@@ -36,7 +36,7 @@ Industrials / Integrated Freight & Logistics
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Integrated Freight & Logistics
-- **Margin of Safety**: -34% — ABSENT ($119 > IV $79 at 15x for -12% growth)
+- **Margin of Safety**: -35% — ABSENT ($119 > IV $78 at 15x for -12% growth)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.0% insider ownership
 - **Mr. Market**: Greedy — exercise caution
