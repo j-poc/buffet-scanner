@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: UPS
-*Generated: 2026-12-05 13:14 | Price: $119.1 | Mkt Cap: $101B*
+*Generated: 2026-12-06 13:12 | Price: $119.1 | Mkt Cap: $101B*
 
 ## Sector Context
 Industrials / Integrated Freight & Logistics

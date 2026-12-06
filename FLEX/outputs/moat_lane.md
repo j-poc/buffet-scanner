@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FLEX
-*Generated: 2026-12-05 13:09 | Price: $73.98 | Mkt Cap: $27B*
+*Generated: 2026-12-06 13:08 | Price: $73.98 | Mkt Cap: $27B*
 
 ## Sector Context
 Technology / Electronic Components

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VRSN
-*Generated: 2026-12-05 13:14 | Price: $337.42 | Mkt Cap: $30B*
+*Generated: 2026-12-06 13:12 | Price: $337.42 | Mkt Cap: $30B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (9.6% inst.) as insider
 

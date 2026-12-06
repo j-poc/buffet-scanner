@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TGT
-*Generated: 2026-12-05 13:14 | Price: $176.84 | Mkt Cap: $80B*
+*Generated: 2026-12-06 13:12 | Price: $176.84 | Mkt Cap: $80B*
 
 ## Sector Context
 Consumer Defensive / Discount Stores

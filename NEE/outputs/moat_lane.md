@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NEE
-*Generated: 2026-12-05 13:10 | Price: $87.44 | Mkt Cap: $183B*
+*Generated: 2026-12-06 13:09 | Price: $87.44 | Mkt Cap: $183B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

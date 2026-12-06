@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PLTR
-*Generated: 2026-12-05 13:11 | Price: $177.92 | Mkt Cap: $429B*
+*Generated: 2026-12-06 13:09 | Price: $177.92 | Mkt Cap: $429B*
 
 ## Sector Context
 Technology / Software - Infrastructure

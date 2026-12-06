@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LDOS
-*Generated: 2026-12-05 13:10 | Price: $140.67 | Mkt Cap: $17B*
+*Generated: 2026-12-06 13:08 | Price: $140.67 | Mkt Cap: $17B*
 
 ## Sector Context
 Technology / Information Technology Services

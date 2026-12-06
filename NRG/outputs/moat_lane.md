@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NRG
-*Generated: 2026-12-05 13:11 | Price: $99.39 | Mkt Cap: $21B*
+*Generated: 2026-12-06 13:09 | Price: $99.39 | Mkt Cap: $21B*
 
 ## Sector Context
 Utilities / Utilities - Independent Power Producers

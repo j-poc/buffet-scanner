@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HIG
-*Generated: 2026-12-05 13:10 | Price: $134.47 | Mkt Cap: $36B*
+*Generated: 2026-12-06 13:08 | Price: $134.47 | Mkt Cap: $36B*
 
 ## Sector Context
 Financial Services / Insurance - Diversified

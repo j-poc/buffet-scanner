@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KEY
-*Generated: 2026-12-05 13:10 | Price: $19.22 | Mkt Cap: $20B*
+*Generated: 2026-12-06 13:08 | Price: $19.22 | Mkt Cap: $20B*
 
 ## Sector Context
 Financial Services / Banks - Regional

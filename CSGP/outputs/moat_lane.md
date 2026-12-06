@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CSGP
-*Generated: 2026-12-05 13:09 | Price: $33.43 | Mkt Cap: $13B*
+*Generated: 2026-12-06 13:07 | Price: $33.43 | Mkt Cap: $13B*
 
 ## Sector Context
 Real Estate / Real Estate Services

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: OXY
-*Generated: 2026-12-05 13:11 | Price: $54.56 | Mkt Cap: $55B*
+*Generated: 2026-12-06 13:09 | Price: $54.56 | Mkt Cap: $55B*
 
 ## Sector Context
 Energy / Oil & Gas E&P

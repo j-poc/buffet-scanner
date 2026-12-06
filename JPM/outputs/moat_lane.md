@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: JPM
-*Generated: 2026-12-05 13:10 | Price: $317.85 | Mkt Cap: $844B*
+*Generated: 2026-12-06 13:08 | Price: $317.85 | Mkt Cap: $844B*
 
 ## Sector Context
 Financial Services / Banks - Diversified

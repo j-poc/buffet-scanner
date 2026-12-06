@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TXN
-*Generated: 2026-12-05 13:14 | Price: $282.19 | Mkt Cap: $258B*
+*Generated: 2026-12-06 13:12 | Price: $282.19 | Mkt Cap: $258B*
 
 ## Sector Context
 Technology / Semiconductors

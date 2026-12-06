@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CNP
-*Generated: 2026-12-05 13:09 | Price: $41.88 | Mkt Cap: $28B*
+*Generated: 2026-12-06 13:07 | Price: $41.88 | Mkt Cap: $28B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

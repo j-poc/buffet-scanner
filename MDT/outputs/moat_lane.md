@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MDT
-*Generated: 2026-12-05 13:10 | Price: $94.06 | Mkt Cap: $115B*
+*Generated: 2026-12-06 13:09 | Price: $94.06 | Mkt Cap: $115B*
 
 ## Sector Context
 Healthcare / Medical Devices

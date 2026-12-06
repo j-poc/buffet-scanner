@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MDLZ
-*Generated: 2026-12-05 13:10 | Price: $66.53 | Mkt Cap: $84B*
+*Generated: 2026-12-06 13:09 | Price: $66.53 | Mkt Cap: $84B*
 
 ## Sector Context
 Consumer Defensive / Confectioners

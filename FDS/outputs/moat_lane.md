@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FDS
-*Generated: 2026-12-05 13:09 | Price: $332.06 | Mkt Cap: $12B*
+*Generated: 2026-12-06 13:08 | Price: $332.06 | Mkt Cap: $12B*
 
 ## Sector Context
 Financial Services / Financial Data & Stock Exchanges

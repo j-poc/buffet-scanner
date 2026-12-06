@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TDG
-*Generated: 2026-12-05 13:14 | Price: $1216.82 | Mkt Cap: $66B*
+*Generated: 2026-12-06 13:12 | Price: $1216.82 | Mkt Cap: $66B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SPGI
-*Generated: 2026-12-05 13:14 | Price: $469.16 | Mkt Cap: $136B*
+*Generated: 2026-12-06 13:12 | Price: $469.16 | Mkt Cap: $136B*
 
 ## Sector Context
 Financial Services / Financial Data & Stock Exchanges

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FFIV
-*Generated: 2026-12-05 13:09 | Price: $395.9 | Mkt Cap: $23B*
+*Generated: 2026-12-06 13:08 | Price: $395.9 | Mkt Cap: $23B*
 
 ## Sector Context
 Technology / Software - Infrastructure

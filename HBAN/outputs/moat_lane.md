@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HBAN
-*Generated: 2026-12-05 13:10 | Price: $14.3 | Mkt Cap: $29B*
+*Generated: 2026-12-06 13:08 | Price: $14.3 | Mkt Cap: $29B*
 
 ## Sector Context
 Financial Services / Banks - Regional

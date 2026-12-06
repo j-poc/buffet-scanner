@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HUM
-*Generated: 2026-12-05 13:10 | Price: $429.61 | Mkt Cap: $52B*
+*Generated: 2026-12-06 13:08 | Price: $429.61 | Mkt Cap: $52B*
 
 ## Sector Context
 Healthcare / Healthcare Plans

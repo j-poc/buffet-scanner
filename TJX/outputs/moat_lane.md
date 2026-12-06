@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TJX
-*Generated: 2026-12-05 13:14 | Price: $138.83 | Mkt Cap: $152B*
+*Generated: 2026-12-06 13:12 | Price: $138.83 | Mkt Cap: $152B*
 
 ## Sector Context
 Consumer Cyclical / Apparel Retail

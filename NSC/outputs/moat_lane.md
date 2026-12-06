@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NSC
-*Generated: 2026-12-05 13:11 | Price: $338.91 | Mkt Cap: $76B*
+*Generated: 2026-12-06 13:09 | Price: $338.91 | Mkt Cap: $76B*
 
 ## Sector Context
 Industrials / Railroads

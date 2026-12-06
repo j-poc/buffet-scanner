@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SWK
-*Generated: 2026-12-05 13:14 | Price: $109.58 | Mkt Cap: $16B*
+*Generated: 2026-12-06 13:12 | Price: $109.58 | Mkt Cap: $16B*
 
 ## Sector Context
 Industrials / Tools & Accessories

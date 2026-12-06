@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TECH
-*Generated: 2026-12-05 13:08 | Price: $72.99 | Mkt Cap: $11B*
+*Generated: 2026-12-06 13:07 | Price: $72.99 | Mkt Cap: $11B*
 
 ## Sector Context
 Healthcare / Biotechnology

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CVS
-*Generated: 2026-12-05 13:09 | Price: $86.05 | Mkt Cap: $110B*
+*Generated: 2026-12-06 13:07 | Price: $86.05 | Mkt Cap: $110B*
 
 ## Sector Context
 Healthcare / Healthcare Plans

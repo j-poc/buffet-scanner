@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AXP
-*Generated: 2026-12-05 13:08 | Price: $309.04 | Mkt Cap: $207B*
+*Generated: 2026-12-06 13:06 | Price: $309.04 | Mkt Cap: $207B*
 
 ## Sector Context
 Financial Services / Credit Services

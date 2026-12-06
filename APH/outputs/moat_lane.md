@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: APH
-*Generated: 2026-12-05 13:08 | Price: $79.33 | Mkt Cap: $196B*
+*Generated: 2026-12-06 13:07 | Price: $79.33 | Mkt Cap: $196B*
 
 ## Sector Context
 Technology / Electronic Components

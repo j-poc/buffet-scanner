@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DOC
-*Generated: 2026-12-05 13:10 | Price: $20.7 | Mkt Cap: $15B*
+*Generated: 2026-12-06 13:08 | Price: $20.7 | Mkt Cap: $15B*
 
 ## Sector Context
 Real Estate / REIT - Healthcare Facilities

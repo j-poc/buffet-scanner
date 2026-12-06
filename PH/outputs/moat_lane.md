@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PH
-*Generated: 2026-12-05 13:11 | Price: $951.1 | Mkt Cap: $120B*
+*Generated: 2026-12-06 13:09 | Price: $951.1 | Mkt Cap: $120B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

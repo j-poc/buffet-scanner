@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KDP
-*Generated: 2026-12-05 13:10 | Price: $35.16 | Mkt Cap: $50B*
+*Generated: 2026-12-06 13:08 | Price: $35.16 | Mkt Cap: $50B*
 
 ## Sector Context
 Consumer Defensive / Beverages - Non-Alcoholic

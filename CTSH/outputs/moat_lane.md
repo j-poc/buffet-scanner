@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CTSH
-*Generated: 2026-12-05 13:09 | Price: $66.02 | Mkt Cap: $30B*
+*Generated: 2026-12-06 13:07 | Price: $66.02 | Mkt Cap: $30B*
 
 ## Sector Context
 Technology / Information Technology Services

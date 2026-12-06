@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CNC
-*Generated: 2026-12-05 13:09 | Price: $65.27 | Mkt Cap: $32B*
+*Generated: 2026-12-06 13:07 | Price: $65.27 | Mkt Cap: $32B*
 
 ## Sector Context
 Healthcare / Healthcare Plans

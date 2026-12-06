@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ECL
-*Generated: 2026-12-05 13:09 | Price: $313.33 | Mkt Cap: $88B*
+*Generated: 2026-12-06 13:07 | Price: $313.33 | Mkt Cap: $88B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals

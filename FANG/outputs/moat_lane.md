@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FANG
-*Generated: 2026-12-05 13:09 | Price: $182.37 | Mkt Cap: $51B*
+*Generated: 2026-12-06 13:07 | Price: $182.37 | Mkt Cap: $51B*
 
 ## Sector Context
 Energy / Oil & Gas E&P

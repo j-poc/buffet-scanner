@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SBAC
-*Generated: 2026-12-05 13:14 | Price: $181.7 | Mkt Cap: $19B*
+*Generated: 2026-12-06 13:12 | Price: $181.7 | Mkt Cap: $19B*
 
 ## Sector Context
 Real Estate / REIT - Specialty

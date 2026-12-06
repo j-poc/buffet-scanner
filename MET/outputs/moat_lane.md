@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MET
-*Generated: 2026-12-05 13:10 | Price: $99.53 | Mkt Cap: $63B*
+*Generated: 2026-12-06 13:09 | Price: $99.53 | Mkt Cap: $63B*
 
 ## Sector Context
 Financial Services / Insurance - Life

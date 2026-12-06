@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: XYL
-*Generated: 2026-12-05 13:14 | Price: $100.37 | Mkt Cap: $23B*
+*Generated: 2026-12-06 13:13 | Price: $100.37 | Mkt Cap: $23B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

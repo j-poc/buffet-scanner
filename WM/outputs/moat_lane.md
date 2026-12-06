@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WM
-*Generated: 2026-12-05 13:14 | Price: $244.42 | Mkt Cap: $97B*
+*Generated: 2026-12-06 13:13 | Price: $244.42 | Mkt Cap: $97B*
 
 ## Sector Context
 Industrials / Waste Management

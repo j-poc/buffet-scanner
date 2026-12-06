@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DD
-*Generated: 2026-12-05 13:09 | Price: $160.72 | Mkt Cap: $21B*
+*Generated: 2026-12-06 13:07 | Price: $160.72 | Mkt Cap: $21B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals

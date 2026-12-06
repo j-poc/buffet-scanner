@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PTC
-*Generated: 2026-12-05 13:11 | Price: $196.5 | Mkt Cap: $21B*
+*Generated: 2026-12-06 13:12 | Price: $196.5 | Mkt Cap: $21B*
 
 ## Sector Context
 Technology / Software - Application

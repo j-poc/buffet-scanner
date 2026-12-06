@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TER
-*Generated: 2026-12-05 13:14 | Price: $235.6 | Mkt Cap: $37B*
+*Generated: 2026-12-06 13:12 | Price: $235.6 | Mkt Cap: $37B*
 
 ## Sector Context
 Technology / Semiconductor Equipment & Materials

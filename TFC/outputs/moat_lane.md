@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TFC
-*Generated: 2026-12-05 13:14 | Price: $46.1 | Mkt Cap: $55B*
+*Generated: 2026-12-06 13:12 | Price: $46.1 | Mkt Cap: $55B*
 
 ## Sector Context
 Financial Services / Banks - Regional

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MSFT
-*Generated: 2026-12-05 13:10 | Price: $450.0 | Mkt Cap: $3342B*
+*Generated: 2026-12-06 13:09 | Price: $450.0 | Mkt Cap: $3342B*
 
 ## Sector Context
 Technology / Software - Infrastructure

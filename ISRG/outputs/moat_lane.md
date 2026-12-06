@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ISRG
-*Generated: 2026-12-05 13:10 | Price: $421.63 | Mkt Cap: $146B*
+*Generated: 2026-12-06 13:08 | Price: $421.63 | Mkt Cap: $146B*
 
 ## Sector Context
 Healthcare / Medical Instruments & Supplies

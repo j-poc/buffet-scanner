@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BKNG
-*Generated: 2026-12-05 13:08 | Price: $150.5 | Mkt Cap: $112B*
+*Generated: 2026-12-06 13:07 | Price: $150.5 | Mkt Cap: $112B*
 
 ## Sector Context
 Consumer Cyclical / Travel Services

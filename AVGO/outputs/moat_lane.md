@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AVGO
-*Generated: 2026-12-05 13:08 | Price: $317.18 | Mkt Cap: $1514B*
+*Generated: 2026-12-06 13:07 | Price: $317.18 | Mkt Cap: $1514B*
 
 ## Sector Context
 Technology / Semiconductors

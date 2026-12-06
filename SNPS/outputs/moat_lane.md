@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SNPS
-*Generated: 2026-12-05 13:14 | Price: $406.45 | Mkt Cap: $78B*
+*Generated: 2026-12-06 13:12 | Price: $406.45 | Mkt Cap: $78B*
 
 ## Sector Context
 Technology / Software - Infrastructure

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MRSH
-*Generated: 2026-12-05 13:10 | Price: $215.28 | Mkt Cap: $102B*
+*Generated: 2026-12-06 13:08 | Price: $215.28 | Mkt Cap: $102B*
 
 ## Sector Context
 Financial Services / Insurance Brokers

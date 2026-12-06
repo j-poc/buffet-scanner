@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EW
-*Generated: 2026-12-05 13:09 | Price: $107.67 | Mkt Cap: $62B*
+*Generated: 2026-12-06 13:07 | Price: $107.67 | Mkt Cap: $62B*
 
 ## Sector Context
 Healthcare / Medical Devices

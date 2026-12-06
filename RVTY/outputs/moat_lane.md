@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RVTY
-*Generated: 2026-12-05 13:14 | Price: $157.53 | Mkt Cap: $18B*
+*Generated: 2026-12-06 13:12 | Price: $157.53 | Mkt Cap: $18B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research

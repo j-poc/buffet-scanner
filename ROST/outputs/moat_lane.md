@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ROST
-*Generated: 2026-12-05 13:14 | Price: $205.03 | Mkt Cap: $66B*
+*Generated: 2026-12-06 13:12 | Price: $205.03 | Mkt Cap: $66B*
 
 ## Sector Context
 Consumer Cyclical / Apparel Retail

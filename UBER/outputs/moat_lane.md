@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: UBER
-*Generated: 2026-12-05 13:14 | Price: $64.56 | Mkt Cap: $132B*
+*Generated: 2026-12-06 13:12 | Price: $64.56 | Mkt Cap: $132B*
 
 ## Sector Context
 Technology / Software - Application

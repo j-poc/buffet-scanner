@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: JKHY
-*Generated: 2026-12-05 13:10 | Price: $174.54 | Mkt Cap: $12B*
+*Generated: 2026-12-06 13:08 | Price: $174.54 | Mkt Cap: $12B*
 
 ## Sector Context
 Technology / Information Technology Services

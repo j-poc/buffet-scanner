@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ICE
-*Generated: 2026-12-05 13:10 | Price: $176.49 | Mkt Cap: $99B*
+*Generated: 2026-12-06 13:08 | Price: $176.49 | Mkt Cap: $99B*
 
 ## Sector Context
 Financial Services / Financial Data & Stock Exchanges

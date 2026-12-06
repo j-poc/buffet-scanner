@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HRL
-*Generated: 2026-12-05 13:10 | Price: $20.3 | Mkt Cap: $11B*
+*Generated: 2026-12-06 13:08 | Price: $20.3 | Mkt Cap: $11B*
 
 ## Sector Context
 Consumer Defensive / Packaged Foods

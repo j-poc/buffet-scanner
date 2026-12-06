@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PGR
-*Generated: 2026-12-05 13:11 | Price: $229.16 | Mkt Cap: $132B*
+*Generated: 2026-12-06 13:12 | Price: $229.16 | Mkt Cap: $132B*
 
 ## Sector Context
 Financial Services / Insurance - Property & Casualty

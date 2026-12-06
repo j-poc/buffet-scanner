@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CAH
-*Generated: 2026-12-05 13:08 | Price: $270.11 | Mkt Cap: $62B*
+*Generated: 2026-12-06 13:07 | Price: $270.11 | Mkt Cap: $62B*
 
 ## Sector Context
 Healthcare / Medical Distribution

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PPG
-*Generated: 2026-12-05 13:11 | Price: $125.44 | Mkt Cap: $28B*
+*Generated: 2026-12-06 13:12 | Price: $125.44 | Mkt Cap: $28B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals

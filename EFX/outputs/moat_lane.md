@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EFX
-*Generated: 2026-12-05 13:09 | Price: $178.77 | Mkt Cap: $21B*
+*Generated: 2026-12-06 13:08 | Price: $178.77 | Mkt Cap: $21B*
 
 ## Sector Context
 Industrials / Consulting Services

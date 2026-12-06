@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WSM
-*Generated: 2026-12-05 13:14 | Price: $193.32 | Mkt Cap: $23B*
+*Generated: 2026-12-06 13:13 | Price: $193.32 | Mkt Cap: $23B*
 
 ## Sector Context
 Consumer Cyclical / Specialty Retail

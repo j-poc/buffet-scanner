@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SKYD
-*Generated: 2026-12-05 13:14 | Price: $6.41 | Mkt Cap: $32B*
+*Generated: 2026-12-06 13:12 | Price: $6.41 | Mkt Cap: $32B*
 
 ## Sector Context
 Communication Services / Entertainment

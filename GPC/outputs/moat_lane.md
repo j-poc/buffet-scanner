@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GPC
-*Generated: 2026-12-05 13:10 | Price: $125.25 | Mkt Cap: $17B*
+*Generated: 2026-12-06 13:08 | Price: $125.25 | Mkt Cap: $17B*
 
 ## Sector Context
 Consumer Cyclical / Auto Parts

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WMT
-*Generated: 2026-12-05 13:14 | Price: $126.76 | Mkt Cap: $1004B*
+*Generated: 2026-12-06 13:13 | Price: $126.76 | Mkt Cap: $1004B*
 
 ## Sector Context
 Consumer Defensive / Discount Stores

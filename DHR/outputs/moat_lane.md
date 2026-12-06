@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DHR
-*Generated: 2026-12-05 13:09 | Price: $232.6 | Mkt Cap: $164B*
+*Generated: 2026-12-06 13:07 | Price: $232.6 | Mkt Cap: $164B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research

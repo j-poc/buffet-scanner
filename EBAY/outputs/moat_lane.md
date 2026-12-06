@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EBAY
-*Generated: 2026-12-05 13:09 | Price: $108.01 | Mkt Cap: $47B*
+*Generated: 2026-12-06 13:07 | Price: $108.01 | Mkt Cap: $47B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (8.2% inst.) as insider
 

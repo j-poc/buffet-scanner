@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IT
-*Generated: 2026-12-05 13:09 | Price: $189.74 | Mkt Cap: $12B*
+*Generated: 2026-12-06 13:08 | Price: $189.74 | Mkt Cap: $12B*
 
 ## Sector Context
 Technology / Information Technology Services

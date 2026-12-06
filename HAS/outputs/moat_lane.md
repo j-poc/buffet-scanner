@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HAS
-*Generated: 2026-12-05 13:10 | Price: $112.62 | Mkt Cap: $16B*
+*Generated: 2026-12-06 13:08 | Price: $112.62 | Mkt Cap: $16B*
 
 ## Sector Context
 Consumer Cyclical / Leisure

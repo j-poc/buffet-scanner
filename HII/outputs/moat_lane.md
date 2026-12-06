@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HII
-*Generated: 2026-12-05 13:10 | Price: $315.12 | Mkt Cap: $12B*
+*Generated: 2026-12-06 13:08 | Price: $315.12 | Mkt Cap: $12B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

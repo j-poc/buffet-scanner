@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NVR
-*Generated: 2026-12-05 13:11 | Price: $5667.34 | Mkt Cap: $15B*
+*Generated: 2026-12-06 13:09 | Price: $5667.34 | Mkt Cap: $15B*
 
 > ⚠ DATA: yfinance misclassified Vanguard Capital Management LLC (6.3% inst.) as insider
 

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ADM
-*Generated: 2026-12-05 13:08 | Price: $66.02 | Mkt Cap: $31B*
+*Generated: 2026-12-06 13:07 | Price: $66.02 | Mkt Cap: $31B*
 
 ## Sector Context
 Consumer Defensive / Farm Products

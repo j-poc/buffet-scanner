@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EG
-*Generated: 2026-12-05 13:09 | Price: $416.28 | Mkt Cap: $15B*
+*Generated: 2026-12-06 13:08 | Price: $416.28 | Mkt Cap: $15B*
 
 ## Sector Context
 Financial Services / Insurance - Reinsurance

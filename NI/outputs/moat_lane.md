@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NI
-*Generated: 2026-12-05 13:11 | Price: $44.69 | Mkt Cap: $21B*
+*Generated: 2026-12-06 13:09 | Price: $44.69 | Mkt Cap: $21B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Gas

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GS
-*Generated: 2026-12-05 13:10 | Price: $819.5 | Mkt Cap: $236B*
+*Generated: 2026-12-06 13:08 | Price: $819.5 | Mkt Cap: $236B*
 
 ## Sector Context
 Financial Services / Capital Markets

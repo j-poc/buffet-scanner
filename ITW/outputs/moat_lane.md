@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ITW
-*Generated: 2026-12-05 13:10 | Price: $288.23 | Mkt Cap: $82B*
+*Generated: 2026-12-06 13:08 | Price: $288.23 | Mkt Cap: $82B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

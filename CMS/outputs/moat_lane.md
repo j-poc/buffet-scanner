@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CMS
-*Generated: 2026-12-05 13:09 | Price: $71.28 | Mkt Cap: $22B*
+*Generated: 2026-12-06 13:07 | Price: $71.28 | Mkt Cap: $22B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

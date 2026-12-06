@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BKR
-*Generated: 2026-12-05 13:08 | Price: $48.91 | Mkt Cap: $49B*
+*Generated: 2026-12-06 13:07 | Price: $48.91 | Mkt Cap: $49B*
 
 ## Sector Context
 Energy / Oil & Gas Equipment & Services

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EXPE
-*Generated: 2026-12-05 13:09 | Price: $258.23 | Mkt Cap: $31B*
+*Generated: 2026-12-06 13:08 | Price: $258.23 | Mkt Cap: $31B*
 
 ## Sector Context
 Consumer Cyclical / Travel Services

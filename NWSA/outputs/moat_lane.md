@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NWSA
-*Generated: 2026-12-05 13:10 | Price: $26.2 | Mkt Cap: $14B*
+*Generated: 2026-12-06 13:09 | Price: $26.2 | Mkt Cap: $14B*
 
 ## Sector Context
 Communication Services / Entertainment

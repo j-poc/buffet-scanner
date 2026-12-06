@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LIN
-*Generated: 2026-12-05 13:10 | Price: $528.92 | Mkt Cap: $243B*
+*Generated: 2026-12-06 13:08 | Price: $528.92 | Mkt Cap: $243B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ABNB
-*Generated: 2026-12-05 13:08 | Price: $180.46 | Mkt Cap: $108B*
+*Generated: 2026-12-06 13:06 | Price: $180.46 | Mkt Cap: $108B*
 
 ## Sector Context
 Consumer Cyclical / Travel Services

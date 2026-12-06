@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MCK
-*Generated: 2026-12-05 13:10 | Price: $1073.8 | Mkt Cap: $124B*
+*Generated: 2026-12-06 13:09 | Price: $1073.8 | Mkt Cap: $124B*
 
 ## Sector Context
 Healthcare / Medical Distribution

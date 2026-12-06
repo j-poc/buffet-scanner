@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AIG
-*Generated: 2026-12-05 13:08 | Price: $80.25 | Mkt Cap: $42B*
+*Generated: 2026-12-06 13:07 | Price: $80.25 | Mkt Cap: $42B*
 
 ## Sector Context
 Financial Services / Insurance - Diversified

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CCL
-*Generated: 2026-12-05 13:09 | Price: $29.02 | Mkt Cap: $39B*
+*Generated: 2026-12-06 13:07 | Price: $29.02 | Mkt Cap: $39B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.0% inst.) as insider
 

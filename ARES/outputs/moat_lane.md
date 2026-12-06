@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ARES
-*Generated: 2026-12-05 13:08 | Price: $137.75 | Mkt Cap: $46B*
+*Generated: 2026-12-06 13:07 | Price: $137.75 | Mkt Cap: $46B*
 
 ## Sector Context
 Financial Services / Asset Management

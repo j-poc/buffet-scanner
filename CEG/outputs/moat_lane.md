@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CEG
-*Generated: 2026-12-05 13:09 | Price: $248.05 | Mkt Cap: $87B*
+*Generated: 2026-12-06 13:07 | Price: $248.05 | Mkt Cap: $87B*
 
 ## Sector Context
 Utilities / Utilities - Independent Power Producers

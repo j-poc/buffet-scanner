@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: META
-*Generated: 2026-12-05 13:10 | Price: $625.7 | Mkt Cap: $1599B*
+*Generated: 2026-12-06 13:09 | Price: $625.7 | Mkt Cap: $1599B*
 
 ## Sector Context
 Communication Services / Internet Content & Information

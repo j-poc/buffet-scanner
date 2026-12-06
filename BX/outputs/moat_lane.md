@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BX
-*Generated: 2026-12-05 13:08 | Price: $121.88 | Mkt Cap: $150B*
+*Generated: 2026-12-06 13:07 | Price: $121.88 | Mkt Cap: $150B*
 
 ## Sector Context
 Financial Services / Asset Management
@@ -36,7 +36,7 @@ Financial Services / Asset Management
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Asset Management
-- **Margin of Safety**: -43% — ABSENT ($122 > IV $69 at 15x for 4% growth)
+- **Margin of Safety**: -45% — ABSENT ($122 > IV $67 at 15x for 4% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 1.2% insider ownership
 - **Mr. Market**: Neutral

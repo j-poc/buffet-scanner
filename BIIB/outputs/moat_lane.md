@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BIIB
-*Generated: 2026-12-05 13:08 | Price: $301.54 | Mkt Cap: $45B*
+*Generated: 2026-12-06 13:07 | Price: $301.54 | Mkt Cap: $45B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General

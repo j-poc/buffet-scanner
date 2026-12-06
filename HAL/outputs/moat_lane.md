@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HAL
-*Generated: 2026-12-05 13:10 | Price: $31.66 | Mkt Cap: $26B*
+*Generated: 2026-12-06 13:08 | Price: $31.66 | Mkt Cap: $26B*
 
 ## Sector Context
 Energy / Oil & Gas Equipment & Services

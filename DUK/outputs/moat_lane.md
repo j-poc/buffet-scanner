@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DUK
-*Generated: 2026-12-05 13:09 | Price: $132.17 | Mkt Cap: $103B*
+*Generated: 2026-12-06 13:07 | Price: $132.17 | Mkt Cap: $103B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

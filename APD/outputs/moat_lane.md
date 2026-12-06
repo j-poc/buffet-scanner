@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: APD
-*Generated: 2026-12-05 13:08 | Price: $318.48 | Mkt Cap: $71B*
+*Generated: 2026-12-06 13:06 | Price: $318.48 | Mkt Cap: $71B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MCD
-*Generated: 2026-12-05 13:10 | Price: $284.64 | Mkt Cap: $201B*
+*Generated: 2026-12-06 13:09 | Price: $284.64 | Mkt Cap: $201B*
 
 ## Sector Context
 Consumer Cyclical / Restaurants

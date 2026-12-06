@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WRB
-*Generated: 2026-12-05 13:14 | Price: $76.89 | Mkt Cap: $29B*
+*Generated: 2026-12-06 13:13 | Price: $76.89 | Mkt Cap: $29B*
 
 ## Sector Context
 Financial Services / Insurance - Property & Casualty

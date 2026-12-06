@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CL
-*Generated: 2026-12-05 13:09 | Price: $99.08 | Mkt Cap: $79B*
+*Generated: 2026-12-06 13:07 | Price: $99.08 | Mkt Cap: $79B*
 
 ## Sector Context
 Consumer Defensive / Household & Personal Products

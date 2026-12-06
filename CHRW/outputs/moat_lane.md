@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CHRW
-*Generated: 2026-12-05 13:08 | Price: $147.1 | Mkt Cap: $17B*
+*Generated: 2026-12-06 13:07 | Price: $147.1 | Mkt Cap: $17B*
 
 ## Sector Context
 Industrials / Integrated Freight & Logistics

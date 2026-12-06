@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MRNA
-*Generated: 2026-12-05 13:10 | Price: $253.34 | Mkt Cap: $103B*
+*Generated: 2026-12-06 13:09 | Price: $253.34 | Mkt Cap: $103B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (6.9% inst.) as insider
 

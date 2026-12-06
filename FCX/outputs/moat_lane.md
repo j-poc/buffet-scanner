@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FCX
-*Generated: 2026-12-05 13:09 | Price: $54.06 | Mkt Cap: $78B*
+*Generated: 2026-12-06 13:08 | Price: $54.06 | Mkt Cap: $78B*
 
 ## Sector Context
 Basic Materials / Copper

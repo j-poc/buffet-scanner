@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PSX
-*Generated: 2026-12-05 13:11 | Price: $251.83 | Mkt Cap: $98B*
+*Generated: 2026-12-06 13:09 | Price: $251.83 | Mkt Cap: $98B*
 
 ## Sector Context
 Energy / Oil & Gas Refining & Marketing

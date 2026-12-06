@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LULU
-*Generated: 2026-12-05 13:10 | Price: $102.56 | Mkt Cap: $12B*
+*Generated: 2026-12-06 13:08 | Price: $102.56 | Mkt Cap: $12B*
 
 ## Sector Context
 Consumer Cyclical / Apparel Retail

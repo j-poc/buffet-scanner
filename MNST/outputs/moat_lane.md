@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MNST
-*Generated: 2026-12-05 13:10 | Price: $45.15 | Mkt Cap: $88B*
+*Generated: 2026-12-06 13:09 | Price: $45.15 | Mkt Cap: $88B*
 
 ## Sector Context
 Consumer Defensive / Beverages - Non-Alcoholic

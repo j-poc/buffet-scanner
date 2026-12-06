@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ROL
-*Generated: 2026-12-05 13:14 | Price: $37.16 | Mkt Cap: $18B*
+*Generated: 2026-12-06 13:12 | Price: $37.16 | Mkt Cap: $18B*
 
 ## Sector Context
 Consumer Cyclical / Personal Services

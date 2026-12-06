@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DVA
-*Generated: 2026-12-05 13:09 | Price: $165.51 | Mkt Cap: $10B*
+*Generated: 2026-12-06 13:07 | Price: $165.51 | Mkt Cap: $10B*
 
 ## Sector Context
 Healthcare / Medical Care Facilities

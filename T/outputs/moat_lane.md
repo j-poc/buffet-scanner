@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: T
-*Generated: 2026-12-05 13:08 | Price: $22.9 | Mkt Cap: $154B*
+*Generated: 2026-12-06 13:07 | Price: $22.9 | Mkt Cap: $154B*
 
 ## Sector Context
 Communication Services / Telecom Services

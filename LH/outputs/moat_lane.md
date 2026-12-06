@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LH
-*Generated: 2026-12-05 13:10 | Price: $381.83 | Mkt Cap: $31B*
+*Generated: 2026-12-06 13:08 | Price: $381.83 | Mkt Cap: $31B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research

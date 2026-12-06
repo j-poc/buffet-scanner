@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AVY
-*Generated: 2026-12-05 13:08 | Price: $186.44 | Mkt Cap: $14B*
+*Generated: 2026-12-06 13:07 | Price: $186.44 | Mkt Cap: $14B*
 
 ## Sector Context
 Consumer Cyclical / Packaging & Containers

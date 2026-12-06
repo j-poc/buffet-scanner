@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MGM
-*Generated: 2026-12-05 13:10 | Price: $32.77 | Mkt Cap: $8B*
+*Generated: 2026-12-06 13:09 | Price: $32.77 | Mkt Cap: $8B*
 
 ## Sector Context
 Consumer Cyclical / Resorts & Casinos

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WELL
-*Generated: 2026-12-05 13:14 | Price: $254.11 | Mkt Cap: $186B*
+*Generated: 2026-12-06 13:13 | Price: $254.11 | Mkt Cap: $186B*
 
 ## Sector Context
 Real Estate / REIT - Healthcare Facilities

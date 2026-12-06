@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AEP
-*Generated: 2026-12-05 13:08 | Price: $129.68 | Mkt Cap: $71B*
+*Generated: 2026-12-06 13:06 | Price: $129.68 | Mkt Cap: $71B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric
@@ -36,7 +36,7 @@ Utilities / Utilities - Regulated Electric
 ## Mental Models Applied
 
 - **Circle of Competence**: Utilities / Utilities - Regulated Electric
-- **Margin of Safety**: -5% — ABSENT ($130 > IV $123 at 20x for 19% growth)
+- **Margin of Safety**: -6% — ABSENT ($130 > IV $122 at 20x for 19% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.0% insider ownership
 - **Mr. Market**: Neutral

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: YUM
-*Generated: 2026-12-05 13:14 | Price: $168.6 | Mkt Cap: $45B*
+*Generated: 2026-12-06 13:13 | Price: $168.6 | Mkt Cap: $45B*
 
 ## Sector Context
 Consumer Cyclical / Restaurants

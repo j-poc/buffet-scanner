@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ECHO
-*Generated: 2026-12-05 13:09 | Price: $90.59 | Mkt Cap: $26B*
+*Generated: 2026-12-06 13:07 | Price: $90.59 | Mkt Cap: $26B*
 
 ## Sector Context
 Communication Services / Telecom Services

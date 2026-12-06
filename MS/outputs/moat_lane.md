@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MS
-*Generated: 2026-12-05 13:10 | Price: $169.9 | Mkt Cap: $266B*
+*Generated: 2026-12-06 13:09 | Price: $169.9 | Mkt Cap: $266B*
 
 > ⚠ DATA: yfinance misclassified Mitsubishi UFJ Financial Group Inc (24.0% inst.) as insider
 

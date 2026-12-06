@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HCA
-*Generated: 2026-12-05 13:10 | Price: $470.63 | Mkt Cap: $98B*
+*Generated: 2026-12-06 13:08 | Price: $470.63 | Mkt Cap: $98B*
 
 ## Sector Context
 Healthcare / Medical Care Facilities

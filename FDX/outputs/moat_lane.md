@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FDX
-*Generated: 2026-12-05 13:09 | Price: $324.28 | Mkt Cap: $76B*
+*Generated: 2026-12-06 13:08 | Price: $324.28 | Mkt Cap: $76B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (8.7% inst.) as insider
 

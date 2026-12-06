@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TRGP
-*Generated: 2026-12-05 13:14 | Price: $312.09 | Mkt Cap: $67B*
+*Generated: 2026-12-06 13:12 | Price: $312.09 | Mkt Cap: $67B*
 
 ## Sector Context
 Energy / Oil & Gas Midstream

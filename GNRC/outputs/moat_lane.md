@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GNRC
-*Generated: 2026-12-05 13:10 | Price: $227.56 | Mkt Cap: $13B*
+*Generated: 2026-12-06 13:08 | Price: $227.56 | Mkt Cap: $13B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

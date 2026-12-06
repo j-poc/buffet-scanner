@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HONA
-*Generated: 2026-12-05 13:10 | Price: $164.92 | Mkt Cap: $52B*
+*Generated: 2026-12-06 13:08 | Price: $164.92 | Mkt Cap: $52B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

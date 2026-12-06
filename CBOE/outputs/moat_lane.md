@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CBOE
-*Generated: 2026-12-05 13:09 | Price: $371.25 | Mkt Cap: $39B*
+*Generated: 2026-12-06 13:07 | Price: $371.25 | Mkt Cap: $39B*
 
 ## Sector Context
 Financial Services / Financial Data & Stock Exchanges

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NCLH
-*Generated: 2026-12-05 13:11 | Price: $18.64 | Mkt Cap: $9B*
+*Generated: 2026-12-06 13:09 | Price: $18.64 | Mkt Cap: $9B*
 
 ## Sector Context
 Consumer Cyclical / Travel Services

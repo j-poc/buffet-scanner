@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HSIC
-*Generated: 2026-12-05 13:10 | Price: $84.75 | Mkt Cap: $9B*
+*Generated: 2026-12-06 13:08 | Price: $84.75 | Mkt Cap: $9B*
 
 ## Sector Context
 Healthcare / Medical Distribution

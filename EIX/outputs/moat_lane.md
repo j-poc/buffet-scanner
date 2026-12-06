@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EIX
-*Generated: 2026-12-05 13:09 | Price: $64.37 | Mkt Cap: $25B*
+*Generated: 2026-12-06 13:07 | Price: $64.37 | Mkt Cap: $25B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

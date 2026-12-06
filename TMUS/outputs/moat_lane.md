@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TMUS
-*Generated: 2026-12-05 13:14 | Price: $168.17 | Mkt Cap: $178B*
+*Generated: 2026-12-06 13:12 | Price: $168.17 | Mkt Cap: $178B*
 
 ## Sector Context
 Communication Services / Telecom Services

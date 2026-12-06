@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FIS
-*Generated: 2026-12-05 13:09 | Price: $26.39 | Mkt Cap: $14B*
+*Generated: 2026-12-06 13:08 | Price: $26.39 | Mkt Cap: $14B*
 
 ## Sector Context
 Technology / Information Technology Services

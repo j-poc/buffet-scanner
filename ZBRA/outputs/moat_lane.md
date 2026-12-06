@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ZBRA
-*Generated: 2026-12-05 13:14 | Price: $332.15 | Mkt Cap: $16B*
+*Generated: 2026-12-06 13:13 | Price: $332.15 | Mkt Cap: $16B*
 
 ## Sector Context
 Technology / Communication Equipment

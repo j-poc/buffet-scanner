@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MO
-*Generated: 2026-12-05 13:08 | Price: $79.28 | Mkt Cap: $132B*
+*Generated: 2026-12-06 13:06 | Price: $79.28 | Mkt Cap: $132B*
 
 ## Sector Context
 Consumer Defensive / Tobacco

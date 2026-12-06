@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SNDK
-*Generated: 2026-12-05 13:14 | Price: $102.46 | Mkt Cap: $117B*
+*Generated: 2026-12-06 13:12 | Price: $102.46 | Mkt Cap: $117B*
 
 ## Sector Context
 Technology / Computer Hardware

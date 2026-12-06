@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VRSK
-*Generated: 2026-12-05 13:14 | Price: $202.52 | Mkt Cap: $26B*
+*Generated: 2026-12-06 13:12 | Price: $202.52 | Mkt Cap: $26B*
 
 ## Sector Context
 Industrials / Consulting Services

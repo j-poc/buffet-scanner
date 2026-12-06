@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GEHC
-*Generated: 2026-12-05 13:10 | Price: $84.09 | Mkt Cap: $38B*
+*Generated: 2026-12-06 13:08 | Price: $84.09 | Mkt Cap: $38B*
 
 ## Sector Context
 Healthcare / Medical Devices

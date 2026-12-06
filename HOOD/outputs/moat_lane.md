@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HOOD
-*Generated: 2026-12-05 13:14 | Price: $69.06 | Mkt Cap: $62B*
+*Generated: 2026-12-06 13:12 | Price: $69.06 | Mkt Cap: $62B*
 
 ## Sector Context
 Financial Services / Capital Markets

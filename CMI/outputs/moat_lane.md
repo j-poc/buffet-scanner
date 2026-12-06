@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CMI
-*Generated: 2026-12-05 13:09 | Price: $444.05 | Mkt Cap: $61B*
+*Generated: 2026-12-06 13:07 | Price: $444.05 | Mkt Cap: $61B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

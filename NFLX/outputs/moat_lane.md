@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NFLX
-*Generated: 2026-12-05 13:10 | Price: $57.98 | Mkt Cap: $238B*
+*Generated: 2026-12-06 13:09 | Price: $57.98 | Mkt Cap: $238B*
 
 ## Sector Context
 Communication Services / Entertainment

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TSCO
-*Generated: 2026-12-05 13:14 | Price: $37.39 | Mkt Cap: $19B*
+*Generated: 2026-12-06 13:12 | Price: $37.39 | Mkt Cap: $19B*
 
 ## Sector Context
 Consumer Cyclical / Specialty Retail

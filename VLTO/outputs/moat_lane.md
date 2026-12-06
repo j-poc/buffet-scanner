@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VLTO
-*Generated: 2026-12-05 13:14 | Price: $120.33 | Mkt Cap: $29B*
+*Generated: 2026-12-06 13:12 | Price: $120.33 | Mkt Cap: $29B*
 
 ## Sector Context
 Industrials / Pollution & Treatment Controls

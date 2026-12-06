@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CTAS
-*Generated: 2026-12-05 13:09 | Price: $222.38 | Mkt Cap: $88B*
+*Generated: 2026-12-06 13:07 | Price: $222.38 | Mkt Cap: $88B*
 
 ## Sector Context
 Industrials / Specialty Business Services

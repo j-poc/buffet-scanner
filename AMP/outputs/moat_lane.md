@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AMP
-*Generated: 2026-12-05 13:08 | Price: $497.53 | Mkt Cap: $43B*
+*Generated: 2026-12-06 13:07 | Price: $497.53 | Mkt Cap: $43B*
 
 ## Sector Context
 Financial Services / Asset Management

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NWS
-*Generated: 2026-12-05 13:10 | Price: $29.43 | Mkt Cap: $16B*
+*Generated: 2026-12-06 13:09 | Price: $29.43 | Mkt Cap: $16B*
 
 ## Sector Context
 Communication Services / Entertainment

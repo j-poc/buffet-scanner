@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PHM
-*Generated: 2026-12-05 13:11 | Price: $128.16 | Mkt Cap: $24B*
+*Generated: 2026-12-06 13:12 | Price: $128.16 | Mkt Cap: $24B*
 
 ## Sector Context
 Consumer Cyclical / Residential Construction

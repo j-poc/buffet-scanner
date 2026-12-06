@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ETN
-*Generated: 2026-12-05 13:09 | Price: $342.78 | Mkt Cap: $133B*
+*Generated: 2026-12-06 13:07 | Price: $342.78 | Mkt Cap: $133B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

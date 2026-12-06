@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SJM
-*Generated: 2026-12-05 13:14 | Price: $136.16 | Mkt Cap: $15B*
+*Generated: 2026-12-06 13:12 | Price: $136.16 | Mkt Cap: $15B*
 
 ## Sector Context
 Consumer Defensive / Packaged Foods
@@ -36,7 +36,7 @@ Consumer Defensive / Packaged Foods
 ## Mental Models Applied
 
 - **Circle of Competence**: Consumer Defensive / Packaged Foods
-- **Margin of Safety**: -76% — ABSENT ($136 > IV $32 at 15x for 3% growth)
+- **Margin of Safety**: -76% — ABSENT ($136 > IV $33 at 15x for 3% growth)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 2.3% insider ownership
 - **Mr. Market**: Greedy — exercise caution

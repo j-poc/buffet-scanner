@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CPRT
-*Generated: 2026-12-05 13:09 | Price: $28.38 | Mkt Cap: $26B*
+*Generated: 2026-12-06 13:07 | Price: $28.38 | Mkt Cap: $26B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.0% inst.) as insider
 

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TSLA
-*Generated: 2026-12-05 13:14 | Price: $410.65 | Mkt Cap: $1623B*
+*Generated: 2026-12-06 13:12 | Price: $410.65 | Mkt Cap: $1623B*
 
 ## Sector Context
 Consumer Cyclical / Auto Manufacturers

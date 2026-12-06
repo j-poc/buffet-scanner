@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NUE
-*Generated: 2026-12-05 13:11 | Price: $274.16 | Mkt Cap: $62B*
+*Generated: 2026-12-06 13:09 | Price: $274.16 | Mkt Cap: $62B*
 
 ## Sector Context
 Basic Materials / Steel

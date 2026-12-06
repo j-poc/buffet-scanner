@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FRT
-*Generated: 2026-12-05 13:09 | Price: $113.18 | Mkt Cap: $10B*
+*Generated: 2026-12-06 13:08 | Price: $113.18 | Mkt Cap: $10B*
 
 ## Sector Context
 Real Estate / REIT - Retail

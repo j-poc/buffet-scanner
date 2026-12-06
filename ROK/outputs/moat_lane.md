@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ROK
-*Generated: 2026-12-05 13:14 | Price: $402.62 | Mkt Cap: $44B*
+*Generated: 2026-12-06 13:12 | Price: $402.62 | Mkt Cap: $44B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

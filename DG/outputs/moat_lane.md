@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DG
-*Generated: 2026-12-05 13:09 | Price: $138.17 | Mkt Cap: $30B*
+*Generated: 2026-12-06 13:07 | Price: $138.17 | Mkt Cap: $30B*
 
 ## Sector Context
 Consumer Defensive / Discount Stores

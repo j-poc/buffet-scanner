@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ZBH
-*Generated: 2026-12-05 13:14 | Price: $109.18 | Mkt Cap: $21B*
+*Generated: 2026-12-06 13:13 | Price: $109.18 | Mkt Cap: $21B*
 
 ## Sector Context
 Healthcare / Medical Devices

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WEC
-*Generated: 2026-12-05 13:14 | Price: $119.32 | Mkt Cap: $39B*
+*Generated: 2026-12-06 13:13 | Price: $119.32 | Mkt Cap: $39B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

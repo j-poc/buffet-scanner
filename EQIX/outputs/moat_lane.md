@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EQIX
-*Generated: 2026-12-05 13:09 | Price: $1014.52 | Mkt Cap: $100B*
+*Generated: 2026-12-06 13:08 | Price: $1014.52 | Mkt Cap: $100B*
 
 ## Sector Context
 Real Estate / REIT - Specialty

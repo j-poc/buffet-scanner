@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ORLY
-*Generated: 2026-12-05 13:11 | Price: $91.07 | Mkt Cap: $73B*
+*Generated: 2026-12-06 13:09 | Price: $91.07 | Mkt Cap: $73B*
 
 ## Sector Context
 Consumer Cyclical / Auto Parts

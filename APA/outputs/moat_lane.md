@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: APA
-*Generated: 2026-12-05 13:08 | Price: $45.36 | Mkt Cap: $15B*
+*Generated: 2026-12-06 13:07 | Price: $45.36 | Mkt Cap: $15B*
 
 ## Sector Context
 Energy / Oil & Gas E&P

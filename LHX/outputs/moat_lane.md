@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LHX
-*Generated: 2026-12-05 13:10 | Price: $270.15 | Mkt Cap: $50B*
+*Generated: 2026-12-06 13:08 | Price: $270.15 | Mkt Cap: $50B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

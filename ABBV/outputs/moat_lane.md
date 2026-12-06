@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ABBV
-*Generated: 2026-12-05 13:08 | Price: $289.55 | Mkt Cap: $512B*
+*Generated: 2026-12-06 13:06 | Price: $289.55 | Mkt Cap: $512B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General

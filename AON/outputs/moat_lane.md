@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AON
-*Generated: 2026-12-05 13:08 | Price: $333.37 | Mkt Cap: $71B*
+*Generated: 2026-12-06 13:07 | Price: $333.37 | Mkt Cap: $71B*
 
 ## Sector Context
 Financial Services / Insurance Brokers

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ULTA
-*Generated: 2026-12-05 13:14 | Price: $673.89 | Mkt Cap: $28B*
+*Generated: 2026-12-06 13:12 | Price: $673.89 | Mkt Cap: $28B*
 
 ## Sector Context
 Consumer Cyclical / Specialty Retail

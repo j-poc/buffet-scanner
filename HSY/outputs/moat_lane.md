@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HSY
-*Generated: 2026-12-05 13:10 | Price: $178.56 | Mkt Cap: $36B*
+*Generated: 2026-12-06 13:08 | Price: $178.56 | Mkt Cap: $36B*
 
 ## Sector Context
 Consumer Defensive / Confectioners

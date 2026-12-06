@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PAYX
-*Generated: 2026-12-05 13:11 | Price: $116.29 | Mkt Cap: $41B*
+*Generated: 2026-12-06 13:09 | Price: $116.29 | Mkt Cap: $41B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.9% inst.) as insider
 

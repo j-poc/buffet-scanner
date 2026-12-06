@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TYL
-*Generated: 2026-12-05 13:14 | Price: $426.19 | Mkt Cap: $17B*
+*Generated: 2026-12-06 13:12 | Price: $426.19 | Mkt Cap: $17B*
 
 ## Sector Context
 Technology / Software - Application

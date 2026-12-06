@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WYNN
-*Generated: 2026-12-05 13:14 | Price: $82.85 | Mkt Cap: $8B*
+*Generated: 2026-12-06 13:13 | Price: $82.85 | Mkt Cap: $8B*
 
 ## Sector Context
 Consumer Cyclical / Resorts & Casinos

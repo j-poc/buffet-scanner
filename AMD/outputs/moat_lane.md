@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AMD
-*Generated: 2026-12-05 13:08 | Price: $451.14 | Mkt Cap: $747B*
+*Generated: 2026-12-06 13:06 | Price: $451.14 | Mkt Cap: $747B*
 
 ## Sector Context
 Technology / Semiconductors

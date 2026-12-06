@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GRMN
-*Generated: 2026-12-05 13:09 | Price: $290.02 | Mkt Cap: $56B*
+*Generated: 2026-12-06 13:08 | Price: $290.02 | Mkt Cap: $56B*
 
 ## Sector Context
 Technology / Scientific & Technical Instruments

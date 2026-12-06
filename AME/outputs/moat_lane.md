@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AME
-*Generated: 2026-12-05 13:08 | Price: $241.52 | Mkt Cap: $55B*
+*Generated: 2026-12-06 13:07 | Price: $241.52 | Mkt Cap: $55B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

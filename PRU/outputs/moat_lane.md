@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PRU
-*Generated: 2026-12-05 13:11 | Price: $119.21 | Mkt Cap: $41B*
+*Generated: 2026-12-06 13:12 | Price: $119.21 | Mkt Cap: $41B*
 
 ## Sector Context
 Financial Services / Insurance - Life

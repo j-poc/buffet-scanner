@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TPR
-*Generated: 2026-12-05 13:14 | Price: $128.29 | Mkt Cap: $25B*
+*Generated: 2026-12-06 13:12 | Price: $128.29 | Mkt Cap: $25B*
 
 ## Sector Context
 Consumer Cyclical / Luxury Goods

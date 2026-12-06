@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ALGN
-*Generated: 2026-12-05 13:08 | Price: $154.88 | Mkt Cap: $11B*
+*Generated: 2026-12-06 13:06 | Price: $154.88 | Mkt Cap: $11B*
 
 > ⚠ DATA: yfinance misclassified FMR, LLC (7.8% inst.) as insider
 

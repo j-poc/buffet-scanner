@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RTX
-*Generated: 2026-12-05 13:14 | Price: $206.26 | Mkt Cap: $278B*
+*Generated: 2026-12-06 13:12 | Price: $206.26 | Mkt Cap: $278B*
 
 ## Sector Context
 Industrials / Aerospace & Defense

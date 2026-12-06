@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FTNT
-*Generated: 2026-12-05 13:09 | Price: $178.25 | Mkt Cap: $131B*
+*Generated: 2026-12-06 13:08 | Price: $178.25 | Mkt Cap: $131B*
 
 ## Sector Context
 Technology / Software - Infrastructure

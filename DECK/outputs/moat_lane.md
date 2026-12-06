@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DECK
-*Generated: 2026-12-05 13:09 | Price: $80.31 | Mkt Cap: $11B*
+*Generated: 2026-12-06 13:07 | Price: $80.31 | Mkt Cap: $11B*
 
 ## Sector Context
 Consumer Cyclical / Footwear & Accessories

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SYY
-*Generated: 2026-12-05 13:14 | Price: $83.38 | Mkt Cap: $41B*
+*Generated: 2026-12-06 13:12 | Price: $83.38 | Mkt Cap: $41B*
 
 ## Sector Context
 Consumer Defensive / Food Distribution

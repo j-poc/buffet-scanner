@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ALLE
-*Generated: 2026-12-05 13:08 | Price: $192.37 | Mkt Cap: $16B*
+*Generated: 2026-12-06 13:06 | Price: $192.37 | Mkt Cap: $16B*
 
 ## Sector Context
 Industrials / Security & Protection Services

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TRV
-*Generated: 2026-12-05 13:14 | Price: $407.72 | Mkt Cap: $84B*
+*Generated: 2026-12-06 13:12 | Price: $407.72 | Mkt Cap: $84B*
 
 ## Sector Context
 Financial Services / Insurance - Property & Casualty

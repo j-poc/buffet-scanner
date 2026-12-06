@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CBRE
-*Generated: 2026-12-05 13:09 | Price: $136.08 | Mkt Cap: $39B*
+*Generated: 2026-12-06 13:07 | Price: $136.08 | Mkt Cap: $39B*
 
 ## Sector Context
 Real Estate / Real Estate Services

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GPN
-*Generated: 2026-12-05 13:10 | Price: $94.57 | Mkt Cap: $25B*
+*Generated: 2026-12-06 13:08 | Price: $94.57 | Mkt Cap: $25B*
 
 ## Sector Context
 Industrials / Specialty Business Services

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AZO
-*Generated: 2026-12-05 13:08 | Price: $3145.99 | Mkt Cap: $51B*
+*Generated: 2026-12-06 13:07 | Price: $3145.99 | Mkt Cap: $51B*
 
 ## Sector Context
 Consumer Cyclical / Auto Parts

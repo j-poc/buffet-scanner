@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CHD
-*Generated: 2026-12-05 13:09 | Price: $114.27 | Mkt Cap: $27B*
+*Generated: 2026-12-06 13:07 | Price: $114.27 | Mkt Cap: $27B*
 
 ## Sector Context
 Consumer Defensive / Household & Personal Products

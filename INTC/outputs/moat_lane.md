@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: INTC
-*Generated: 2026-12-05 13:10 | Price: $58.51 | Mkt Cap: $311B*
+*Generated: 2026-12-06 13:08 | Price: $58.51 | Mkt Cap: $311B*
 
 ## Sector Context
 Technology / Semiconductors

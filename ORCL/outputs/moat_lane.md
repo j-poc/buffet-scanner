@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ORCL
-*Generated: 2026-12-05 13:11 | Price: $97.52 | Mkt Cap: $304B*
+*Generated: 2026-12-06 13:09 | Price: $97.52 | Mkt Cap: $304B*
 
 ## Sector Context
 Technology / Software - Infrastructure

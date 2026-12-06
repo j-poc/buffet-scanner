@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ADI
-*Generated: 2026-12-05 13:08 | Price: $350.09 | Mkt Cap: $169B*
+*Generated: 2026-12-06 13:07 | Price: $350.09 | Mkt Cap: $169B*
 
 ## Sector Context
 Technology / Semiconductors

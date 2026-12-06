@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DAL
-*Generated: 2026-12-05 13:09 | Price: $83.38 | Mkt Cap: $55B*
+*Generated: 2026-12-06 13:07 | Price: $83.38 | Mkt Cap: $55B*
 
 ## Sector Context
 Industrials / Airlines

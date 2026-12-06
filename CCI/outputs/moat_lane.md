@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CCI
-*Generated: 2026-12-05 13:09 | Price: $85.9 | Mkt Cap: $37B*
+*Generated: 2026-12-06 13:07 | Price: $85.9 | Mkt Cap: $37B*
 
 ## Sector Context
 Real Estate / REIT - Specialty

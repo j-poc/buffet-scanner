@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VICI
-*Generated: 2026-12-05 13:14 | Price: $24.68 | Mkt Cap: $27B*
+*Generated: 2026-12-06 13:13 | Price: $24.68 | Mkt Cap: $27B*
 
 ## Sector Context
 Real Estate / REIT - Diversified

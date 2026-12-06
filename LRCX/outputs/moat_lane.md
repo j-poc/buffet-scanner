@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LRCX
-*Generated: 2026-12-05 13:10 | Price: $196.5 | Mkt Cap: $245B*
+*Generated: 2026-12-06 13:08 | Price: $196.5 | Mkt Cap: $245B*
 
 ## Sector Context
 Technology / Semiconductor Equipment & Materials

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ROP
-*Generated: 2026-12-05 13:14 | Price: $492.57 | Mkt Cap: $49B*
+*Generated: 2026-12-06 13:12 | Price: $492.57 | Mkt Cap: $49B*
 
 ## Sector Context
 Technology / Software - Application

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ILMN
-*Generated: 2026-12-05 13:10 | Price: $210.75 | Mkt Cap: $32B*
+*Generated: 2026-12-06 13:08 | Price: $210.75 | Mkt Cap: $32B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research

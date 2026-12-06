@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EXR
-*Generated: 2026-12-05 13:09 | Price: $161.63 | Mkt Cap: $35B*
+*Generated: 2026-12-06 13:08 | Price: $161.63 | Mkt Cap: $35B*
 
 ## Sector Context
 Real Estate / REIT - Industrial

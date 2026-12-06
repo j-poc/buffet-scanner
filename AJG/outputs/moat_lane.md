@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AJG
-*Generated: 2026-12-05 13:08 | Price: $290.77 | Mkt Cap: $75B*
+*Generated: 2026-12-06 13:07 | Price: $290.77 | Mkt Cap: $75B*
 
 ## Sector Context
 Financial Services / Insurance Brokers

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PNR
-*Generated: 2026-12-05 13:11 | Price: $71.2 | Mkt Cap: $11B*
+*Generated: 2026-12-06 13:09 | Price: $71.2 | Mkt Cap: $11B*
 
 ## Sector Context
 Industrials / Specialty Industrial Machinery

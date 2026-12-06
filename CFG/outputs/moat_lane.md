@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CFG
-*Generated: 2026-12-05 13:09 | Price: $59.25 | Mkt Cap: $25B*
+*Generated: 2026-12-06 13:07 | Price: $59.25 | Mkt Cap: $25B*
 
 ## Sector Context
 Financial Services / Banks - Regional

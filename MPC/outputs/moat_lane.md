@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MPC
-*Generated: 2026-12-05 13:10 | Price: $376.21 | Mkt Cap: $102B*
+*Generated: 2026-12-06 13:08 | Price: $376.21 | Mkt Cap: $102B*
 
 ## Sector Context
 Energy / Oil & Gas Refining & Marketing

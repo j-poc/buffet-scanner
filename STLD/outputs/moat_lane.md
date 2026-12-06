@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: STLD
-*Generated: 2026-12-05 13:14 | Price: $232.91 | Mkt Cap: $33B*
+*Generated: 2026-12-06 13:12 | Price: $232.91 | Mkt Cap: $33B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (8.8% inst.) as insider
 

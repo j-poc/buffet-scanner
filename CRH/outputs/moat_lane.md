@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CRH
-*Generated: 2026-12-05 13:09 | Price: $96.07 | Mkt Cap: $64B*
+*Generated: 2026-12-06 13:07 | Price: $96.07 | Mkt Cap: $64B*
 
 ## Sector Context
 Basic Materials / Building Materials

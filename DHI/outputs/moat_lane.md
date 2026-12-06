@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DHI
-*Generated: 2026-12-05 13:09 | Price: $149.62 | Mkt Cap: $40B*
+*Generated: 2026-12-06 13:07 | Price: $149.62 | Mkt Cap: $40B*
 
 > ⚠ DATA: yfinance misclassified Capital World Investors (12.2% inst.) as insider
 

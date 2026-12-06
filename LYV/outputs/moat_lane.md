@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LYV
-*Generated: 2026-12-05 13:10 | Price: $191.65 | Mkt Cap: $45B*
+*Generated: 2026-12-06 13:08 | Price: $191.65 | Mkt Cap: $45B*
 
 ## Sector Context
 Communication Services / Entertainment

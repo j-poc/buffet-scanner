@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DLTR
-*Generated: 2026-12-05 13:09 | Price: $152.82 | Mkt Cap: $28B*
+*Generated: 2026-12-06 13:07 | Price: $152.82 | Mkt Cap: $28B*
 
 ## Sector Context
 Consumer Defensive / Discount Stores

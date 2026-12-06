@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BXP
-*Generated: 2026-12-05 13:08 | Price: $62.71 | Mkt Cap: $11B*
+*Generated: 2026-12-06 13:07 | Price: $62.71 | Mkt Cap: $11B*
 
 ## Sector Context
 Real Estate / REIT - Office

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WMB
-*Generated: 2026-12-05 13:14 | Price: $73.1 | Mkt Cap: $91B*
+*Generated: 2026-12-06 13:13 | Price: $73.1 | Mkt Cap: $91B*
 
 ## Sector Context
 Energy / Oil & Gas Midstream

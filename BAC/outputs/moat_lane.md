@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BAC
-*Generated: 2026-12-05 13:08 | Price: $46.8 | Mkt Cap: $323B*
+*Generated: 2026-12-06 13:07 | Price: $46.8 | Mkt Cap: $323B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.7% inst.) as insider
 

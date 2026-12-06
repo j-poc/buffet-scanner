@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BRK-B
-*Generated: 2026-12-05 13:08 | Price: $581.95 | Mkt Cap: $1236B*
+*Generated: 2026-12-06 13:07 | Price: $581.95 | Mkt Cap: $1236B*
 
 ## Sector Context
 Financial Services / Insurance - Diversified

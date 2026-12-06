@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: REG
-*Generated: 2026-12-05 13:13 | Price: $76.22 | Mkt Cap: $14B*
+*Generated: 2026-12-06 13:12 | Price: $76.22 | Mkt Cap: $14B*
 
 ## Sector Context
 Real Estate / REIT - Retail

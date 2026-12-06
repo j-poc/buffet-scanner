@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NXPI
-*Generated: 2026-12-05 13:11 | Price: $268.6 | Mkt Cap: $68B*
+*Generated: 2026-12-06 13:09 | Price: $268.6 | Mkt Cap: $68B*
 
 ## Sector Context
 Technology / Semiconductors

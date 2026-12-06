@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RJF
-*Generated: 2026-12-05 13:13 | Price: $161.64 | Mkt Cap: $31B*
+*Generated: 2026-12-06 13:12 | Price: $161.64 | Mkt Cap: $31B*
 
 ## Sector Context
 Financial Services / Asset Management

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KHC
-*Generated: 2026-12-05 13:10 | Price: $25.54 | Mkt Cap: $30B*
+*Generated: 2026-12-06 13:08 | Price: $25.54 | Mkt Cap: $30B*
 
 ## Sector Context
 Consumer Defensive / Packaged Foods

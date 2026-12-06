@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MU
-*Generated: 2026-12-05 13:10 | Price: $727.08 | Mkt Cap: $825B*
+*Generated: 2026-12-06 13:09 | Price: $727.08 | Mkt Cap: $825B*
 
 ## Sector Context
 Technology / Semiconductors

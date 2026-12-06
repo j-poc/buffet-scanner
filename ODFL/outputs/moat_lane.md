@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ODFL
-*Generated: 2026-12-05 13:11 | Price: $181.92 | Mkt Cap: $37B*
+*Generated: 2026-12-06 13:09 | Price: $181.92 | Mkt Cap: $37B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.9% inst.) as insider
 

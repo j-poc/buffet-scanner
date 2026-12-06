@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CPAY
-*Generated: 2026-12-05 13:09 | Price: $465.63 | Mkt Cap: $30B*
+*Generated: 2026-12-06 13:07 | Price: $465.63 | Mkt Cap: $30B*
 
 ## Sector Context
 Technology / Software - Infrastructure

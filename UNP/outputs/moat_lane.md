@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: UNP
-*Generated: 2026-12-05 13:14 | Price: $302.24 | Mkt Cap: $180B*
+*Generated: 2026-12-06 13:12 | Price: $302.24 | Mkt Cap: $180B*
 
 ## Sector Context
 Industrials / Railroads

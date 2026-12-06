@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: INTU
-*Generated: 2026-12-05 13:10 | Price: $276.65 | Mkt Cap: $73B*
+*Generated: 2026-12-06 13:08 | Price: $276.65 | Mkt Cap: $73B*
 
 ## Sector Context
 Technology / Software - Application

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MAS
-*Generated: 2026-12-05 13:10 | Price: $87.93 | Mkt Cap: $17B*
+*Generated: 2026-12-06 13:09 | Price: $87.93 | Mkt Cap: $17B*
 
 ## Sector Context
 Industrials / Building Products & Equipment

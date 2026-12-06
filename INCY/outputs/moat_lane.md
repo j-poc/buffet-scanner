@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: INCY
-*Generated: 2026-12-05 13:10 | Price: $120.37 | Mkt Cap: $25B*
+*Generated: 2026-12-06 13:08 | Price: $120.37 | Mkt Cap: $25B*
 
 ## Sector Context
 Healthcare / Biotechnology

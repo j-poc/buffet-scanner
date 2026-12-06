@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PLD
-*Generated: 2026-12-05 13:11 | Price: $128.37 | Mkt Cap: $125B*
+*Generated: 2026-12-06 13:12 | Price: $128.37 | Mkt Cap: $125B*
 
 ## Sector Context
 Real Estate / REIT - Industrial

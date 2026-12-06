@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: JCI
-*Generated: 2026-12-05 13:10 | Price: $144.29 | Mkt Cap: $87B*
+*Generated: 2026-12-06 13:08 | Price: $144.29 | Mkt Cap: $87B*
 
 ## Sector Context
 Industrials / Building Products & Equipment

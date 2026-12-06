@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IFF
-*Generated: 2026-12-05 13:10 | Price: $85.72 | Mkt Cap: $21B*
+*Generated: 2026-12-06 13:08 | Price: $85.72 | Mkt Cap: $21B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals

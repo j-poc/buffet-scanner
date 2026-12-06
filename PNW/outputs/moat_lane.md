@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PNW
-*Generated: 2026-12-05 13:11 | Price: $105.32 | Mkt Cap: $13B*
+*Generated: 2026-12-06 13:12 | Price: $105.32 | Mkt Cap: $13B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

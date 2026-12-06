@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GILD
-*Generated: 2026-12-05 13:10 | Price: $174.92 | Mkt Cap: $217B*
+*Generated: 2026-12-06 13:08 | Price: $174.92 | Mkt Cap: $217B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WFC
-*Generated: 2026-12-05 13:14 | Price: $80.59 | Mkt Cap: $242B*
+*Generated: 2026-12-06 13:13 | Price: $80.59 | Mkt Cap: $242B*
 
 ## Sector Context
 Financial Services / Banks - Diversified

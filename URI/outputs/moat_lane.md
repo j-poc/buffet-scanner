@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: URI
-*Generated: 2026-12-05 13:14 | Price: $1137.73 | Mkt Cap: $70B*
+*Generated: 2026-12-06 13:12 | Price: $1137.73 | Mkt Cap: $70B*
 
 ## Sector Context
 Industrials / Rental & Leasing Services

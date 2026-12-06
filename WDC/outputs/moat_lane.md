@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WDC
-*Generated: 2026-12-05 13:14 | Price: $315.64 | Mkt Cap: $118B*
+*Generated: 2026-12-06 13:13 | Price: $315.64 | Mkt Cap: $118B*
 
 ## Sector Context
 Technology / Computer Hardware

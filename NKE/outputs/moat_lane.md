@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NKE
-*Generated: 2026-12-05 13:10 | Price: $34.74 | Mkt Cap: $52B*
+*Generated: 2026-12-06 13:09 | Price: $34.74 | Mkt Cap: $52B*
 
 ## Sector Context
 Consumer Cyclical / Footwear & Accessories

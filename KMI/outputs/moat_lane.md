@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: KMI
-*Generated: 2026-12-05 13:10 | Price: $33.23 | Mkt Cap: $74B*
+*Generated: 2026-12-06 13:08 | Price: $33.23 | Mkt Cap: $74B*
 
 ## Sector Context
 Energy / Oil & Gas Midstream

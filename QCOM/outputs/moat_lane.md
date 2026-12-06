@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: QCOM
-*Generated: 2026-12-05 13:13 | Price: $161.97 | Mkt Cap: $173B*
+*Generated: 2026-12-06 13:12 | Price: $161.97 | Mkt Cap: $173B*
 
 ## Sector Context
 Technology / Semiconductors

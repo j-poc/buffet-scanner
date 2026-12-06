@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: P
-*Generated: 2026-12-05 13:09 | Price: $112.41 | Mkt Cap: $37B*
+*Generated: 2026-12-06 13:08 | Price: $112.41 | Mkt Cap: $37B*
 
 ## Sector Context
 Technology / Computer Hardware

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BEN
-*Generated: 2026-12-05 13:09 | Price: $34.14 | Mkt Cap: $17B*
+*Generated: 2026-12-06 13:08 | Price: $34.14 | Mkt Cap: $17B*
 
 ## Sector Context
 Financial Services / Asset Management

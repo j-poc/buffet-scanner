@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VTR
-*Generated: 2026-12-05 13:14 | Price: $90.74 | Mkt Cap: $48B*
+*Generated: 2026-12-06 13:12 | Price: $90.74 | Mkt Cap: $48B*
 
 ## Sector Context
 Real Estate / REIT - Healthcare Facilities

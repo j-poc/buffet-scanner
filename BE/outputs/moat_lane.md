@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BE
-*Generated: 2026-12-05 13:08 | Price: $215.51 | Mkt Cap: $64B*
+*Generated: 2026-12-06 13:07 | Price: $215.51 | Mkt Cap: $64B*
 
 > ⚠ DATA: yfinance misclassified Vanguard Capital Management LLC (6.3% inst.) as insider
 

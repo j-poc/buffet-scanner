@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HD
-*Generated: 2026-12-05 13:10 | Price: $356.79 | Mkt Cap: $356B*
+*Generated: 2026-12-06 13:08 | Price: $356.79 | Mkt Cap: $356B*
 
 ## Sector Context
 Consumer Cyclical / Home Improvement Retail

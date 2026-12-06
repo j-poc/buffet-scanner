@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: JNJ
-*Generated: 2026-12-05 13:10 | Price: $268.29 | Mkt Cap: $646B*
+*Generated: 2026-12-06 13:08 | Price: $268.29 | Mkt Cap: $646B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General

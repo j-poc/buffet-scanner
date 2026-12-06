@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DRI
-*Generated: 2026-12-05 13:09 | Price: $243.13 | Mkt Cap: $28B*
+*Generated: 2026-12-06 13:07 | Price: $243.13 | Mkt Cap: $28B*
 
 ## Sector Context
 Consumer Cyclical / Restaurants

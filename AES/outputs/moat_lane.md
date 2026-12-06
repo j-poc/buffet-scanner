@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AES
-*Generated: 2026-12-05 13:08 | Price: $15.04 | Mkt Cap: $11B*
+*Generated: 2026-12-06 13:06 | Price: $15.04 | Mkt Cap: $11B*
 
 ## Sector Context
 Utilities / Utilities - Diversified

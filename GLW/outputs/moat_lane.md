@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GLW
-*Generated: 2026-12-05 13:09 | Price: $112.93 | Mkt Cap: $97B*
+*Generated: 2026-12-06 13:07 | Price: $112.93 | Mkt Cap: $97B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (7.3% inst.) as insider
 

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: VMRK
-*Generated: 2026-12-05 13:14 | Price: $66.39 | Mkt Cap: $51B*
+*Generated: 2026-12-06 13:13 | Price: $66.39 | Mkt Cap: $51B*
 
 ## Sector Context
 Real Estate / REIT - Residential

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: XOM
-*Generated: 2026-12-05 13:09 | Price: $162.3 | Mkt Cap: $662B*
+*Generated: 2026-12-06 13:08 | Price: $162.3 | Mkt Cap: $662B*
 
 ## Sector Context
 Energy / Oil & Gas Integrated

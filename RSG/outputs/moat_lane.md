@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RSG
-*Generated: 2026-12-05 13:14 | Price: $251.3 | Mkt Cap: $77B*
+*Generated: 2026-12-06 13:12 | Price: $251.3 | Mkt Cap: $77B*
 
 ## Sector Context
 Industrials / Waste Management

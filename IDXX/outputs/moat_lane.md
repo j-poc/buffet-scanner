@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IDXX
-*Generated: 2026-12-05 13:10 | Price: $721.02 | Mkt Cap: $57B*
+*Generated: 2026-12-06 13:08 | Price: $721.02 | Mkt Cap: $57B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research

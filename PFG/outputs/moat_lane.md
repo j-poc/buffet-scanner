@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PFG
-*Generated: 2026-12-05 13:11 | Price: $109.73 | Mkt Cap: $23B*
+*Generated: 2026-12-06 13:12 | Price: $109.73 | Mkt Cap: $23B*
 
 ## Sector Context
 Financial Services / Asset Management
