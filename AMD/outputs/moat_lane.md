@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AMD
-*Generated: 2026-12-06 13:06 | Price: $451.14 | Mkt Cap: $747B*
+*Generated: 2026-12-07 14:56 | Price: $421.89 | Mkt Cap: $698B*
 
 ## Sector Context
 Technology / Semiconductors
@@ -21,12 +21,12 @@ Technology / Semiconductors
 | Pillar | Score | Weight | Weighted | Rationale | Inversion Flag |
 |--------|-------|--------|----------|-----------|----------------|
 | Quality | 2.0/10 | 30% | 0.6 | Avg ROIC: 2.6% (4y); Earnings: 1 down-year in 3 transitions; NI drawdown: 35% from prior peak; 5y price drawdown: 64% (severe cyclicality); FCF/NI: 167% (strong); Gross margin: 56% | - |
-| Management | 7.5/10 | 25% | 1.9 | Insider value: $3.3B (0.4%) — significant; Insider activity: 0B/0S last 6m; Restricted stock: 1.4% (low) | - |
+| Management | 7.5/10 | 25% | 1.9 | Insider value: $3.1B (0.4%) — significant; Insider activity: 0B/0S last 6m; Restricted stock: 1.4% (low) | - |
 | Moat | 6.5/10 | 25% | 1.6 | Gross margin 56% — moderate moat for Technology; Operating margin 18% — thin for Technology; Rev growth 45% — demand pull | - |
-| Valuation Fit | 5.5/10 | 20% | 1.1 | P/E 25.6x — growth premium; 52w range position: 56%; Owner earnings yield: 1.0%; Earnings yield < 4% — worse than bonds | - |
-| **TOTAL** | **5.2/10** | **100%** | **5.2** | | |
+| Valuation Fit | 6.0/10 | 20% | 1.2 | P/E 24.0x — growth premium; 52w range position: 50%; Owner earnings yield: 1.1%; Earnings yield < 7% — tight vs index | - |
+| **TOTAL** | **5.3/10** | **100%** | **5.3** | | |
 
-## Buffett Score: 5.2 / 10
+## Buffett Score: 5.3 / 10
 ## Alpha Adjustment: +0.00
 ## Conviction: LOW
 ## Verdict: Pass
@@ -36,7 +36,7 @@ Technology / Semiconductors
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Semiconductors
-- **Margin of Safety**: -74% — ABSENT ($451 > IV $117 at 25x for 25% growth)
+- **Margin of Safety**: -72% — ABSENT ($422 > IV $117 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 0.4% insider ownership
 - **Mr. Market**: Neutral

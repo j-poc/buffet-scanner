@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MRK
-*Generated: 2026-12-06 13:09 | Price: $144.56 | Mkt Cap: $356B*
+*Generated: 2026-12-07 14:59 | Price: $144.455 | Mkt Cap: $356B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General
@@ -36,7 +36,7 @@ Healthcare / Drug Manufacturers - General
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Drug Manufacturers - General
-- **Margin of Safety**: -90% — ABSENT ($145 > IV $15 at 15x for -12% growth)
+- **Margin of Safety**: -90% — ABSENT ($144 > IV $15 at 15x for -12% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Neutral

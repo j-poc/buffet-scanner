@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GEHC
-*Generated: 2026-12-06 13:08 | Price: $84.09 | Mkt Cap: $38B*
+*Generated: 2026-12-07 14:58 | Price: $84.24 | Mkt Cap: $38B*
 
 ## Sector Context
 Healthcare / Medical Devices
@@ -36,7 +36,7 @@ Healthcare / Medical Devices
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Medical Devices
-- **Margin of Safety**: 41% — PRESENT (IV $118 vs $84 at 25x)
+- **Margin of Safety**: 40% — PRESENT (IV $118 vs $84 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.4% insider ownership
 - **Mr. Market**: Neutral

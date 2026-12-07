@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: GPC
-*Generated: 2026-12-06 13:08 | Price: $125.25 | Mkt Cap: $17B*
+*Generated: 2026-12-07 14:58 | Price: $125.6 | Mkt Cap: $17B*
 
 ## Sector Context
 Consumer Cyclical / Auto Parts
@@ -36,7 +36,7 @@ Consumer Cyclical / Auto Parts
 ## Mental Models Applied
 
 - **Circle of Competence**: Consumer Cyclical / Auto Parts
-- **Margin of Safety**: -97% — ABSENT ($125 > IV $4 at 15x for 4% growth)
+- **Margin of Safety**: -97% — ABSENT ($126 > IV $4 at 15x for 4% growth)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.5% insider ownership
 - **Mr. Market**: Neutral

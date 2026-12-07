@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PFE
-*Generated: 2026-12-06 13:09 | Price: $28.86 | Mkt Cap: $164B*
+*Generated: 2026-12-07 14:59 | Price: $28.865 | Mkt Cap: $165B*
 
 ## Sector Context
 Healthcare / Drug Manufacturers - General

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LEN
-*Generated: 2026-12-06 13:08 | Price: $79.67 | Mkt Cap: $19B*
+*Generated: 2026-12-07 14:58 | Price: $79.525 | Mkt Cap: $19B*
 
 ## Sector Context
 Consumer Cyclical / Residential Construction

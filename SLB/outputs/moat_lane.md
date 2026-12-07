@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: SLB
-*Generated: 2026-12-06 13:12 | Price: $48.43 | Mkt Cap: $71B*
+*Generated: 2026-12-07 15:00 | Price: $48.475 | Mkt Cap: $72B*
 
 ## Sector Context
 Energy / Oil & Gas Equipment & Services

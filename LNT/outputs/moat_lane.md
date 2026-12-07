@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LNT
-*Generated: 2026-12-06 13:06 | Price: $73.59 | Mkt Cap: $19B*
+*Generated: 2026-12-07 14:56 | Price: $73.58 | Mkt Cap: $19B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

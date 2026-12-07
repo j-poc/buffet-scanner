@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AEP
-*Generated: 2026-12-06 13:06 | Price: $129.68 | Mkt Cap: $71B*
+*Generated: 2026-12-07 14:56 | Price: $129.685 | Mkt Cap: $71B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

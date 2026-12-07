@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RKT
-*Generated: 2026-05-15 07:35 | Price: $14.28 | Mkt Cap: $40B*
+*Generated: 2026-12-07 14:59 | Price: $15.4 | Mkt Cap: $44B*
 
 ## Sector Context
 Financial Services / Mortgage Finance
@@ -11,8 +11,8 @@ Financial Services / Mortgage Finance
 | # | Killer | Description | Prob | Impact on FV | Material? |
 |---|--------|-------------|------|-------------|-----------|
 | 1 | Technology Disruption | Low disruption risk for non-tech sector | 10% | -15% | No |
-| 2 | Debt Spiral / Capital Misallocation | Debt/EBITDA: 16.5x | 30% | -40% | YES |
-| 3 | Management / Governance Failure | Insider ownership 1.3%; key-man / succession risk | 15% | -20% | No |
+| 2 | Debt Spiral / Capital Misallocation | Debt/EBITDA: 7.7x | 30% | -40% | YES |
+| 3 | Management / Governance Failure | Insider ownership 11.2%; key-man / succession risk | 8% | -15% | No |
 
 ---
 
@@ -20,13 +20,13 @@ Financial Services / Mortgage Finance
 
 | Pillar | Score | Weight | Weighted | Rationale | Inversion Flag |
 |--------|-------|--------|----------|-----------|----------------|
-| Quality | 0.5/10 | 30% | 0.1 | ROE: 1.7% (financials — book-return proxy); Earnings: 2/3 down-years (unpredictable (GAAP mark-to-market)); 5y price drawdown: 69% (severe cyclicality); FCF/NI: n/a for financials (float/deposit accounting); Gross margin: n/a for financials | - |
-| Management | 5.5/10 | 25% | 1.4 | Insider ownership: 1.3% (low); Insider activity: 0B/0S last 6m; Restricted stock: 2.2% (low) | - |
-| Moat | 5.0/10 | 25% | 1.2 | ROE 2% — weak (Financial Services); Operating margin 28%; Rev growth 167% — demand pull | Weak pricing |
-| Valuation Fit | 10.0/10 | 20% | 2.0 | P/E 13.1x — deep value; Near 52w low (18% of range) — Mr. Market fearful | - |
-| **TOTAL** | **4.8/10** | **100%** | **4.8** | | |
+| Quality | 1.9/10 | 30% | 0.6 | ROE: 7.9% (financials — book-return proxy); Earnings: 2/3 down-years (unpredictable (GAAP mark-to-market)); 5y price drawdown: 59% (severe cyclicality); FCF/NI: n/a for financials (float/deposit accounting); Gross margin: n/a for financials | - |
+| Management | 8.5/10 | 25% | 2.1 | Insider ownership: 11.2% (>10%); Insider activity: 0B/0S last 6m; Restricted stock: 62.4% of shares (SBC concern) | - |
+| Moat | 5.0/10 | 25% | 1.2 | ROE 8% — weak (Financial Services); Operating margin 28%; Rev growth 94% — demand pull | Weak pricing |
+| Valuation Fit | 6.0/10 | 20% | 1.2 | P/E 23.7x — growth premium; 52w range position: 37%; Owner earnings yield: 3.8%; Earnings yield < 7% — tight vs index | - |
+| **TOTAL** | **5.1/10** | **100%** | **5.1** | | |
 
-## Buffett Score: 4.8 / 10
+## Buffett Score: 5.1 / 10
 ## Alpha Adjustment: +0.00
 ## Conviction: LOW
 ## Verdict: Pass
@@ -37,12 +37,12 @@ Financial Services / Mortgage Finance
 
 - **Circle of Competence**: Financial Services / Mortgage Finance
 - **Margin of Safety**: Cannot calculate (no positive EPS)
-- **Lollapalooza Effect**: No (2 forces only: attractive valuation, secular growth)
-- **Incentive-Caused Bias**: Weak alignment — only 1.3% insider ownership
-- **Mr. Market**: Fearful — potential opportunity
+- **Lollapalooza Effect**: No (1 forces only: secular growth)
+- **Incentive-Caused Bias**: Aligned — 11.2% insider ownership
+- **Mr. Market**: Neutral
 
 ## Lollapalooza Check
-No (2 forces only: attractive valuation, secular growth)
+No (1 forces only: secular growth)
 
 ---
 

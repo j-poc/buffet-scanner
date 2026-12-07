@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IBKR
-*Generated: 2026-12-06 13:08 | Price: $75.04 | Mkt Cap: $128B*
+*Generated: 2026-12-07 14:58 | Price: $74.91 | Mkt Cap: $128B*
 
 ## Sector Context
 Financial Services / Capital Markets

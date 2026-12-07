@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: D
-*Generated: 2026-12-06 13:07 | Price: $69.17 | Mkt Cap: $61B*
+*Generated: 2026-12-07 14:57 | Price: $69.27 | Mkt Cap: $61B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric
@@ -36,7 +36,7 @@ Utilities / Utilities - Regulated Electric
 ## Mental Models Applied
 
 - **Circle of Competence**: Utilities / Utilities - Regulated Electric
-- **Margin of Safety**: -12% — ABSENT ($69 > IV $61 at 20x for 12% growth)
+- **Margin of Safety**: -13% — ABSENT ($69 > IV $61 at 20x for 12% growth)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Neutral

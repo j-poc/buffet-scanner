@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BEN
-*Generated: 2026-12-06 13:08 | Price: $34.14 | Mkt Cap: $17B*
+*Generated: 2026-12-07 14:58 | Price: $34.04 | Mkt Cap: $17B*
 
 ## Sector Context
 Financial Services / Asset Management
@@ -36,7 +36,7 @@ Financial Services / Asset Management
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Asset Management
-- **Margin of Safety**: 44% — PRESENT (IV $49 vs $34 at 25x)
+- **Margin of Safety**: 45% — PRESENT (IV $49 vs $34 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Aligned — 48.3% insider ownership
 - **Mr. Market**: Neutral

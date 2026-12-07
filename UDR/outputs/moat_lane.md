@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: UDR
-*Generated: 2026-12-06 13:12 | Price: $37.37 | Mkt Cap: $14B*
+*Generated: 2026-12-07 15:02 | Price: $37.42 | Mkt Cap: $14B*
 
 ## Sector Context
 Real Estate / REIT - Residential
@@ -23,7 +23,7 @@ Real Estate / REIT - Residential
 | Quality | 4.0/10 | 30% | 1.2 | Avg ROIC: 3.8% (4y); Earnings: 1 down-year in 3 transitions; NI drawdown: 80% from prior peak; 5y price drawdown: 44% (moderate cyclicality); FCF/NI: 407% (strong); Gross margin: 66% (pricing power for Real Estate) | - |
 | Management | 3.5/10 | 25% | 0.9 | Insider ownership: 0.4% (minimal); Insider activity: 0B/0S last 6m; Restricted stock: 10.1% of shares (SBC concern) | - |
 | Moat | 8.0/10 | 25% | 2.0 | Gross margin 66% vs sector strong cutoff 55% — strong pricing power; Operating margin 21% | - |
-| Valuation Fit | 2.5/10 | 20% | 0.5 | P/E 66.7x — extreme premium; 52w range position: 48%; Owner earnings yield: 6.2% (>5%); Earnings yield < 4% — worse than bonds | Expensive |
+| Valuation Fit | 2.5/10 | 20% | 0.5 | P/E 66.8x — extreme premium; 52w range position: 49%; Owner earnings yield: 6.2% (>5%); Earnings yield < 4% — worse than bonds | Expensive |
 | **TOTAL** | **4.6/10** | **100%** | **4.6** | | |
 
 ## Buffett Score: 4.6 / 10

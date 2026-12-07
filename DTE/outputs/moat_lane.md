@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DTE
-*Generated: 2026-12-06 13:07 | Price: $138.06 | Mkt Cap: $29B*
+*Generated: 2026-12-07 14:57 | Price: $138.13 | Mkt Cap: $29B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

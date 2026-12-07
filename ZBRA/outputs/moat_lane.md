@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: ZBRA
-*Generated: 2026-12-06 13:13 | Price: $332.15 | Mkt Cap: $16B*
+*Generated: 2026-12-07 15:03 | Price: $332.8961 | Mkt Cap: $16B*
 
 ## Sector Context
 Technology / Communication Equipment
@@ -36,7 +36,7 @@ Technology / Communication Equipment
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Communication Equipment
-- **Margin of Safety**: -7% — ABSENT ($332 > IV $309 at 25x for 25% growth)
+- **Margin of Safety**: -7% — ABSENT ($333 > IV $309 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (2 forces only: attractive valuation, secular growth)
 - **Incentive-Caused Bias**: Weak alignment — only 0.9% insider ownership
 - **Mr. Market**: Neutral

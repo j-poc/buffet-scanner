@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MRNA
-*Generated: 2026-12-06 13:09 | Price: $253.34 | Mkt Cap: $103B*
+*Generated: 2026-12-07 14:59 | Price: $253.715 | Mkt Cap: $103B*
 
 > ⚠ DATA: yfinance misclassified Blackrock Inc. (6.9% inst.) as insider
 
@@ -25,7 +25,7 @@ Healthcare / Biotechnology
 | Quality | 0.0/10 | 30% | 0.0 | ROIC declining trend; Avg ROIC: -8.7% (4y); Earnings: 1 down-year in 3 transitions; NI drawdown: 156% from prior peak; 5y price drawdown: 92% (severe cyclicality); FCF/NI: 81% (strong); Gross margin: -42% (below Healthcare norm) | ROIC declining |
 | Management | 3.5/10 | 25% | 0.9 | Insider ownership: 0.0% (minimal); Insider activity: 0B/0S last 6m; Restricted stock: 6.7% of shares (SBC concern) | - |
 | Moat | 4.0/10 | 25% | 1.0 | Gross margin -42% — below Healthcare moderate cutoff 35%; Operating margin -81% — thin for Healthcare; Rev growth 29% — demand pull | - |
-| Valuation Fit | 9.0/10 | 20% | 1.8 | P/E -60.5x — deep value; Near 52w high (89% of range) — Mr. Market greedy | - |
+| Valuation Fit | 9.0/10 | 20% | 1.8 | P/E -60.6x — deep value; Near 52w high (89% of range) — Mr. Market greedy | - |
 | **TOTAL** | **3.7/10** | **100%** | **3.7** | | |
 
 ## Buffett Score: 3.7 / 10

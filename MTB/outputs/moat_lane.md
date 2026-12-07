@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MTB
-*Generated: 2026-12-06 13:08 | Price: $206.98 | Mkt Cap: $30B*
+*Generated: 2026-12-07 14:59 | Price: $207.19 | Mkt Cap: $30B*
 
 ## Sector Context
 Financial Services / Banks - Regional
