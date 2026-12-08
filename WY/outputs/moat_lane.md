@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WY
-*Generated: 2026-12-07 15:03 | Price: $20.415 | Mkt Cap: $15B*
+*Generated: 2026-12-08 15:25 | Price: $20.42 | Mkt Cap: $15B*
 
 ## Sector Context
 Real Estate / REIT - Specialty

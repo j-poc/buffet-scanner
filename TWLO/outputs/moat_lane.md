@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TWLO
-*Generated: 2026-12-07 15:02 | Price: $186.14 | Mkt Cap: $29B*
+*Generated: 2026-12-08 15:25 | Price: $186.34 | Mkt Cap: $29B*
 
 ## Sector Context
 Technology / Software - Infrastructure

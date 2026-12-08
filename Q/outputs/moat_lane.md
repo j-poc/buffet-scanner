@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: Q
-*Generated: 2026-12-07 14:59 | Price: $111.125 | Mkt Cap: $23B*
+*Generated: 2026-12-08 15:22 | Price: $111.265 | Mkt Cap: $23B*
 
 ## Sector Context
 Technology / Semiconductor Equipment & Materials

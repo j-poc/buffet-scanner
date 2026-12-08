@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: STE
-*Generated: 2026-12-07 15:02 | Price: $261.76 | Mkt Cap: $25B*
+*Generated: 2026-12-08 15:24 | Price: $261.7 | Mkt Cap: $25B*
 
 ## Sector Context
 Healthcare / Medical Devices

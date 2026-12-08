@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RMD
-*Generated: 2026-12-07 14:59 | Price: $238.94 | Mkt Cap: $34B*
+*Generated: 2026-12-08 15:22 | Price: $238.57 | Mkt Cap: $34B*
 
 ## Sector Context
 Healthcare / Medical Instruments & Supplies

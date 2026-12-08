@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PYPL
-*Generated: 2026-12-07 14:59 | Price: $58.69 | Mkt Cap: $49B*
+*Generated: 2026-12-08 15:22 | Price: $58.7 | Mkt Cap: $49B*
 
 ## Sector Context
 Financial Services / Credit Services

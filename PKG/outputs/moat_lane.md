@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PKG
-*Generated: 2026-12-07 14:59 | Price: $244.49 | Mkt Cap: $22B*
+*Generated: 2026-12-08 15:22 | Price: $244.37 | Mkt Cap: $22B*
 
 ## Sector Context
 Consumer Cyclical / Packaging & Containers

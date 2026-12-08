@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: APP
-*Generated: 2026-12-07 14:56 | Price: $401.435 | Mkt Cap: $133B*
+*Generated: 2026-12-08 15:19 | Price: $401.225 | Mkt Cap: $133B*
 
 ## Sector Context
 Communication Services / Advertising Agencies
@@ -36,7 +36,7 @@ Communication Services / Advertising Agencies
 ## Mental Models Applied
 
 - **Circle of Competence**: Communication Services / Advertising Agencies
-- **Margin of Safety**: -8% — ABSENT ($401 > IV $371 at 25x for 25% growth)
+- **Margin of Safety**: -7% — ABSENT ($401 > IV $371 at 25x for 25% growth)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Aligned — 10.3% insider ownership
 - **Mr. Market**: Neutral

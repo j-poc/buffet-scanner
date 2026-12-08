@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: A
-*Generated: 2026-12-07 14:56 | Price: $185.85 | Mkt Cap: $52B*
+*Generated: 2026-12-08 15:18 | Price: $185.74 | Mkt Cap: $52B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research
