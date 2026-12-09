@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MCHP
-*Generated: 2026-12-08 15:21 | Price: $60.04 | Mkt Cap: $33B*
+*Generated: 2026-12-09 17:48 | Price: $60.01 | Mkt Cap: $33B*
 
 ## Sector Context
 Technology / Semiconductors
@@ -36,7 +36,7 @@ Technology / Semiconductors
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Semiconductors
-- **Margin of Safety**: -43% — ABSENT ($60 > IV $34 at 25x for 25% growth)
+- **Margin of Safety**: -45% — ABSENT ($60 > IV $33 at 25x for 25% growth)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 1.8% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

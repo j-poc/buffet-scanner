@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PLD
-*Generated: 2026-12-08 15:22 | Price: $127.505 | Mkt Cap: $124B*
+*Generated: 2026-12-09 17:48 | Price: $127.55 | Mkt Cap: $124B*
 
 ## Sector Context
 Real Estate / REIT - Industrial
@@ -36,7 +36,7 @@ Real Estate / REIT - Industrial
 ## Mental Models Applied
 
 - **Circle of Competence**: Real Estate / REIT - Industrial
-- **Margin of Safety**: -39% — ABSENT ($128 > IV $77 at 17x for 5% growth)
+- **Margin of Safety**: -39% — ABSENT ($128 > IV $78 at 17x for 5% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

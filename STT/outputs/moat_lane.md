@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: STT
-*Generated: 2026-12-08 15:24 | Price: $160.81 | Mkt Cap: $44B*
+*Generated: 2026-12-09 17:51 | Price: $160.68 | Mkt Cap: $44B*
 
 ## Sector Context
 Financial Services / Asset Management
@@ -36,7 +36,7 @@ Financial Services / Asset Management
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Asset Management
-- **Margin of Safety**: 90% — PRESENT (IV $306 vs $161 at 25x)
+- **Margin of Safety**: 93% — PRESENT (IV $310 vs $161 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.4% insider ownership
 - **Mr. Market**: Neutral

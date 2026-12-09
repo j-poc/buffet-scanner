@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: RJF
-*Generated: 2026-12-08 15:22 | Price: $159.33 | Mkt Cap: $30B*
+*Generated: 2026-12-09 17:51 | Price: $159.48 | Mkt Cap: $30B*
 
 ## Sector Context
 Financial Services / Asset Management
@@ -36,7 +36,7 @@ Financial Services / Asset Management
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Asset Management
-- **Margin of Safety**: 50% — PRESENT (IV $238 vs $159 at 20x)
+- **Margin of Safety**: 50% — PRESENT (IV $239 vs $159 at 20x)
 - **Lollapalooza Effect**: No (2 forces only: high quality, attractive valuation)
 - **Incentive-Caused Bias**: Aligned — 10.8% insider ownership
 - **Mr. Market**: Neutral

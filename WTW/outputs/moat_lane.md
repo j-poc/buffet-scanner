@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: WTW
-*Generated: 2026-12-08 15:25 | Price: $357.995 | Mkt Cap: $33B*
+*Generated: 2026-12-09 17:52 | Price: $358.0 | Mkt Cap: $33B*
 
 ## Sector Context
 Financial Services / Insurance Brokers
@@ -36,7 +36,7 @@ Financial Services / Insurance Brokers
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Insurance Brokers
-- **Margin of Safety**: -32% — ABSENT ($358 > IV $244 at 15x for 4% growth)
+- **Margin of Safety**: -31% — ABSENT ($358 > IV $247 at 15x for 4% growth)
 - **Lollapalooza Effect**: No (0 forces only: none)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Greedy — exercise caution

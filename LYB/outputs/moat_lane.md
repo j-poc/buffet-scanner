@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: LYB
-*Generated: 2026-12-08 15:21 | Price: $53.36 | Mkt Cap: $17B*
+*Generated: 2026-12-09 17:47 | Price: $53.3889 | Mkt Cap: $17B*
 
 ## Sector Context
 Basic Materials / Specialty Chemicals
@@ -36,7 +36,7 @@ Basic Materials / Specialty Chemicals
 ## Mental Models Applied
 
 - **Circle of Competence**: Basic Materials / Specialty Chemicals
-- **Margin of Safety**: 32% — PRESENT (IV $71 vs $53 at 17x)
+- **Margin of Safety**: 31% — PRESENT (IV $70 vs $53 at 17x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Aligned — 19.8% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EL
-*Generated: 2026-12-08 15:20 | Price: $115.16 | Mkt Cap: $42B*
+*Generated: 2026-12-09 17:46 | Price: $111.735 | Mkt Cap: $40B*
 
 ## Sector Context
 Consumer Defensive / Household & Personal Products
@@ -23,10 +23,10 @@ Consumer Defensive / Household & Personal Products
 | Quality | 0.0/10 | 30% | 0.0 | ROIC declining trend; Avg ROIC: 4.4% (4y); Earnings: 2/3 down-years (unpredictable); NI drawdown: 213% from prior peak; 5y price drawdown: 86% (severe cyclicality); FCF/NI: 220% (strong); Gross margin: 76% (pricing power for Consumer Defensive) | ROIC declining |
 | Management | 4.0/10 | 25% | 1.0 | Insider ownership: 0.3% (minimal); Insider activity: 0B/0S last 6m; Restricted stock: 0.4% (low) | - |
 | Moat | 8.0/10 | 25% | 2.0 | Gross margin 76% vs sector strong cutoff 45% — strong pricing power; Operating margin 12% | - |
-| Valuation Fit | 5.5/10 | 20% | 1.1 | P/E 28.3x — growth premium; Near 52w high (88% of range) — Mr. Market greedy; Owner earnings yield: 5.1% (>5%); Earnings yield < 4% — worse than bonds | - |
-| **TOTAL** | **4.1/10** | **100%** | **4.1** | | |
+| Valuation Fit | 6.5/10 | 20% | 1.3 | P/E 27.5x — growth premium; 52w range position: 82%; Owner earnings yield: 5.3% (>5%); Earnings yield < 4% — worse than bonds | - |
+| **TOTAL** | **4.3/10** | **100%** | **4.3** | | |
 
-## Buffett Score: 4.1 / 10
+## Buffett Score: 4.3 / 10
 ## Alpha Adjustment: +0.00
 ## Conviction: LOW
 ## Verdict: Pass
@@ -36,10 +36,10 @@ Consumer Defensive / Household & Personal Products
 ## Mental Models Applied
 
 - **Circle of Competence**: Consumer Defensive / Household & Personal Products
-- **Margin of Safety**: -78% — ABSENT ($115 > IV $25 at 25x for 25% growth)
+- **Margin of Safety**: -77% — ABSENT ($112 > IV $26 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
-- **Mr. Market**: Greedy — exercise caution
+- **Mr. Market**: Neutral
 
 ## Lollapalooza Check
 No (1 forces only: strong moat)

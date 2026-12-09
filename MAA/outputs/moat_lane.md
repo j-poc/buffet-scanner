@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MAA
-*Generated: 2026-12-08 15:21 | Price: $116.0 | Mkt Cap: $14B*
+*Generated: 2026-12-09 17:48 | Price: $115.98 | Mkt Cap: $14B*
 
 ## Sector Context
 Real Estate / REIT - Residential

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FICO
-*Generated: 2026-12-08 15:20 | Price: $645.285 | Mkt Cap: $14B*
+*Generated: 2026-12-09 17:47 | Price: $648.89 | Mkt Cap: $14B*
 
 ## Sector Context
 Technology / Software - Application
@@ -36,7 +36,7 @@ Technology / Software - Application
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Software - Application
-- **Margin of Safety**: 41% — PRESENT (IV $908 vs $645 at 25x)
+- **Margin of Safety**: 36% — PRESENT (IV $880 vs $649 at 25x)
 - **Lollapalooza Effect**: YES — 4 forces aligning: high quality, strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 2.9% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

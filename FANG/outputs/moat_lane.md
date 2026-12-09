@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: FANG
-*Generated: 2026-12-08 15:20 | Price: $180.21 | Mkt Cap: $50B*
+*Generated: 2026-12-09 17:46 | Price: $180.13 | Mkt Cap: $50B*
 
 ## Sector Context
 Energy / Oil & Gas E&P
@@ -36,7 +36,7 @@ Energy / Oil & Gas E&P
 ## Mental Models Applied
 
 - **Circle of Competence**: Energy / Oil & Gas E&P
-- **Margin of Safety**: 3% — thin (IV $186 at 25x)
+- **Margin of Safety**: 4% — thin (IV $187 at 25x)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Aligned — 24.0% insider ownership
 - **Mr. Market**: Neutral

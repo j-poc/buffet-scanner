@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DOW
-*Generated: 2026-12-08 15:20 | Price: $28.4695 | Mkt Cap: $21B*
+*Generated: 2026-12-09 17:46 | Price: $28.425 | Mkt Cap: $21B*
 
 ## Sector Context
 Basic Materials / Chemicals

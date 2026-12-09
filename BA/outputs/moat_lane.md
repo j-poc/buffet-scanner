@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BA
-*Generated: 2026-12-08 15:19 | Price: $163.7683 | Mkt Cap: $130B*
+*Generated: 2026-12-09 17:46 | Price: $161.435 | Mkt Cap: $128B*
 
 ## Sector Context
 Industrials / Aerospace & Defense
@@ -23,7 +23,7 @@ Industrials / Aerospace & Defense
 | Quality | 1.5/10 | 30% | 0.4 | Avg ROIC: -2.9% (4y); Earnings: 1 down-year in 3 transitions; 5y price drawdown: 49% (moderate cyclicality); FCF/NI: -52% (weak conversion); Gross margin: 9% (below Industrials norm) | - |
 | Management | 4.0/10 | 25% | 1.0 | Insider ownership: 0.1% (minimal); Insider activity: 0B/0S last 6m; Restricted stock: 0.1% (low) | - |
 | Moat | 3.5/10 | 25% | 0.9 | Gross margin 9% — below Industrials moderate cutoff 22%; Operating margin -0% — thin for Industrials | - |
-| Valuation Fit | 3.0/10 | 20% | 0.6 | P/E 79.1x — extreme premium; Near 52w low (8% of range) — Mr. Market fearful; Owner earnings yield: 3.6%; Earnings yield < 4% — worse than bonds | Expensive |
+| Valuation Fit | 3.0/10 | 20% | 0.6 | P/E 78.0x — extreme premium; Near 52w low (6% of range) — Mr. Market fearful; Owner earnings yield: 3.7%; Earnings yield < 4% — worse than bonds | Expensive |
 | **TOTAL** | **2.9/10** | **100%** | **2.9** | | |
 
 ## Buffett Score: 2.9 / 10
@@ -36,7 +36,7 @@ Industrials / Aerospace & Defense
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Aerospace & Defense
-- **Margin of Safety**: -11% — ABSENT ($164 > IV $145 at 15x for 4% growth)
+- **Margin of Safety**: -11% — ABSENT ($161 > IV $144 at 15x for 4% growth)
 - **Lollapalooza Effect**: No (0 forces only: none)
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

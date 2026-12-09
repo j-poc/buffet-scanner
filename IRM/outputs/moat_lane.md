@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: IRM
-*Generated: 2026-12-08 15:21 | Price: $106.125 | Mkt Cap: $32B*
+*Generated: 2026-12-09 17:47 | Price: $106.29 | Mkt Cap: $32B*
 
 ## Sector Context
 Real Estate / REIT - Specialty
@@ -36,7 +36,7 @@ Real Estate / REIT - Specialty
 ## Mental Models Applied
 
 - **Circle of Competence**: Real Estate / REIT - Specialty
-- **Margin of Safety**: -63% — ABSENT ($106 > IV $39 at 25x for 25% growth)
+- **Margin of Safety**: -64% — ABSENT ($106 > IV $38 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (0 forces only: none)
 - **Incentive-Caused Bias**: Weak alignment — only 0.9% insider ownership
 - **Mr. Market**: Neutral

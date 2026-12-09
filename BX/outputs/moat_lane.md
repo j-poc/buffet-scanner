@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BX
-*Generated: 2026-12-08 15:19 | Price: $120.09 | Mkt Cap: $148B*
+*Generated: 2026-12-09 17:46 | Price: $120.075 | Mkt Cap: $148B*
 
 ## Sector Context
 Financial Services / Asset Management

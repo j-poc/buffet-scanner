@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MCO
-*Generated: 2026-12-08 15:21 | Price: $499.74 | Mkt Cap: $86B*
+*Generated: 2026-12-09 17:48 | Price: $499.83 | Mkt Cap: $86B*
 
 ## Sector Context
 Financial Services / Financial Data & Stock Exchanges
@@ -36,7 +36,7 @@ Financial Services / Financial Data & Stock Exchanges
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Financial Data & Stock Exchanges
-- **Margin of Safety**: -34% — ABSENT ($500 > IV $328 at 20x for 18% growth)
+- **Margin of Safety**: -34% — ABSENT ($500 > IV $332 at 20x for 18% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Aligned — 14.5% insider ownership
 - **Mr. Market**: Neutral

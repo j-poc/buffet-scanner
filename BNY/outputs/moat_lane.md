@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: BNY
-*Generated: 2026-12-08 15:19 | Price: $144.46 | Mkt Cap: $97B*
+*Generated: 2026-12-09 17:46 | Price: $144.73 | Mkt Cap: $97B*
 
 ## Sector Context
 Financial Services / Banks - Diversified
@@ -36,7 +36,7 @@ Financial Services / Banks - Diversified
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Banks - Diversified
-- **Margin of Safety**: 56% — PRESENT (IV $226 vs $144 at 25x)
+- **Margin of Safety**: 56% — PRESENT (IV $226 vs $145 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Neutral

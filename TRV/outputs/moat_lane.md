@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TRV
-*Generated: 2026-12-08 15:25 | Price: $408.02 | Mkt Cap: $84B*
+*Generated: 2026-12-09 17:51 | Price: $407.41 | Mkt Cap: $83B*
 
 ## Sector Context
 Financial Services / Insurance - Property & Casualty
@@ -36,7 +36,7 @@ Financial Services / Insurance - Property & Casualty
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Insurance - Property & Casualty
-- **Margin of Safety**: 58% — PRESENT (IV $647 vs $408 at 17x)
+- **Margin of Safety**: 59% — PRESENT (IV $647 vs $407 at 17x)
 - **Lollapalooza Effect**: No (2 forces only: high quality, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Greedy — exercise caution
