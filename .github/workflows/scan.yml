@@ -2,7 +2,7 @@ name: Daily Buffett Scanner
 
 on:
   schedule:
-    - cron: '0 4 * * *'   # 7am Helsinki (UTC+3)
+    - cron: '0 4 * * 1'   # Mondays 7am Helsinki (UTC+3); weekly since 10 Dec 2026
   workflow_dispatch:       # allow manual trigger
 
 permissions:
