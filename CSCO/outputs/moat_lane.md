@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: CSCO
-*Generated: 2026-12-09 17:46 | Price: $119.83 | Mkt Cap: $472B*
+*Generated: 2026-12-14 20:10 | Price: $119.79 | Mkt Cap: $472B*
 
 ## Sector Context
 Technology / Communication Equipment
@@ -36,7 +36,7 @@ Technology / Communication Equipment
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Communication Equipment
-- **Margin of Safety**: -17% — ABSENT ($120 > IV $100 at 25x for 25% growth)
+- **Margin of Safety**: -22% — ABSENT ($120 > IV $94 at 25x for 25% growth)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Neutral

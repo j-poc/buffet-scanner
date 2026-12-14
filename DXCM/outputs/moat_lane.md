@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DXCM
-*Generated: 2026-12-09 17:46 | Price: $77.855 | Mkt Cap: $29B*
+*Generated: 2026-12-14 20:10 | Price: $77.78 | Mkt Cap: $29B*
 
 ## Sector Context
 Healthcare / Medical Devices
@@ -36,7 +36,7 @@ Healthcare / Medical Devices
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Medical Devices
-- **Margin of Safety**: -50% — ABSENT ($78 > IV $39 at 15x for 3% growth)
+- **Margin of Safety**: -51% — ABSENT ($78 > IV $38 at 15x for 3% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Neutral

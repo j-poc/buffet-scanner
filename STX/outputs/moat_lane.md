@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: STX
-*Generated: 2026-12-09 17:51 | Price: $528.0375 | Mkt Cap: $121B*
+*Generated: 2026-12-14 20:15 | Price: $530.26 | Mkt Cap: $122B*
 
 ## Sector Context
 Technology / Computer Hardware
@@ -36,7 +36,7 @@ Technology / Computer Hardware
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Computer Hardware
-- **Margin of Safety**: -10% — ABSENT ($528 > IV $477 at 25x for 25% growth)
+- **Margin of Safety**: -10% — ABSENT ($530 > IV $477 at 25x for 25% growth)
 - **Lollapalooza Effect**: YES — 3 forces aligning: strong moat, attractive valuation, secular growth
 - **Incentive-Caused Bias**: Weak alignment — only 0.3% insider ownership
 - **Mr. Market**: Fearful — potential opportunity
