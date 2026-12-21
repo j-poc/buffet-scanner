@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: DVA
-*Generated: 2026-12-14 20:10 | Price: $161.3525 | Mkt Cap: $10B*
+*Generated: 2026-12-21 11:18 | Price: $161.34 | Mkt Cap: $10B*
 
 ## Sector Context
 Healthcare / Medical Care Facilities
@@ -36,7 +36,7 @@ Healthcare / Medical Care Facilities
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Medical Care Facilities
-- **Margin of Safety**: 105% — PRESENT (IV $330 vs $161 at 25x)
+- **Margin of Safety**: 103% — PRESENT (IV $327 vs $161 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Aligned — 46.8% insider ownership
 - **Mr. Market**: Neutral

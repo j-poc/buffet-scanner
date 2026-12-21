@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: NSC
-*Generated: 2026-12-14 20:11 | Price: $317.53 | Mkt Cap: $71B*
+*Generated: 2026-12-21 11:20 | Price: $317.45 | Mkt Cap: $71B*
 
 ## Sector Context
 Industrials / Railroads
@@ -36,7 +36,7 @@ Industrials / Railroads
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Railroads
-- **Margin of Safety**: -36% — ABSENT ($318 > IV $203 at 17x for 7% growth)
+- **Margin of Safety**: -36% — ABSENT ($317 > IV $203 at 17x for 7% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.0% insider ownership
 - **Mr. Market**: Neutral

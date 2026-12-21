@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: HII
-*Generated: 2026-12-14 20:11 | Price: $308.62 | Mkt Cap: $12B*
+*Generated: 2026-12-21 11:19 | Price: $308.5 | Mkt Cap: $12B*
 
 ## Sector Context
 Industrials / Aerospace & Defense
@@ -36,7 +36,7 @@ Industrials / Aerospace & Defense
 ## Mental Models Applied
 
 - **Circle of Competence**: Industrials / Aerospace & Defense
-- **Margin of Safety**: 50% — PRESENT (IV $464 vs $309 at 25x)
+- **Margin of Safety**: 56% — PRESENT (IV $482 vs $308 at 25x)
 - **Lollapalooza Effect**: No (1 forces only: attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.5% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

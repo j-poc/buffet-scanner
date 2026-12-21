@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: TKO
-*Generated: 2026-12-14 20:15 | Price: $219.44 | Mkt Cap: $41B*
+*Generated: 2026-12-21 11:23 | Price: $212.88 | Mkt Cap: $40B*
 
 ## Sector Context
 Communication Services / Entertainment
@@ -21,12 +21,12 @@ Communication Services / Entertainment
 | Pillar | Score | Weight | Weighted | Rationale | Inversion Flag |
 |--------|-------|--------|----------|-----------|----------------|
 | Quality | 0.5/10 | 30% | 0.1 | ROIC declining trend; Avg ROIC: 6.6% (4y); Earnings: 2/3 down-years (unpredictable); NI drawdown: 98% from prior peak; 5y price drawdown: 35% (stable); FCF/NI: 1441% (strong); Gross margin: 60% (pricing power for Communication Services) | ROIC declining |
-| Management | 8.5/10 | 25% | 2.1 | Insider ownership: 18.5% (>10%); Insider activity: 0B/0S last 6m; Restricted stock: 18.5% of shares (SBC concern) | - |
+| Management | 8.5/10 | 25% | 2.1 | Insider ownership: 18.5% (>10%); Insider activity: 0B/0S last 6m; Restricted stock: 18.4% of shares (SBC concern) | - |
 | Moat | 8.5/10 | 25% | 2.1 | Gross margin 60% vs sector strong cutoff 55% — strong pricing power; Operating margin 24%; Rev growth 22% — demand pull | - |
-| Valuation Fit | 0.5/10 | 20% | 0.1 | P/E 50.1x — extreme premium; Near 52w high (87% of range) — Mr. Market greedy; Owner earnings yield: 2.0%; Earnings yield < 4% — worse than bonds | Expensive |
-| **TOTAL** | **4.5/10** | **100%** | **4.5** | | |
+| Valuation Fit | 3.5/10 | 20% | 0.7 | P/E 48.6x — expensive; 52w range position: 75%; Owner earnings yield: 2.1%; Earnings yield < 4% — worse than bonds | Expensive |
+| **TOTAL** | **5.1/10** | **100%** | **5.1** | | |
 
-## Buffett Score: 4.5 / 10
+## Buffett Score: 5.1 / 10
 ## Alpha Adjustment: +0.00
 ## Conviction: LOW
 ## Verdict: Pass
@@ -36,10 +36,10 @@ Communication Services / Entertainment
 ## Mental Models Applied
 
 - **Circle of Competence**: Communication Services / Entertainment
-- **Margin of Safety**: -57% — ABSENT ($219 > IV $94 at 25x for 25% growth)
+- **Margin of Safety**: -56% — ABSENT ($213 > IV $94 at 25x for 25% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, secular growth)
 - **Incentive-Caused Bias**: Aligned — 18.5% insider ownership
-- **Mr. Market**: Greedy — exercise caution
+- **Mr. Market**: Neutral
 
 ## Lollapalooza Check
 No (2 forces only: strong moat, secular growth)

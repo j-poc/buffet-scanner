@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MSCI
-*Generated: 2026-12-14 20:11 | Price: $636.74 | Mkt Cap: $46B*
+*Generated: 2026-12-21 11:20 | Price: $635.79 | Mkt Cap: $45B*
 
 ## Sector Context
 Financial Services / Financial Data & Stock Exchanges
@@ -36,7 +36,7 @@ Financial Services / Financial Data & Stock Exchanges
 ## Mental Models Applied
 
 - **Circle of Competence**: Financial Services / Financial Data & Stock Exchanges
-- **Margin of Safety**: -40% — ABSENT ($637 > IV $381 at 20x for 14% growth)
+- **Margin of Safety**: -40% — ABSENT ($636 > IV $381 at 20x for 14% growth)
 - **Lollapalooza Effect**: No (0 forces only: none)
 - **Incentive-Caused Bias**: Weak alignment — only 3.7% insider ownership
 - **Mr. Market**: Neutral

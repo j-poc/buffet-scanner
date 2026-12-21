@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: INTU
-*Generated: 2026-12-14 20:11 | Price: $277.43 | Mkt Cap: $73B*
+*Generated: 2026-12-21 11:19 | Price: $277.76 | Mkt Cap: $73B*
 
 ## Sector Context
 Technology / Software - Application
@@ -36,7 +36,7 @@ Technology / Software - Application
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Software - Application
-- **Margin of Safety**: 58% — PRESENT (IV $439 vs $277 at 25x)
+- **Margin of Safety**: 60% — PRESENT (IV $445 vs $278 at 25x)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 2.3% insider ownership
 - **Mr. Market**: Fearful — potential opportunity

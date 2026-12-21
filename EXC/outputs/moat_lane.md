@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: EXC
-*Generated: 2026-12-14 20:10 | Price: $43.485 | Mkt Cap: $45B*
+*Generated: 2026-12-21 11:19 | Price: $43.43 | Mkt Cap: $45B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric
@@ -36,7 +36,7 @@ Utilities / Utilities - Regulated Electric
 ## Mental Models Applied
 
 - **Circle of Competence**: Utilities / Utilities - Regulated Electric
-- **Margin of Safety**: -12% — ABSENT ($43 > IV $38 at 15x for -19% growth)
+- **Margin of Safety**: -11% — ABSENT ($43 > IV $39 at 15x for -19% growth)
 - **Lollapalooza Effect**: No (2 forces only: strong moat, attractive valuation)
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Neutral

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: AEE
-*Generated: 2026-12-14 20:09 | Price: $106.51 | Mkt Cap: $29B*
+*Generated: 2026-12-21 11:18 | Price: $106.72 | Mkt Cap: $30B*
 
 ## Sector Context
 Utilities / Utilities - Regulated Electric

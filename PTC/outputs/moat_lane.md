@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: PTC
-*Generated: 2026-12-14 20:12 | Price: $196.49 | Mkt Cap: $21B*
+*Generated: 2026-12-21 11:23 | Price: $195.9 | Mkt Cap: $21B*
 
 ## Sector Context
 Technology / Software - Application
@@ -36,7 +36,7 @@ Technology / Software - Application
 ## Mental Models Applied
 
 - **Circle of Competence**: Technology / Software - Application
-- **Margin of Safety**: -32% — ABSENT ($196 > IV $134 at 15x for -50% growth)
+- **Margin of Safety**: -32% — ABSENT ($196 > IV $133 at 15x for -50% growth)
 - **Lollapalooza Effect**: No (1 forces only: strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.4% insider ownership
 - **Mr. Market**: Greedy — exercise caution

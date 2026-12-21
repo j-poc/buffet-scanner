@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MTD
-*Generated: 2026-12-14 20:11 | Price: $1666.45 | Mkt Cap: $33B*
+*Generated: 2026-12-21 11:20 | Price: $1666.55 | Mkt Cap: $33B*
 
 ## Sector Context
 Healthcare / Diagnostics & Research
@@ -36,7 +36,7 @@ Healthcare / Diagnostics & Research
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Diagnostics & Research
-- **Margin of Safety**: -45% — ABSENT ($1666 > IV $921 at 20x for 16% growth)
+- **Margin of Safety**: -44% — ABSENT ($1667 > IV $930 at 20x for 16% growth)
 - **Lollapalooza Effect**: No (2 forces only: high quality, strong moat)
 - **Incentive-Caused Bias**: Weak alignment — only 0.5% insider ownership
 - **Mr. Market**: Neutral

@@ -1,5 +1,5 @@
 # Buffett/Munger Moat Lane: MCK
-*Generated: 2026-12-14 20:11 | Price: $1058.64 | Mkt Cap: $122B*
+*Generated: 2026-12-21 11:20 | Price: $1058.97 | Mkt Cap: $122B*
 
 ## Sector Context
 Healthcare / Medical Distribution
@@ -36,7 +36,7 @@ Healthcare / Medical Distribution
 ## Mental Models Applied
 
 - **Circle of Competence**: Healthcare / Medical Distribution
-- **Margin of Safety**: -26% — ABSENT ($1059 > IV $778 at 20x for 17% growth)
+- **Margin of Safety**: -28% — ABSENT ($1059 > IV $768 at 20x for 17% growth)
 - **Lollapalooza Effect**: No (0 forces only: none)
 - **Incentive-Caused Bias**: Weak alignment — only 0.1% insider ownership
 - **Mr. Market**: Neutral
